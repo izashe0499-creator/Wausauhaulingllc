@@ -1,0 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain static site: index.html is served as is, so there is no build command.
+[build]
+  publish = "."
