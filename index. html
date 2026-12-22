@@ -1,0 +1,1301 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wausau Hauling Services LLC | Junk Removal, Moving &amp; Snow Clearing</title>
+  <meta name="description" content="Wausau Hauling Services LLC provides fast junk removal, precision snow blowing &amp; ice management, and local/long-distance moving across Wausau &amp; Central Wisconsin. Call (715) 679-0912." />
+  
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            slate: {
+              850: '#151F32',
+              900: '#0F172A',
+              950: '#090D16',
+            },
+            amber: {
+              450: '#F59E0B',
+            }
+          },
+          boxShadow: {
+            'glow-amber': '0 0 25px -5px rgba(245, 158, 11, 0.35)',
+            'glow-cyan': '0 0 25px -5px rgba(56, 189, 248, 0.35)',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-amber-500 selection:text-slate-950 pb-20 md:pb-0">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-slate-900 border-b border-slate-800/80 text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4 text-slate-300">
+        <span class="inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Serving Wausau &amp; Central Wisconsin</span>
+        </span>
+        <span class="hidden md:inline text-slate-600">|</span>
+        <span class="hidden md:inline text-slate-400">Licensed &amp; Insured • Same-Day &amp; Next-Day Service</span>
+      </div>
+      <div class="flex items-center gap-4 ml-auto">
+        <a href="#socials" class="text-slate-400 hover:text-amber-400 transition-colors hidden sm:inline">Follow @wausauhauling</a>
+        <a href="tel:7156790912" class="font-semibold text-amber-400 hover:text-amber-300 inline-flex items-center gap-1.5 transition-colors">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+          <span>(715) 679-0912</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-slate-950/85 backdrop-blur-xl border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-500 to-amber-600 p-0.5 shadow-glow-amber group-hover:scale-105 transition-transform">
+            <div class="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center relative overflow-hidden">
+              <!-- Custom SVG Emblem: Truck + Snowflake + Box -->
+              <svg class="w-7 h-7 text-amber-400" viewBox="0 0 32 32" fill="none">
+                <path d="M3 10C3 8.89543 3.89543 8 5 8H18C19.1046 8 20 8.89543 20 10V21H3V10Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                <path d="M20 13H25.2C25.8 13 26.35 13.32 26.65 13.84L28.75 17.5C28.91 17.78 29 18.1 29 18.42V21H20V13Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                <circle cx="8.5" cy="22.5" r="2.5" fill="#090D16" stroke="currentColor" stroke-width="2.2"/>
+                <circle cx="24.5" cy="22.5" r="2.5" fill="#090D16" stroke="currentColor" stroke-width="2.2"/>
+                <!-- Ice accent -->
+                <path d="M11.5 11.5V17.5M8.5 14.5H14.5M9.5 12.5L13.5 16.5M13.5 12.5L9.5 16.5" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <span class="font-display font-extrabold text-base sm:text-lg tracking-tight text-white block leading-none">
+              WAUSAU HAULING
+            </span>
+            <span class="text-[11px] sm:text-xs font-medium text-amber-400 tracking-wider block mt-1">
+              SERVICES LLC
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+          <a href="#services" class="hover:text-white transition-colors">Services</a>
+          <a href="#estimator" class="hover:text-amber-400 transition-colors">Instant Estimate</a>
+          <a href="#service-area" class="hover:text-white transition-colors">Service Area</a>
+          <a href="#why-us" class="hover:text-white transition-colors">Why Us</a>
+          <a href="#reviews" class="hover:text-white transition-colors">Reviews</a>
+          <a href="#socials" class="hover:text-white transition-colors">Socials</a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="tel:7156790912" class="px-4 py-2.5 rounded-xl border border-slate-700 hover:border-slate-500 bg-slate-900/80 text-white font-semibold text-sm inline-flex items-center gap-2 transition-all">
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+            <span>(715) 679-0912</span>
+          </a>
+          <a href="#estimator" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm shadow-glow-amber transition-all">
+            Get Free Quote
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 hover:text-white">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-slate-900 border-b border-slate-800 px-4 pt-3 pb-6 space-y-3">
+      <a href="#services" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 font-medium mobile-nav-link">Services</a>
+      <a href="#estimator" class="block py-2 px-3 rounded-lg text-amber-400 hover:bg-slate-800 font-semibold mobile-nav-link">Instant Quote Estimator</a>
+      <a href="#service-area" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 font-medium mobile-nav-link">Central WI Service Area</a>
+      <a href="#why-us" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 font-medium mobile-nav-link">Why Choose Us</a>
+      <a href="#reviews" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 font-medium mobile-nav-link">Reviews</a>
+      <a href="#socials" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 font-medium mobile-nav-link">Social Media</a>
+      <div class="pt-2 grid grid-cols-2 gap-3">
+        <a href="tel:7156790912" class="py-3 px-4 rounded-xl bg-slate-800 text-center font-bold text-white text-sm">Call Now</a>
+        <a href="#estimator" class="py-3 px-4 rounded-xl bg-amber-500 text-center font-bold text-slate-950 text-sm mobile-nav-link">Free Estimate</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 border-b border-slate-800/80">
+    <!-- Background Industrial Grid & Glows -->
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(245,158,11,0.12),transparent_45%),radial-gradient(circle_at_bottom_left,rgba(56,189,248,0.12),transparent_45%)] pointer-events-none"></div>
+    <div class="absolute inset-0 opacity-[0.04] pointer-events-none" style="background-image: linear-gradient(#ffffff 1px, transparent 1px), linear-gradient(90deg, #ffffff 1px, transparent 1px); background-size: 40px 40px;"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/90 border border-slate-700/80 text-xs sm:text-sm font-semibold text-amber-400">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span>Wausau Hauling Services LLC • Central Wisconsin</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.08]">
+            Heavy-Duty <span class="text-amber-400">Junk Removal</span>, <span class="text-sky-400">Snow Clearing</span> &amp; <span class="text-white underline decoration-amber-500/70 decoration-4 underline-offset-8">Moving</span>.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+            One dependable Central Wisconsin crew for all four seasons. Whether you need a full property cleanout, careful local or long-distance moving, or lawn-safe snowblowing &amp; ice management in Wausau—we show up on time and get it done right.
+          </p>
+
+          <!-- Primary Hero CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="#estimator" class="px-7 py-4 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-display font-extrabold text-base text-center shadow-glow-amber transition-all flex items-center justify-center gap-2">
+              <span>Calculate Instant Estimate</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+            </a>
+            <a href="tel:7156790912" class="px-7 py-4 rounded-2xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white font-display font-bold text-base text-center transition-all flex items-center justify-center gap-2.5">
+              <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+              <span>Call (715) 679-0912</span>
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-slate-800/80">
+            <div>
+              <p class="font-display font-extrabold text-white text-lg sm:text-xl">Licensed &amp; Insured</p>
+              <p class="text-xs sm:text-sm text-slate-400">Registered WI LLC</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-amber-400 text-lg sm:text-xl">Same / Next Day</p>
+              <p class="text-xs sm:text-sm text-slate-400">Fast Local Dispatch</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-sky-400 text-lg sm:text-xl">Upfront Pricing</p>
+              <p class="text-xs sm:text-sm text-slate-400">No Hidden Surprises</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Quick-Select Service Cards -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="bg-slate-900/90 backdrop-blur-md border border-slate-800 rounded-3xl p-6 shadow-2xl">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Select a Service for Fast Quote</span>
+              <span class="text-xs font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-full">Booking Open</span>
+            </div>
+
+            <div class="space-y-3">
+              <!-- Card 1: Junk Removal -->
+              <button onclick="selectServiceAndScroll('junk')" class="w-full text-left group p-4 rounded-2xl bg-slate-950/90 hover:bg-slate-800/90 border border-slate-800 hover:border-amber-500/60 transition-all flex items-center justify-between gap-4">
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 rounded-xl bg-amber-500/15 border border-amber-500/30 text-amber-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                  </div>
+                  <div>
+                    <h2 class="font-display font-bold text-white text-base group-hover:text-amber-400 transition-colors">Junk Removal &amp; Cleanouts</h2>
+                    <p class="text-xs text-slate-400 mt-0.5">Appliances, furniture, estates, garages &amp; debris</p>
+                  </div>
+                </div>
+                <span class="text-slate-500 group-hover:text-amber-400 group-hover:translate-x-1 transition-all">→</span>
+              </button>
+
+              <!-- Card 2: Snow Removal -->
+              <button onclick="selectServiceAndScroll('snow')" class="w-full text-left group p-4 rounded-2xl bg-slate-950/90 hover:bg-slate-800/90 border border-slate-800 hover:border-sky-400/60 transition-all flex items-center justify-between gap-4">
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 rounded-xl bg-sky-500/15 border border-sky-500/30 text-sky-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18l-3 3m3-3l3 3m-3 15l-3-3m3 3l3-3M3 12h18M3 12l3-3m-3 3l3 3m15-3l-3-3m3 3l-3 3"/></svg>
+                  </div>
+                  <div>
+                    <h2 class="font-display font-bold text-white text-base group-hover:text-sky-400 transition-colors">Snow Removal &amp; Ice Control</h2>
+                    <p class="text-xs text-slate-400 mt-0.5">Lawn-safe snowblowing, shoveling &amp; salting</p>
+                  </div>
+                </div>
+                <span class="text-slate-500 group-hover:text-sky-400 group-hover:translate-x-1 transition-all">→</span>
+              </button>
+
+              <!-- Card 3: Moving -->
+              <button onclick="selectServiceAndScroll('moving')" class="w-full text-left group p-4 rounded-2xl bg-slate-950/90 hover:bg-slate-800/90 border border-slate-800 hover:border-emerald-400/60 transition-all flex items-center justify-between gap-4">
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+                  </div>
+                  <div>
+                    <h2 class="font-display font-bold text-white text-base group-hover:text-emerald-400 transition-colors">Local &amp; Long-Distance Moving</h2>
+                    <p class="text-xs text-slate-400 mt-0.5">Central WI, statewide &amp; out-of-state relocations</p>
+                  </div>
+                </div>
+                <span class="text-slate-500 group-hover:text-emerald-400 group-hover:translate-x-1 transition-all">→</span>
+              </button>
+            </div>
+
+            <!-- Direct Text/Call Bar -->
+            <div class="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+              <span>Prefer to text photos for a quote?</span>
+              <a href="sms:7156790912" class="text-amber-400 hover:text-amber-300 font-bold underline underline-offset-4">Text (715) 679-0912</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Three Core Service Pillars Section -->
+  <section id="services" class="py-20 lg:py-28 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Year-Round Property &amp; Hauling Solutions</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">
+          Three Specialized Crews. One Trusted Local Company.
+        </h2>
+        <p class="text-slate-400 mt-4 text-base sm:text-lg">
+          From clearing out years of clutter to protecting your walkways during a Central Wisconsin blizzard or moving your household across the state, we bring heavy-duty equipment and careful workmanship.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8">
+        <!-- Pillar 1: Junk Removal -->
+        <div class="bg-slate-900 border border-slate-800 hover:border-amber-500/50 rounded-3xl p-8 flex flex-col justify-between transition-all shadow-xl">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-14 h-14 rounded-2xl bg-amber-500/15 border border-amber-500/30 text-amber-400 flex items-center justify-center">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20">
+                Full-Service Hauling
+              </span>
+            </div>
+
+            <h3 class="font-display font-extrabold text-2xl text-white">Junk Removal &amp; Cleanouts</h3>
+            <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+              We do all the heavy lifting, loading, sweeping up, and responsible disposal. Point at what needs to go and consider it gone.
+            </p>
+
+            <ul class="mt-6 space-y-3 text-sm text-slate-300">
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Appliance &amp; Furniture Removal:</strong> Refrigerators, washers/dryers, couches, mattresses &amp; hot tubs</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Estate, Foreclosure &amp; Eviction Cleanouts:</strong> Fast, respectful whole-home and rental turnovers</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Garage, Basement &amp; Storage Units:</strong> Reclaim your space without lifting a finger</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Yard Debris &amp; Light Demolition:</strong> Brush, sheds, decks, renovation scraps &amp; eco-sorting</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-800">
+            <button onclick="selectServiceAndScroll('junk')" class="w-full py-3.5 px-5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition-all">
+              Get Junk Removal Quote →
+            </button>
+          </div>
+        </div>
+
+        <!-- Pillar 2: Snow Removal -->
+        <div class="bg-slate-900 border border-slate-800 hover:border-sky-400/50 rounded-3xl p-8 flex flex-col justify-between transition-all shadow-xl relative overflow-hidden">
+          <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-sky-400 to-cyan-300"></div>
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-14 h-14 rounded-2xl bg-sky-500/15 border border-sky-500/30 text-sky-400 flex items-center justify-center">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18l-3 3m3-3l3 3m-3 15l-3-3m3 3l3-3M3 12h18M3 12l3-3m-3 3l3 3m15-3l-3-3m3 3l-3 3"/></svg>
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-sky-500/10 text-sky-400 border border-sky-500/20">
+                Winter Storm Response
+              </span>
+            </div>
+
+            <h3 class="font-display font-extrabold text-2xl text-white">Snow Removal &amp; Ice Control</h3>
+            <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+              Precision residential &amp; commercial snow clearing built for Wisconsin winters—without tearing up your turf, pavers, or driveway edges.
+            </p>
+
+            <ul class="mt-6 space-y-3 text-sm text-slate-300">
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-sky-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Lawn-Safe Precision Snowblowing:</strong> Clean edges and zero gouged grass or damaged asphalt</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-sky-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Walkways, Porches &amp; Hand Shoveling:</strong> Thorough clearing right up to your front door &amp; mailbox</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-sky-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>De-Icing &amp; Salting Management:</strong> Prevent slip hazards on driveways, steps &amp; commercial entries</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-sky-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Seasonal Priority &amp; Per-Storm Service:</strong> Flexible plans for homeowners, landlords &amp; businesses</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-800">
+            <button onclick="selectServiceAndScroll('snow')" class="w-full py-3.5 px-5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm transition-all">
+              Get Snow Removal Quote →
+            </button>
+          </div>
+        </div>
+
+        <!-- Pillar 3: Moving Services -->
+        <div class="bg-slate-900 border border-slate-800 hover:border-emerald-400/50 rounded-3xl p-8 flex flex-col justify-between transition-all shadow-xl">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-14 h-14 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                Local &amp; Long-Distance
+              </span>
+            </div>
+
+            <h3 class="font-display font-extrabold text-2xl text-white">Moving &amp; Relocation</h3>
+            <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+              Stress-free moving across Wausau, anywhere in Wisconsin, or long-distance. Careful furniture padding, floor protection, and reliable scheduling.
+            </p>
+
+            <ul class="mt-6 space-y-3 text-sm text-slate-300">
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Local Central WI Moves:</strong> Apartments, single-family homes, condos &amp; senior relocations</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Statewide &amp; Long-Distance Moving:</strong> Direct, dedicated transport without mixed-load delays</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Furniture Wrapping &amp; Protection:</strong> Heavy-duty blankets, shrink wrap &amp; doorway safeguards</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Labor-Only Loading / Unloading:</strong> Need muscle for your POD, U-Haul, or in-home rearrangement?</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-800">
+            <button onclick="selectServiceAndScroll('moving')" class="w-full py-3.5 px-5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition-all">
+              Get Moving Quote →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Instant Quote Estimator & Booking Form -->
+  <section id="estimator" class="py-20 lg:py-28 bg-slate-900/60 border-y border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">60-Second Ballpark &amp; Booking</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">
+          Instant Quote Estimator
+        </h2>
+        <p class="text-slate-400 mt-3 text-base">
+          Customize your job below to see an instant ballpark estimate, then send your details straight to our Wausau dispatch team for confirmation.
+        </p>
+      </div>
+
+      <div class="bg-slate-950 border border-slate-800 rounded-3xl shadow-2xl overflow-hidden">
+        <!-- Step 1: Service Selector Tabs -->
+        <div class="grid grid-cols-3 border-b border-slate-800 bg-slate-900/80">
+          <button type="button" id="tab-junk" onclick="switchEstimatorTab('junk')" class="py-4 px-3 sm:px-6 font-display font-bold text-xs sm:text-base flex items-center justify-center gap-2 border-b-2 border-amber-500 text-amber-400 bg-slate-950 transition-all">
+            <span>🗑️</span>
+            <span>Junk Removal</span>
+          </button>
+          <button type="button" id="tab-snow" onclick="switchEstimatorTab('snow')" class="py-4 px-3 sm:px-6 font-display font-bold text-xs sm:text-base flex items-center justify-center gap-2 border-b-2 border-transparent text-slate-400 hover:text-white transition-all">
+            <span>❄️</span>
+            <span>Snow Removal</span>
+          </button>
+          <button type="button" id="tab-moving" onclick="switchEstimatorTab('moving')" class="py-4 px-3 sm:px-6 font-display font-bold text-xs sm:text-base flex items-center justify-center gap-2 border-b-2 border-transparent text-slate-400 hover:text-white transition-all">
+            <span>🚚</span>
+            <span>Moving</span>
+          </button>
+        </div>
+
+        <div class="grid lg:grid-cols-12">
+          <!-- Left Controls Panel -->
+          <div class="lg:col-span-7 p-6 sm:p-8 lg:p-10 space-y-6 border-b lg:border-b-0 lg:border-r border-slate-800">
+            
+            <!-- JUNK REMOVAL OPTIONS -->
+            <div id="options-junk" class="space-y-6">
+              <div>
+                <label class="block text-sm font-bold text-white mb-3">1. Estimated Load Size</label>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5" id="junk-load-buttons">
+                  <button type="button" data-load="single" onclick="setJunkLoad('single')" class="junk-load-btn p-3 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all">
+                    <span class="block text-xs font-bold text-amber-400">Minimum / Single</span>
+                    <span class="block text-xs text-slate-400 mt-0.5">1 appliance or chair</span>
+                  </button>
+                  <button type="button" data-load="quarter" onclick="setJunkLoad('quarter')" class="junk-load-btn p-3 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all">
+                    <span class="block text-xs font-bold text-white">1/4 Truck Load</span>
+                    <span class="block text-xs text-slate-400 mt-0.5">~2 pickup beds</span>
+                  </button>
+                  <button type="button" data-load="half" onclick="setJunkLoad('half')" class="junk-load-btn p-3 rounded-xl border-2 border-amber-500 bg-amber-500/10 text-left transition-all">
+                    <span class="block text-xs font-bold text-amber-400">1/2 Truck Load</span>
+                    <span class="block text-xs text-slate-300 mt-0.5">Small room / garage</span>
+                  </button>
+                  <button type="button" data-load="three_quarter" onclick="setJunkLoad('three_quarter')" class="junk-load-btn p-3 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all">
+                    <span class="block text-xs font-bold text-white">3/4 Truck Load</span>
+                    <span class="block text-xs text-slate-400 mt-0.5">Large basement</span>
+                  </button>
+                  <button type="button" data-load="full" onclick="setJunkLoad('full')" class="junk-load-btn p-3 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all">
+                    <span class="block text-xs font-bold text-white">Full Truck Load</span>
+                    <span class="block text-xs text-slate-400 mt-0.5">Whole estate / cleanout</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-between gap-4">
+                <div>
+                  <span class="font-semibold text-sm text-white block">Heavy / Specialty Items Included?</span>
+                  <span class="text-xs text-slate-400">e.g., Piano, gun safe, cast-iron tub, concrete, or e-waste</span>
+                </div>
+                <label class="relative inline-flex items-center cursor-pointer shrink-0">
+                  <input type="checkbox" id="junk-heavy-toggle" onchange="updateEstimate()" class="sr-only peer">
+                  <div class="w-12 h-6 bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-amber-500"></div>
+                </label>
+              </div>
+            </div>
+
+            <!-- SNOW REMOVAL OPTIONS -->
+            <div id="options-snow" class="hidden space-y-6">
+              <div>
+                <label class="block text-sm font-bold text-white mb-3">1. Property Size &amp; Clearing Scope</label>
+                <div class="grid sm:grid-cols-3 gap-2.5">
+                  <button type="button" data-prop="standard" onclick="setSnowProp('standard')" class="snow-prop-btn p-3.5 rounded-xl border-2 border-sky-400 bg-sky-500/10 text-left transition-all">
+                    <span class="block text-xs font-bold text-sky-400">Standard Driveway</span>
+                    <span class="block text-xs text-slate-300 mt-0.5">Up to 2-car + front walk</span>
+                  </button>
+                  <button type="button" data-prop="large" onclick="setSnowProp('large')" class="snow-prop-btn p-3.5 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all">
+                    <span class="block text-xs font-bold text-white">Large / Corner Lot</span>
+                    <span class="block text-xs text-slate-400 mt-0.5">3+ car, circle drive, city walk</span>
+                  </button>
+                  <button type="button" data-prop="commercial" onclick="setSnowProp('commercial')" class="snow-prop-btn p-3.5 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all">
+                    <span class="block text-xs font-bold text-white">Commercial / Multi-Unit</span>
+                    <span class="block text-xs text-slate-400 mt-0.5">Lots, duplexes &amp; storefronts</span>
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-sm font-bold text-white mb-3">2. Service Plan</label>
+                <div class="grid grid-cols-2 gap-3">
+                  <button type="button" data-plan="per_storm" onclick="setSnowPlan('per_storm')" class="snow-plan-btn p-3.5 rounded-xl border-2 border-sky-400 bg-sky-500/10 text-left transition-all">
+                    <span class="block text-xs font-bold text-sky-400">Per-Storm / On-Demand</span>
+                    <span class="block text-xs text-slate-300 mt-0.5">Pay only when it snows</span>
+                  </button>
+                  <button type="button" data-plan="seasonal" onclick="setSnowPlan('seasonal')" class="snow-plan-btn p-3.5 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all">
+                    <span class="block text-xs font-bold text-white">Seasonal Priority Pass</span>
+                    <span class="block text-xs text-slate-400 mt-0.5">Automatic dispatch (2"+)</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-between gap-4">
+                <div>
+                  <span class="font-semibold text-sm text-white block">Add De-Icing &amp; Pet-Safe Salting?</span>
+                  <span class="text-xs text-slate-400">Treat driveway apron, steps, and main walkways</span>
+                </div>
+                <label class="relative inline-flex items-center cursor-pointer shrink-0">
+                  <input type="checkbox" id="snow-salt-toggle" onchange="updateEstimate()" class="sr-only peer" checked>
+                  <div class="w-12 h-6 bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-sky-400"></div>
+                </label>
+              </div>
+            </div>
+
+            <!-- MOVING OPTIONS -->
+            <div id="options-moving" class="hidden space-y-6">
+              <div>
+                <label class="block text-sm font-bold text-white mb-3">1. Move Size</label>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <button type="button" data-move="studio" onclick="setMoveSize('studio')" class="move-size-btn p-3 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all">
+                    <span class="block text-xs font-bold text-white">Studio / 1-Bedroom</span>
+                    <span class="block text-xs text-slate-400 mt-0.5">Apartment or small condo</span>
+                  </button>
+                  <button type="button" data-move="medium" onclick="setMoveSize('medium')" class="move-size-btn p-3 rounded-xl border-2 border-emerald-400 bg-emerald-500/10 text-left transition-all">
+                    <span class="block text-xs font-bold text-emerald-400">2–3 Bedroom Home</span>
+                    <span class="block text-xs text-slate-300 mt-0.5">Standard household move</span>
+                  </button>
+                  <button type="button" data-move="large" onclick="setMoveSize('large')" class="move-size-btn p-3 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all">
+                    <span class="block text-xs font-bold text-white">4+ Bedroom / Office</span>
+                    <span class="block text-xs text-slate-400 mt-0.5">Full-house / commercial</span>
+                  </button>
+                  <button type="button" data-move="labor" onclick="setMoveSize('labor')" class="move-size-btn p-3 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all">
+                    <span class="block text-xs font-bold text-white">Labor-Only Crew</span>
+                    <span class="block text-xs text-slate-400 mt-0.5">Load/unload POD or rental</span>
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-sm font-bold text-white mb-3">2. Distance</label>
+                <div class="grid grid-cols-2 gap-3">
+                  <button type="button" data-dist="local" onclick="setMoveDist('local')" class="move-dist-btn p-3.5 rounded-xl border-2 border-emerald-400 bg-emerald-500/10 text-left transition-all">
+                    <span class="block text-xs font-bold text-emerald-400">Local (Central WI)</span>
+                    <span class="block text-xs text-slate-300 mt-0.5">Within ~45 miles of Wausau</span>
+                  </button>
+                  <button type="button" data-dist="long" onclick="setMoveDist('long')" class="move-dist-btn p-3.5 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all">
+                    <span class="block text-xs font-bold text-white">Statewide / Long-Distance</span>
+                    <span class="block text-xs text-slate-400 mt-0.5">Anywhere in WI or Midwest</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Customer Contact Fields -->
+            <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="pt-4 border-t border-slate-800 space-y-4">
+              <p class="text-sm font-bold text-white">Where should we send your exact confirmation?</p>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="cust-name" class="block text-xs font-medium text-slate-400 mb-1">Full Name *</label>
+                  <input type="text" id="cust-name" required placeholder="Jane Doe" class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                </div>
+                <div>
+                  <label for="cust-phone" class="block text-xs font-medium text-slate-400 mb-1">Phone Number *</label>
+                  <input type="tel" id="cust-phone" required placeholder="(715) 555-0199" class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="cust-city" class="block text-xs font-medium text-slate-400 mb-1">City / Neighborhood *</label>
+                  <input type="text" id="cust-city" required placeholder="e.g., Wausau, Weston, Schofield" class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                </div>
+                <div>
+                  <label for="cust-date" class="block text-xs font-medium text-slate-400 mb-1">Preferred Date / Timing</label>
+                  <input type="date" id="cust-date" class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                </div>
+              </div>
+
+              <div>
+                <label for="cust-notes" class="block text-xs font-medium text-slate-400 mb-1">Job Details (Items, stairs, driveway notes, destination)</label>
+                <textarea id="cust-notes" rows="2" placeholder="Tell us what you need hauled, cleared, or moved..." class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-amber-500"></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-display font-extrabold text-base shadow-glow-amber transition-all">
+                Lock In Free Quote &amp; Request Callback
+              </button>
+            </form>
+          </div>
+
+          <!-- Right Live Estimate Summary Card -->
+          <div class="lg:col-span-5 bg-slate-900/90 p-6 sm:p-8 lg:p-10 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-semibold text-slate-300 mb-6">
+                <span>Live Estimate Summary</span>
+              </div>
+
+              <div class="p-6 rounded-2xl bg-slate-950 border border-slate-800">
+                <span class="text-xs uppercase tracking-wider font-bold text-slate-400 block" id="est-service-label">Junk Removal • 1/2 Truck Load</span>
+                <div class="mt-2 flex items-baseline gap-2">
+                  <span class="font-display font-extrabold text-4xl sm:text-5xl text-white" id="est-price-range">$260 – $340</span>
+                  <span class="text-xs text-slate-400" id="est-price-unit">est. ballpark</span>
+                </div>
+                <p class="text-xs text-slate-400 mt-3 leading-relaxed" id="est-description">
+                  Includes 2-person crew, loading, sweep-up, fuel, and standard Central WI disposal/recycling fees.
+                </p>
+              </div>
+
+              <div class="mt-6 space-y-3">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Included With Every Job:</h4>
+                <div class="flex items-center gap-2.5 text-sm text-slate-300">
+                  <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">✓</span>
+                  <span>Exact upfront confirmation before we lift a finger</span>
+                </div>
+                <div class="flex items-center gap-2.5 text-sm text-slate-300">
+                  <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">✓</span>
+                  <span>Full protection for driveways, lawns, floors &amp; walls</span>
+                </div>
+                <div class="flex items-center gap-2.5 text-sm text-slate-300">
+                  <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">✓</span>
+                  <span>Direct communication with our local Wausau crew</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Instant Text / Copy Summary Box -->
+            <div class="mt-8 pt-6 border-t border-slate-800 space-y-3">
+              <p class="text-xs text-slate-400">Want an even faster response? Copy this quote summary and text it to us:</p>
+              <div class="grid grid-cols-2 gap-2.5">
+                <button type="button" onclick="copyEstimateSummary()" id="copy-btn" class="py-3 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold text-xs transition-all">
+                  📋 Copy Quote Summary
+                </button>
+                <a href="tel:7156790912" class="py-3 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-amber-400 font-semibold text-xs text-center transition-all">
+                  📞 Call (715) 679-0912
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Submission Confirmation Banner (Hidden by default) -->
+        <div id="quote-confirmation" class="hidden bg-emerald-950/90 border-t border-emerald-500/40 p-6 sm:p-8">
+          <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center shrink-0 text-xl font-bold">
+                ✓
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-lg text-white">Quote Request Ready!</h3>
+                <p class="text-sm text-emerald-200/90 mt-1" id="confirmation-details">
+                  Thank you! Your estimate summary has been generated. For immediate dispatch, tap below to send via SMS or call (715) 679-0912.
+                </p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 w-full sm:w-auto">
+              <a id="sms-send-link" href="sms:7156790912" class="flex-1 sm:flex-initial px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm text-center transition-all">
+                Send via Text Message
+              </a>
+              <button type="button" onclick="document.getElementById('quote-confirmation').classList.add('hidden')" class="px-4 py-3 rounded-xl bg-slate-900 text-slate-300 text-sm font-medium">
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Central Wisconsin Service Area Section -->
+  <section id="service-area" class="py-20 lg:py-28 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 space-y-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-sky-400">Local Roots, Wide Reach</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+            Proudly Serving Wausau &amp; Central Wisconsin
+          </h2>
+          <p class="text-slate-400 text-base leading-relaxed">
+            Based right here in the Wausau metro area, we provide rapid-response junk removal and snow clearing across Marathon, Lincoln, Portage, and Wood counties—plus statewide Wisconsin and long-distance moving routes.
+          </p>
+
+          <!-- Filter Input -->
+          <div class="pt-2">
+            <label for="city-search" class="sr-only">Check your city</label>
+            <div class="relative">
+              <input type="text" id="city-search" oninput="filterCities()" placeholder="Type your city or town (e.g. Weston, Kronenwetter)..." class="w-full pl-11 pr-4 py-3.5 rounded-2xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-sky-400">
+              <svg class="w-5 h-5 text-slate-400 absolute left-4 top-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 text-xs text-slate-300 flex items-center gap-3">
+            <span class="text-amber-400 text-lg">🛣️</span>
+            <span><strong>Moving Beyond Central WI?</strong> We handle full-service moves to Madison, Milwaukee, Green Bay, Minneapolis, and nationwide.</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div id="cities-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <!-- Populated & filterable via JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Wausau Hauling Section -->
+  <section id="why-us" class="py-20 lg:py-24 bg-slate-900/50 border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">The Wausau Hauling Standard</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">
+          Why Central Wisconsin Homeowners &amp; Businesses Call Us First
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-3xl bg-slate-950 border border-slate-800">
+          <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl font-bold mb-4">🛡️</div>
+          <h3 class="font-display font-bold text-lg text-white">Property-First Care</h3>
+          <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+            We pad doorframes during moves, sweep driveways clean after junk hauling, and set snowblower skids so your lawn stays intact.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-3xl bg-slate-950 border border-slate-800">
+          <div class="w-12 h-12 rounded-2xl bg-sky-500/10 text-sky-400 flex items-center justify-center text-xl font-bold mb-4">⏱️</div>
+          <h3 class="font-display font-bold text-lg text-white">Dependable Arrival Windows</h3>
+          <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+            You get direct text/call updates when we're on the way—no waiting around all day wondering if a crew will show up.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-3xl bg-slate-950 border border-slate-800">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl font-bold mb-4">♻️</div>
+          <h3 class="font-display font-bold text-lg text-white">Eco-Conscious Disposal</h3>
+          <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+            Usable furniture and household goods are sorted for local Central WI donation centers, and metals/appliances are properly recycled.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-3xl bg-slate-950 border border-slate-800">
+          <div class="w-12 h-12 rounded-2xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-xl font-bold mb-4">🤝</div>
+          <h3 class="font-display font-bold text-lg text-white">Honest, Clear Pricing</h3>
+          <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+            Volume-based junk rates and clear moving/snow quotes with zero surprise fuel surcharges or hidden fees.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section id="reviews" class="py-20 lg:py-28 bg-slate-950 border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Local Reputation</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">
+            Trusted Across Marathon County &amp; Beyond
+          </h2>
+        </div>
+        <div class="flex items-center gap-3 bg-slate-900 border border-slate-800 px-5 py-3 rounded-2xl">
+          <div class="text-amber-400 text-lg tracking-tight">★★★★★</div>
+          <div class="text-xs text-slate-300">
+            <strong class="text-white block">5.0 Local Rating</strong>
+            <span>Wausau Hauling Services LLC</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Review 1 -->
+        <div class="p-7 rounded-3xl bg-slate-900 border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="text-amber-400 text-sm mb-4">★★★★★</div>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              "Called them to clear out an entire basement and garage in Wausau before listing our house. They showed up right on time, loaded everything in under two hours, and swept the concrete spotless. Worth every penny!"
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-white text-sm">Mark &amp; Brenda T.</p>
+              <p class="text-xs text-slate-400">Wausau, WI • Estate &amp; Garage Cleanout</p>
+            </div>
+            <span class="text-xs font-semibold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-full">Junk Removal</span>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="p-7 rounded-3xl bg-slate-900 border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="text-amber-400 text-sm mb-4">★★★★★</div>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              "Finally found a snow removal service in Weston that doesn't tear up the edge of our lawn! They snowblow the driveway, shovel the front steps clean, and salt when it's icy. Super reliable after heavy overnight snow."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-white text-sm">Sarah K.</p>
+              <p class="text-xs text-slate-400">Weston, WI • Residential Snow &amp; Ice</p>
+            </div>
+            <span class="text-xs font-semibold text-sky-400 bg-sky-500/10 px-2.5 py-1 rounded-full">Snow Removal</span>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="p-7 rounded-3xl bg-slate-900 border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="text-amber-400 text-sm mb-4">★★★★★</div>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              "Hired Wausau Hauling for our move from Rib Mountain down to Stevens Point. They wrapped every piece of furniture carefully, navigated tight stairs without a scratch, and beat other quotes by hundreds."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-white text-sm">David R.</p>
+              <p class="text-xs text-slate-400">Rib Mountain → Stevens Point</p>
+            </div>
+            <span class="text-xs font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full">Moving</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Media Hub Section -->
+  <section id="socials" class="py-20 bg-gradient-to-b from-slate-900 to-slate-950 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-slate-950 border border-slate-800 rounded-3xl p-8 sm:p-12 shadow-2xl">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Stay Connected With Our Crew</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">
+              Follow Our Recent Cleanouts, Moves &amp; Snow Routes
+            </h2>
+            <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
+              See before-and-after cleanout transformations, winter storm dispatch updates across Wausau, and seasonal specials on our social channels.
+            </p>
+          </div>
+          <a href="tel:7156790912" class="shrink-0 px-6 py-3.5 rounded-2xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white font-bold text-sm inline-flex items-center gap-2 transition-all">
+            <span>Message or Call: (715) 679-0912</span>
+          </a>
+        </div>
+
+        <!-- Social Media Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Facebook -->
+          <a href="https://www.facebook.com/wausauhauling" target="_blank" rel="noopener noreferrer" class="group p-5 rounded-2xl bg-slate-900/90 hover:bg-[#1877F2]/15 border border-slate-800 hover:border-[#1877F2]/60 transition-all flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-[#1877F2]/20 text-[#1877F2] flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-white group-hover:text-[#60A5FA] transition-colors">Facebook</h3>
+                <p class="text-xs text-slate-400">Wausau Hauling Services LLC</p>
+              </div>
+            </div>
+            <span class="text-slate-500 group-hover:text-white transition-colors">↗</span>
+          </a>
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/wausauhauling" target="_blank" rel="noopener noreferrer" class="group p-5 rounded-2xl bg-slate-900/90 hover:bg-pink-500/15 border border-slate-800 hover:border-pink-500/60 transition-all flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-pink-500/20 text-pink-400 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-white group-hover:text-pink-400 transition-colors">Instagram</h3>
+                <p class="text-xs text-slate-400">@wausauhauling</p>
+              </div>
+            </div>
+            <span class="text-slate-500 group-hover:text-white transition-colors">↗</span>
+          </a>
+
+          <!-- TikTok -->
+          <a href="https://www.tiktok.com/@wausauhauling" target="_blank" rel="noopener noreferrer" class="group p-5 rounded-2xl bg-slate-900/90 hover:bg-cyan-500/15 border border-slate-800 hover:border-cyan-400/60 transition-all flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-cyan-500/20 text-cyan-300 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/></svg>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-white group-hover:text-cyan-300 transition-colors">TikTok</h3>
+                <p class="text-xs text-slate-400">@wausauhauling • Time-Lapses</p>
+              </div>
+            </div>
+            <span class="text-slate-500 group-hover:text-white transition-colors">↗</span>
+          </a>
+
+          <!-- YouTube -->
+          <a href="https://www.youtube.com/@wausauhauling" target="_blank" rel="noopener noreferrer" class="group p-5 rounded-2xl bg-slate-900/90 hover:bg-red-500/15 border border-slate-800 hover:border-red-500/60 transition-all flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-red-500/20 text-red-400 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-white group-hover:text-red-400 transition-colors">YouTube</h3>
+                <p class="text-xs text-slate-400">Cleanout &amp; Snow Clearing Videos</p>
+              </div>
+            </div>
+            <span class="text-slate-500 group-hover:text-white transition-colors">↗</span>
+          </a>
+
+          <!-- Google Business Profile -->
+          <a href="https://www.google.com/search?q=Wausau+Hauling+Services+LLC" target="_blank" rel="noopener noreferrer" class="group p-5 rounded-2xl bg-slate-900/90 hover:bg-amber-500/15 border border-slate-800 hover:border-amber-400/60 transition-all flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0 font-display font-extrabold text-lg">
+                G
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-white group-hover:text-amber-400 transition-colors">Google Business</h3>
+                <p class="text-xs text-slate-400">Read Reviews &amp; Local Updates</p>
+              </div>
+            </div>
+            <span class="text-slate-500 group-hover:text-white transition-colors">↗</span>
+          </a>
+
+          <!-- Nextdoor -->
+          <a href="https://nextdoor.com" target="_blank" rel="noopener noreferrer" class="group p-5 rounded-2xl bg-slate-900/90 hover:bg-emerald-500/15 border border-slate-800 hover:border-emerald-400/60 transition-all flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-white group-hover:text-emerald-400 transition-colors">Nextdoor</h3>
+                <p class="text-xs text-slate-400">Recommended by Wausau Neighbors</p>
+              </div>
+            </div>
+            <span class="text-slate-500 group-hover:text-white transition-colors">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Footer -->
+  <footer class="bg-slate-950 border-t border-slate-800/90 pt-16 pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800/80">
+        <!-- Brand Info -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center font-display font-extrabold text-lg">
+              WH
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-white text-lg leading-tight">Wausau Hauling Services LLC</p>
+              <p class="text-xs text-amber-400 font-medium">Junk Removal • Snow Removal • Moving</p>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+            Central Wisconsin's dependable crew for full-service junk removal, precision snowblowing &amp; ice management, and local or long-distance moving.
+          </p>
+          <div class="pt-2 flex flex-wrap items-center gap-4 text-sm">
+            <a href="tel:7156790912" class="font-bold text-amber-400 hover:text-amber-300">📞 (715) 679-0912</a>
+            <span class="text-slate-700">•</span>
+            <a href="https://wausauhauling.com" class="text-slate-300 hover:text-white">wausauhauling.com</a>
+          </div>
+        </div>
+
+        <!-- Services Links -->
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Services</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li><button onclick="selectServiceAndScroll('junk')" class="hover:text-amber-400 transition-colors">Junk Removal &amp; Cleanouts</button></li>
+            <li><button onclick="selectServiceAndScroll('junk')" class="hover:text-amber-400 transition-colors">Appliance &amp; Estate Hauling</button></li>
+            <li><button onclick="selectServiceAndScroll('snow')" class="hover:text-sky-400 transition-colors">Snowblowing &amp; Shoveling</button></li>
+            <li><button onclick="selectServiceAndScroll('snow')" class="hover:text-sky-400 transition-colors">De-Icing &amp; Salting</button></li>
+            <li><button onclick="selectServiceAndScroll('moving')" class="hover:text-emerald-400 transition-colors">Local &amp; Long-Distance Moving</button></li>
+          </ul>
+        </div>
+
+        <!-- Service Area & Hours -->
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Service Area &amp; Hours</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li>Wausau, Weston, Schofield &amp; Rothschild</li>
+            <li>Rib Mountain, Kronenwetter &amp; Mosinee</li>
+            <li>Stevens Point, Merrill &amp; Marshfield</li>
+            <li class="pt-2 text-slate-300 font-medium">Mon – Sun: 7:00 AM – 8:00 PM</li>
+            <li class="text-sky-400 text-xs font-semibold">24/7 Winter Storm Snow Dispatch</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© <span id="current-year"></span> Wausau Hauling Services LLC. All rights reserved.</p>
+        <p>Locally Owned &amp; Operated in Wausau, Wisconsin</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Action Bar -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-slate-950/95 backdrop-blur-lg border-t border-slate-800 p-3 grid grid-cols-2 gap-3">
+    <a href="tel:7156790912" class="py-3 px-4 rounded-xl bg-slate-900 border border-slate-700 text-white font-display font-bold text-sm flex items-center justify-center gap-2">
+      <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+      <span>Call Now</span>
+    </a>
+    <a href="#estimator" class="py-3 px-4 rounded-xl bg-amber-500 text-slate-950 font-display font-extrabold text-sm flex items-center justify-center gap-1.5 shadow-glow-amber">
+      <span>Free Estimate</span>
+      <span>→</span>
+    </a>
+  </div>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // Set current year in footer
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Estimator State
+    const state = {
+      service: 'junk',
+      junkLoad: 'half',
+      snowProp: 'standard',
+      snowPlan: 'per_storm',
+      moveSize: 'medium',
+      moveDist: 'local'
+    };
+
+    const pricingData = {
+      junk: {
+        single: { label: 'Single Item / Minimum Load', min: 95, max: 145, desc: 'Ideal for 1 bulky appliance, mattress, sofa, or small curbside pile.' },
+        quarter: { label: '1/4 Truck Load', min: 175, max: 235, desc: 'Fits ~2 pickup truck beds. Great for closet cleanouts or light yard debris.' },
+        half: { label: '1/2 Truck Load', min: 260, max: 340, desc: 'Includes 2-person crew, loading, sweep-up, fuel, and standard Central WI disposal/recycling fees.' },
+        three_quarter: { label: '3/4 Truck Load', min: 375, max: 465, desc: 'Great for large basement cleanouts, garage overhauls, or remodeling debris.' },
+        full: { label: 'Full Truck Load', min: 495, max: 625, desc: 'Maximum volume capacity for whole-home estate cleanouts or multi-room projects.' }
+      },
+      snow: {
+        standard: {
+          per_storm: { label: 'Standard Driveway • Per-Storm', min: 45, max: 65, unit: 'per visit', desc: 'Precision snowblowing of up to 2-car driveway plus front walkway clearing.' },
+          seasonal: { label: 'Standard Driveway • Seasonal', min: 475, max: 625, unit: 'full season', desc: 'Priority automatic dispatch after 2"+ snowfalls all winter long.' }
+        },
+        large: {
+          per_storm: { label: 'Large / Corner Lot • Per-Storm', min: 65, max: 95, unit: 'per visit', desc: '3+ car or circular driveway plus extended city sidewalks & porch clearing.' },
+          seasonal: { label: 'Large / Corner Lot • Seasonal', min: 650, max: 850, unit: 'full season', desc: 'Priority winter coverage for larger residential lots and corner sidewalks.' }
+        },
+        commercial: {
+          per_storm: { label: 'Commercial / Multi-Unit • Per-Storm', min: 95, max: 175, unit: 'per visit', desc: 'Duplexes, apartment parking, and small business storefronts cleared before opening.' },
+          seasonal: { label: 'Commercial / Multi-Unit • Seasonal', min: 950, max: 1650, unit: 'full season', desc: 'Dedicated commercial route priority with dependable storm response.' }
+        }
+      },
+      moving: {
+        studio: {
+          local: { label: 'Studio / 1-Bedroom • Local', min: 275, max: 425, desc: '2-person moving crew, protective blankets, floor runners, and local Central WI transport.' },
+          long: { label: 'Studio / 1-Bedroom • Statewide/Long-Dist.', min: 650, max: 1150, desc: 'Direct dedicated transport anywhere in Wisconsin or neighboring states.' }
+        },
+        medium: {
+          local: { label: '2–3 Bedroom Home • Local', min: 475, max: 775, desc: 'Full household loading, furniture padding/wrapping, transport, and room-by-room placement.' },
+          long: { label: '2–3 Bedroom Home • Statewide/Long-Dist.', min: 1150, max: 2100, desc: 'Dedicated truck & crew for seamless statewide or long-distance relocations.' }
+        },
+        large: {
+          local: { label: '4+ Bedroom / Office • Local', min: 825, max: 1350, desc: 'Heavy-duty crew for larger homes, multi-level properties, or commercial office moves.' },
+          long: { label: '4+ Bedroom / Office • Statewide/Long-Dist.', min: 1850, max: 3200, desc: 'Full-scale long-distance relocation with dedicated scheduling.' }
+        },
+        labor: {
+          local: { label: 'Labor-Only Crew (Load / Unload)', min: 180, max: 320, desc: 'Experienced moving muscle to safely load or unload your POD, U-Haul, or rental truck.' },
+          long: { label: 'Labor-Only Crew (Extended Hours)', min: 240, max: 420, desc: 'Multi-hour loading/unloading crew with straps, dollies, and furniture protection.' }
+        }
+      }
+    };
+
+    function selectServiceAndScroll(service) {
+      switchEstimatorTab(service);
+      document.getElementById('estimator').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function switchEstimatorTab(service) {
+      state.service = service;
+
+      // Update Tab Styling
+      const tabs = {
+        junk: { el: document.getElementById('tab-junk'), activeClass: 'border-amber-500 text-amber-400 bg-slate-950' },
+        snow: { el: document.getElementById('tab-snow'), activeClass: 'border-sky-400 text-sky-400 bg-slate-950' },
+        moving: { el: document.getElementById('tab-moving'), activeClass: 'border-emerald-400 text-emerald-400 bg-slate-950' }
+      };
+
+      Object.keys(tabs).forEach(key => {
+        const t = tabs[key];
+        t.el.className = 'py-4 px-3 sm:px-6 font-display font-bold text-xs sm:text-base flex items-center justify-center gap-2 border-b-2 transition-all ' +
+          (key === service ? t.activeClass : 'border-transparent text-slate-400 hover:text-white');
+      });
+
+      // Show/Hide Option Panels
+      document.getElementById('options-junk').classList.toggle('hidden', service !== 'junk');
+      document.getElementById('options-snow').classList.toggle('hidden', service !== 'snow');
+      document.getElementById('options-moving').classList.toggle('hidden', service !== 'moving');
+
+      updateEstimate();
+    }
+
+    function setJunkLoad(load) {
+      state.junkLoad = load;
+      document.querySelectorAll('.junk-load-btn').forEach(btn => {
+        const isSelected = btn.dataset.load === load;
+        btn.className = isSelected
+          ? 'junk-load-btn p-3 rounded-xl border-2 border-amber-500 bg-amber-500/10 text-left transition-all'
+          : 'junk-load-btn p-3 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all';
+      });
+      updateEstimate();
+    }
+
+    function setSnowProp(prop) {
+      state.snowProp = prop;
+      document.querySelectorAll('.snow-prop-btn').forEach(btn => {
+        const isSelected = btn.dataset.prop === prop;
+        btn.className = isSelected
+          ? 'snow-prop-btn p-3.5 rounded-xl border-2 border-sky-400 bg-sky-500/10 text-left transition-all'
+          : 'snow-prop-btn p-3.5 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all';
+      });
+      updateEstimate();
+    }
+
+    function setSnowPlan(plan) {
+      state.snowPlan = plan;
+      document.querySelectorAll('.snow-plan-btn').forEach(btn => {
+        const isSelected = btn.dataset.plan === plan;
+        btn.className = isSelected
+          ? 'snow-plan-btn p-3.5 rounded-xl border-2 border-sky-400 bg-sky-500/10 text-left transition-all'
+          : 'snow-plan-btn p-3.5 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all';
+      });
+      updateEstimate();
+    }
+
+    function setMoveSize(size) {
+      state.moveSize = size;
+      document.querySelectorAll('.move-size-btn').forEach(btn => {
+        const isSelected = btn.dataset.move === size;
+        btn.className = isSelected
+          ? 'move-size-btn p-3 rounded-xl border-2 border-emerald-400 bg-emerald-500/10 text-left transition-all'
+          : 'move-size-btn p-3 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all';
+      });
+      updateEstimate();
+    }
+
+    function setMoveDist(dist) {
+      state.moveDist = dist;
+      document.querySelectorAll('.move-dist-btn').forEach(btn => {
+        const isSelected = btn.dataset.dist === dist;
+        btn.className = isSelected
+          ? 'move-dist-btn p-3.5 rounded-xl border-2 border-emerald-400 bg-emerald-500/10 text-left transition-all'
+          : 'move-dist-btn p-3.5 rounded-xl border border-slate-700 bg-slate-900 text-left transition-all';
+      });
+      updateEstimate();
+    }
+
+    function updateEstimate() {
+      const labelEl = document.getElementById('est-service-label');
+      const priceEl = document.getElementById('est-price-range');
+      const unitEl = document.getElementById('est-price-unit');
+      const descEl = document.getElementById('est-description');
+
+      if (state.service === 'junk') {
+        const item = pricingData.junk[state.junkLoad];
+        const heavyAddon = document.getElementById('junk-heavy-toggle').checked ? 45 : 0;
+        labelEl.textContent = 'Junk Removal • ' + item.label;
+        priceEl.textContent = `$${item.min + heavyAddon} – $${item.max + heavyAddon}`;
+        unitEl.textContent = 'est. ballpark';
+        descEl.textContent = item.desc + (heavyAddon ? ' Includes specialty heavy-item handling.' : '');
+      } else if (state.service === 'snow') {
+        const item = pricingData.snow[state.snowProp][state.snowPlan];
+        const saltChecked = document.getElementById('snow-salt-toggle').checked;
+        const saltAddon = saltChecked ? (state.snowPlan === 'seasonal' ? 120 : 15) : 0;
+        labelEl.textContent = 'Snow Removal • ' + item.label;
+        priceEl.textContent = `$${item.min + saltAddon} – $${item.max + saltAddon}`;
+        unitEl.textContent = item.unit;
+        descEl.textContent = item.desc + (saltChecked ? ' Includes de-icing & salting treatment.' : '');
+      } else if (state.service === 'moving') {
+        const item = pricingData.moving[state.moveSize][state.moveDist];
+        labelEl.textContent = 'Moving • ' + item.label;
+        priceEl.textContent = `$${item.min} – $${item.max}`;
+        unitEl.textContent = 'est. ballpark';
+        descEl.textContent = item.desc;
+      }
+    }
+
+    function getSummaryText() {
+      const serviceLabel = document.getElementById('est-service-label').textContent;
+      const priceRange = document.getElementById('est-price-range').textContent;
+      const name = document.getElementById('cust-name').value.trim();
+      const city = document.getElementById('cust-city').value.trim();
+      const date = document.getElementById('cust-date').value;
+      const notes = document.getElementById('cust-notes').value.trim();
+
+      let text = `Hi Wausau Hauling Services LLC! I'd like a quote:\n• Service: ${serviceLabel}\n• Ballpark Shown: ${priceRange}`;
+      if (name) text += `\n• Name: ${name}`;
+      if (city) text += `\n• Location: ${city}`;
+      if (date) text += `\n• Date: ${date}`;
+      if (notes) text += `\n• Notes: ${notes}`;
+      return text;
+    }
+
+    function copyEstimateSummary() {
+      const summary = getSummaryText();
+      const tempTextarea = document.createElement('textarea');
+      tempTextarea.value = summary;
+      document.body.appendChild(tempTextarea);
+      tempTextarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempTextarea);
+
+      const btn = document.getElementById('copy-btn');
+      const originalText = btn.textContent;
+      btn.textContent = '✓ Copied to Clipboard!';
+      btn.classList.add('border-emerald-500', 'text-emerald-400');
+      setTimeout(() => {
+        btn.textContent = originalText;
+        btn.classList.remove('border-emerald-500', 'text-emerald-400');
+      }, 2500);
+    }
+
+    function handleQuoteSubmit(e) {
+      e.preventDefault();
+      const summary = getSummaryText();
+      const smsLink = document.getElementById('sms-send-link');
+      smsLink.href = `sms:7156790912?body=${encodeURIComponent(summary)}`;
+
+      const name = document.getElementById('cust-name').value.trim();
+      const serviceLabel = document.getElementById('est-service-label').textContent;
+      document.getElementById('confirmation-details').textContent =
+        `Thanks, ${name}! Your quote request for ${serviceLabel} is ready. Tap "Send via Text Message" to dispatch directly to (715) 679-0912 or call us anytime.`;
+
+      const banner = document.getElementById('quote-confirmation');
+      banner.classList.remove('hidden');
+      banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    // Service Area Cities Directory
+    const serviceCities = [
+      { name: 'Wausau', badge: 'HQ / Core', highlight: true },
+      { name: 'Weston', badge: 'Core Zone', highlight: true },
+      { name: 'Schofield', badge: 'Core Zone', highlight: true },
+      { name: 'Rothschild', badge: 'Core Zone', highlight: true },
+      { name: 'Rib Mountain', badge: 'Core Zone', highlight: true },
+      { name: 'Kronenwetter', badge: 'Core Zone', highlight: true },
+      { name: 'Mosinee', badge: 'Central WI', highlight: false },
+      { name: 'Merrill', badge: 'North Central', highlight: false },
+      { name: 'Stevens Point', badge: 'Central WI', highlight: false },
+      { name: 'Marshfield', badge: 'Central WI', highlight: false },
+      { name: 'Tomahawk', badge: 'Northwoods', highlight: false },
+      { name: 'Wisconsin Rapids', badge: 'Central WI', highlight: false },
+      { name: 'Plover', badge: 'Central WI', highlight: false },
+      { name: 'Marathon City', badge: 'Marathon Co.', highlight: false },
+      { name: 'Statewide WI Moves', badge: 'Long-Distance', highlight: false }
+    ];
+
+    function renderCities(filterText = '') {
+      const grid = document.getElementById('cities-grid');
+      const query = filterText.toLowerCase().trim();
+      const filtered = serviceCities.filter(c => c.name.toLowerCase().includes(query));
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full p-6 rounded-2xl bg-slate-900 border border-slate-800 text-center">
+            <p class="text-sm text-slate-300">We frequently travel across Wisconsin for hauling and moves! Call <a href="tel:7156790912" class="text-amber-400 font-bold underline">(715) 679-0912</a> to confirm coverage in "${filterText}".</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(city => `
+        <div class="p-4 rounded-2xl bg-slate-900/90 border ${city.highlight ? 'border-slate-700' : 'border-slate-800/80'} flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-display font-bold text-white text-sm">${city.name}</span>
+            <span class="w-2 h-2 rounded-full ${city.highlight ? 'bg-amber-400' : 'bg-sky-400'}"></span>
+          </div>
+          <span class="text-[11px] text-slate-400 mt-1">${city.badge}</span>
+        </div>
+      `).join('');
+    }
+
+    function filterCities() {
+      const val = document.getElementById('city-search').value;
+      renderCities(val);
+    }
+
+    // Initialize defaults
+    renderCities();
+    updateEstimate();
+  </script>
+</body>
+</html>
+```
