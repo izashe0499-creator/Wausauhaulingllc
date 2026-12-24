@@ -171,6 +171,22 @@
               "@type": "Answer",
               "text": "We provide commercial-grade snowblowing for driveways, walkways, porches, and small business entryways across Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, and Mosinee. Unlike heavy plow blades that can scrape pavers or tear up turf, snowblowing cleanly throws snow clear of edges, paired with pet- and concrete-safe purple ice melt salt."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "Are you licensed and insured, and what payment methods do you accept?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Wausau Hauling Services LLC is a licensed and fully insured Wisconsin business. We accept cash, check, major credit/debit cards, Venmo, and Zelle upon completion of your job."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer same-day junk removal or emergency snow clearing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, same-day and next-day appointments are frequently available for junk removal, single-item deliveries, and on-demand snowblowing across Wausau, Rothschild, Weston, and Schofield. Call or text 715-679-0912 for immediate dispatch availability."
+            }
           }
         ]
       }
@@ -197,13 +213,13 @@
         transform: translateY(0);
       }
     }
-    /* Ensure bottom floating contact bar never covers footer content on mobile or desktop */
+    /* Generous bottom padding so raised floating contact bar never covers footer content */
     body {
-      padding-bottom: 108px;
+      padding-bottom: 148px;
     }
     @media (min-width: 768px) {
       body {
-        padding-bottom: 100px;
+        padding-bottom: 136px;
       }
     }
   </style>
@@ -249,11 +265,12 @@
 
         <!-- Desktop Horizontal Menu (lg and up) -->
         <nav class="hidden lg:flex items-center gap-1" aria-label="Main Desktop Navigation">
-          <a href="#home" data-route="home" class="nav-link desktop-nav-item px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors">Home</a>
-          <a href="#junk-removal" data-route="junk-removal" class="nav-link desktop-nav-item px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors">Junk Removal</a>
-          <a href="#moving" data-route="moving" class="nav-link desktop-nav-item px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors">Moving Services</a>
-          <a href="#snow-removal" data-route="snow-removal" class="nav-link desktop-nav-item px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors">Snow Removal</a>
-          <a href="#service-areas" data-route="service-areas" class="nav-link desktop-nav-item px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors">Service Areas</a>
+          <a href="#home" data-route="home" class="nav-link desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold transition-colors">Home</a>
+          <a href="#junk-removal" data-route="junk-removal" class="nav-link desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold transition-colors">Junk Removal</a>
+          <a href="#moving" data-route="moving" class="nav-link desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold transition-colors">Moving</a>
+          <a href="#snow-removal" data-route="snow-removal" class="nav-link desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold transition-colors">Snow Removal</a>
+          <a href="#service-areas" data-route="service-areas" class="nav-link desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold transition-colors">Service Areas</a>
+          <a href="#faq" data-route="faq" class="nav-link desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold transition-colors">FAQ &amp; Pricing</a>
           <a href="#quote" data-route="quote" class="nav-link ml-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm shadow-sm transition-all">Get Free Quote</a>
         </nav>
 
@@ -306,7 +323,11 @@
         </a>
         <a href="#service-areas" data-route="service-areas" class="nav-link mobile-nav-item flex items-center justify-between px-4 py-3.5 rounded-xl text-base font-semibold transition-colors">
           <span>Service Areas (Central WI)</span>
-          <span class="text-xs text-slate-400">12+ Cities</span>
+          <span class="text-xs text-slate-400">14+ Cities</span>
+        </a>
+        <a href="#faq" data-route="faq" class="nav-link mobile-nav-item flex items-center justify-between px-4 py-3.5 rounded-xl text-base font-semibold transition-colors">
+          <span>FAQ &amp; Pricing (Q&amp;A)</span>
+          <span class="text-xs text-amber-400">Answers &amp; Rates</span>
         </a>
         <a href="#quote" data-route="quote" class="nav-link mobile-nav-item flex items-center justify-between px-4 py-3.5 rounded-xl text-base font-bold bg-amber-500 text-slate-950 mt-2">
           <span>Get a Free Quote / Contact</span>
@@ -317,7 +338,7 @@
   </header>
 
   <!-- MAIN MULTI-PAGE CONTENT CONTAINER -->
-  <main id="app-main" class="min-h-screen">
+  <main id="app-main" class="min-h-screen pb-8">
 
     <!-- ===================================================================== -->
     <!-- PAGE 1: HOME                                                          -->
@@ -456,8 +477,11 @@
               </p>
             </div>
             <div class="shrink-0 flex flex-col sm:flex-row lg:flex-col gap-3">
+              <a href="#faq" data-route="faq" class="nav-link px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 font-bold text-sm text-center transition-colors">
+                Read Pricing &amp; Q&amp;A
+              </a>
               <a href="#service-areas" data-route="service-areas" class="nav-link px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 font-bold text-sm text-center transition-colors">
-                See All 12+ Service Cities
+                See All Service Cities
               </a>
               <a href="#quote" data-route="quote" class="nav-link px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm text-center transition-colors">
                 Get Instant Quote
@@ -943,10 +967,152 @@
       </div>
     </section>
 
+    <!-- ===================================================================== -->
+    <!-- PAGE 7: FAQ & PRICING (Q&A FOR GOOGLE AI OVERVIEW & CUSTOMERS)        -->
+    <!-- ===================================================================== -->
+    <section id="page-faq" class="page-view" aria-labelledby="faq-heading">
+      <div class="bg-slate-900 text-white py-12 sm:py-16 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">Transparent Rates &amp; Direct Answers</div>
+          <h1 id="faq-heading" class="text-3xl sm:text-5xl font-black tracking-tight mb-4">Frequently Asked Questions &amp; Pricing Guide</h1>
+          <p class="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed">
+            Clear answers on junk removal pricing, local and statewide Wisconsin moving rates, winter snowblowing &amp; bulk purple ice melt salt in Wausau, Rothschild, Weston, and Schofield, plus scheduling and insurance details.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-10">
+
+        <!-- Quick Category Jump Pills -->
+        <div class="flex flex-wrap gap-2.5">
+          <a href="#qa-junk" class="px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-amber-500 text-slate-800 font-bold text-xs sm:text-sm shadow-sm transition-colors">Junk Removal Rates</a>
+          <a href="#qa-moving" class="px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-amber-500 text-slate-800 font-bold text-xs sm:text-sm shadow-sm transition-colors">Moving &amp; Delivery Q&amp;A</a>
+          <a href="#qa-snow" class="px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-amber-500 text-slate-800 font-bold text-xs sm:text-sm shadow-sm transition-colors">Snowblowing &amp; Ice Melt</a>
+          <a href="#qa-general" class="px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-amber-500 text-slate-800 font-bold text-xs sm:text-sm shadow-sm transition-colors">Licensing, Insurance &amp; Payment</a>
+        </div>
+
+        <!-- Category 1: Junk Removal Q&A -->
+        <div id="qa-junk" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Division 1</span>
+            <h2 class="text-2xl font-extrabold text-slate-900 mt-1">Junk Removal &amp; Cleanout Pricing Q&amp;A</h2>
+          </div>
+
+          <div class="space-y-5">
+            <div class="border-b border-slate-100 pb-5">
+              <h3 class="text-lg font-extrabold text-slate-900">Q: How much does junk removal cost in Wausau, WI?</h3>
+              <p class="text-slate-700 text-sm sm:text-base leading-relaxed mt-2">
+                <strong>A:</strong> Junk removal in Wausau and Central Wisconsin is priced transparently by <strong>volume</strong>—meaning you only pay for how much space your items occupy in our dump trailer or box truck. Pricing starts at a low single-item / curbside minimum (ideal for one couch, fridge, or mattress) and scales clearly to 1/4, 1/2, 3/4, and full 16-yard loads. Every quote includes heavy lifting from anywhere on your property, loading, broom sweep-up, and Marathon County landfill or recycling disposal fees with zero hidden surcharges.
+              </p>
+            </div>
+
+            <div class="border-b border-slate-100 pb-5">
+              <h3 class="text-lg font-extrabold text-slate-900">Q: Can I text a picture for an exact junk removal estimate?</h3>
+              <p class="text-slate-700 text-sm sm:text-base leading-relaxed mt-2">
+                <strong>A:</strong> Yes! Text photos of your pile, garage, or bulky items to <strong>(715) 679-0912</strong> between 6:00 AM and 9:00 PM. Our dispatch team typically replies within 15 minutes with a firm price range and same-day or next-day pickup windows.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">Q: What items can you haul away—and is there anything you cannot take?</h3>
+              <p class="text-slate-700 text-sm sm:text-base leading-relaxed mt-2">
+                <strong>A:</strong> We haul almost all non-hazardous residential and commercial items: furniture, mattresses, refrigerators, freezers, washers/dryers, electronics/TVs, yard debris, scrap metal, car/truck tires, and broken concrete or remodel debris. Per Wisconsin DNR regulations, we cannot haul wet paint, liquid chemicals, fuel, asbestos, or medical/biohazard waste.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2: Moving Services Q&A -->
+        <div id="qa-moving" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Division 2</span>
+            <h2 class="text-2xl font-extrabold text-slate-900 mt-1">Local &amp; Statewide Wisconsin Moving Q&amp;A</h2>
+          </div>
+
+          <div class="space-y-5">
+            <div class="border-b border-slate-100 pb-5">
+              <h3 class="text-lg font-extrabold text-slate-900">Q: How are local Wausau moves and statewide Wisconsin moves priced?</h3>
+              <p class="text-slate-700 text-sm sm:text-base leading-relaxed mt-2">
+                <strong>A:</strong> Local moves within Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, and Mosinee are billed at straightforward hourly crew + truck rates with no surprise stair or shrink-wrap fees. Long-distance statewide moves (such as Wausau to Madison, Milwaukee, Green Bay, Appleton, Eau Claire, or Northern Wisconsin) are quoted as guaranteed flat-rate or transparent point-to-point estimates with dedicated same-truck delivery.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">Q: Will you move just one heavy item or load our rental U-Haul / PODS container?</h3>
+              <p class="text-slate-700 text-sm sm:text-base leading-relaxed mt-2">
+                <strong>A:</strong> Absolutely. We offer single-item delivery (couches, refrigerators, gun safes, treadmills, Facebook Marketplace pickups) as well as labor-only loading and unloading for U-Haul, Penske, Budget trucks, and storage units.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 3: Snow Removal Q&A -->
+        <div id="qa-snow" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Division 3</span>
+            <h2 class="text-2xl font-extrabold text-slate-900 mt-1">Snowblowing &amp; Bulk Purple Ice Melt Salt Q&amp;A</h2>
+          </div>
+
+          <div class="space-y-5">
+            <div class="border-b border-slate-100 pb-5">
+              <h3 class="text-lg font-extrabold text-slate-900">Q: Which cities do you cover for residential and commercial snow removal?</h3>
+              <p class="text-slate-700 text-sm sm:text-base leading-relaxed mt-2">
+                <strong>A:</strong> Our winter snowblowing and salting routes cover <strong>Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, and Mosinee</strong>. Both per-push (2&quot;+ trigger) and full-season priority contracts are available.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">Q: What makes your snowblowing and bulk purple ice melt salt better for driveways?</h3>
+              <p class="text-slate-700 text-sm sm:text-base leading-relaxed mt-2">
+                <strong>A:</strong> Heavy steel plow blades can gouge asphalt, chip decorative concrete, and tear up lawn edges. Our commercial two-stage snowblowers throw snow cleanly away from your driveway and clear heavy city plow ridges at the street without surface damage. We follow up with commercial-grade purple ice melt salt rated down to -15&deg;F that is safer for concrete and pets.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 4: General, Insurance & Payments Q&A -->
+        <div id="qa-general" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Company &amp; Booking</span>
+            <h2 class="text-2xl font-extrabold text-slate-900 mt-1">Licensing, Insurance &amp; Payment Options</h2>
+          </div>
+
+          <div class="space-y-5">
+            <div class="border-b border-slate-100 pb-5">
+              <h3 class="text-lg font-extrabold text-slate-900">Q: Is Wausau Hauling Services LLC licensed and insured?</h3>
+              <p class="text-slate-700 text-sm sm:text-base leading-relaxed mt-2">
+                <strong>A:</strong> Yes. Wausau Hauling Services LLC (DBA Wausau Hauling &amp; Snow Removal Services) is a registered, licensed, and fully insured Wisconsin LLC carrying commercial general liability and auto coverage for your complete peace of mind.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">Q: What payment methods do you accept?</h3>
+              <p class="text-slate-700 text-sm sm:text-base leading-relaxed mt-2">
+                <strong>A:</strong> Payment is due only after your job is completed to your 100% satisfaction. We accept cash, local checks, all major credit and debit cards, Venmo, and Zelle.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom CTA Card -->
+        <div class="bg-slate-900 text-white rounded-2xl p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div>
+            <h2 class="text-2xl font-extrabold">Still Have a Question or Ready for Your Free Quote?</h2>
+            <p class="text-slate-300 text-sm sm:text-base mt-1">Call or text <strong>(715) 679-0912</strong> directly—or request your estimate online in 60 seconds.</p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="tel:7156790912" class="px-5 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold text-sm">Call 715-679-0912</a>
+            <a href="#quote" data-route="quote" class="nav-link px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm">Get Free Quote</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
   </main>
 
   <!-- FOOTER -->
-  <footer class="bg-slate-950 text-slate-400 border-t border-slate-800">
+  <footer class="bg-slate-950 text-slate-400 border-t border-slate-800 pb-36">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
         <div>
@@ -965,21 +1131,45 @@
             <li><a href="#moving" data-route="moving" class="nav-link hover:text-amber-400 transition-colors">Moving Services (Local &amp; WI)</a></li>
             <li><a href="#snow-removal" data-route="snow-removal" class="nav-link hover:text-amber-400 transition-colors">Snow Removal &amp; Ice Melt</a></li>
             <li><a href="#service-areas" data-route="service-areas" class="nav-link hover:text-amber-400 transition-colors">Service Areas</a></li>
+            <li><a href="#faq" data-route="faq" class="nav-link hover:text-amber-400 transition-colors">FAQ &amp; Pricing (Q&amp;A)</a></li>
             <li><a href="#quote" data-route="quote" class="nav-link hover:text-amber-400 transition-colors">Get a Free Quote</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Central WI Cities</h4>
-  <!-- FLOATING HIGH-VISIBILITY BOTTOM CONTACT BAR (Spaced above bottom edge) -->
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Central WI Service Cities</h4>
+          <p class="text-xs leading-relaxed text-slate-300">
+            Wausau &bull; Schofield &bull; Weston &bull; Rothschild &bull; Rib Mountain &bull; Kronenwetter &bull; Mosinee &bull; Stevens Point &bull; Marshfield &bull; Merrill &bull; Tomahawk &bull; Antigo &bull; Wittenberg &bull; Wisconsin Rapids &bull; Statewide WI Moving
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Direct Contact</h4>
+          <ul class="space-y-2 text-xs">
+            <li><strong class="text-white">Call / Text:</strong> <a href="tel:7156790912" class="text-amber-400 hover:underline font-bold">(715) 679-0912</a></li>
+            <li><strong class="text-white">Hours:</strong> Open 7 Days, 6:00 AM – 9:00 PM</li>
+            <li><strong class="text-white">Location:</strong> Wausau / Schofield, WI 54401</li>
+            <li><strong class="text-white">Website:</strong> wausauhauling.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-slate-800 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <div>&copy; <span id="current-year">2026</span> Wausau Hauling Services LLC (DBA Wausau Hauling &amp; Snow Removal Services). All rights reserved.</div>
+        <div>Licensed &amp; Insured &bull; 5.0-Star Rated in Central Wisconsin</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING HIGH-VISIBILITY BOTTOM CONTACT BAR (Raised to clear mobile browser bars) -->
   <div
     id="bottom-contact-bar"
     role="region"
     aria-label="Quick Contact Actions"
-    style="bottom: calc(16px + env(safe-area-inset-bottom, 0px));"
+    style="bottom: calc(36px + env(safe-area-inset-bottom, 0px));"
     class="fixed inset-x-3 sm:inset-x-6 lg:inset-x-0 z-40 pointer-events-none"
   >
-    <div class="max-w-5xl mx-auto pointer-events-auto bg-slate-950/95 backdrop-blur-md border-2 border-amber-500 rounded-2xl shadow-[0_10px_30px_rgba(0,0,0,0.55)] px-2.5 py-2.5 sm:px-4 sm:py-3">
+    <div class="max-w-5xl mx-auto pointer-events-auto bg-slate-950/95 backdrop-blur-md border-2 border-amber-500 rounded-2xl shadow-[0_12px_34px_rgba(0,0,0,0.65)] px-2.5 py-2.5 sm:px-4 sm:py-3">
       <div class="grid grid-cols-3 gap-2 sm:gap-3.5 items-center">
         
         <!-- 1. One-Tap Call -->
@@ -1023,7 +1213,7 @@
   <!-- CLIENT-SIDE MULTI-PAGE ROUTER, HAMBURGER MENU & QUOTE HANDLER -->
   <script>
     (function () {
-      const VALID_ROUTES = ['home', 'junk-removal', 'moving', 'snow-removal', 'service-areas', 'quote'];
+      const VALID_ROUTES = ['home', 'junk-removal', 'moving', 'snow-removal', 'service-areas', 'faq', 'quote'];
 
       const PAGE_TITLES = {
         'home': 'Wausau Hauling Services LLC | Junk Removal, Moving & Snow Removal in Central WI',
@@ -1031,161 +1221,19 @@
         'moving': 'Moving Services in Wausau & Statewide WI | Wausau Hauling Services LLC',
         'snow-removal': 'Snow Removal & Ice Melt in Greater Wausau | Wausau Hauling Services LLC',
         'service-areas': 'Service Areas in Central Wisconsin | Wausau Hauling Services LLC',
+        'faq': 'FAQ & Pricing Guide (Q&A) | Wausau Hauling Services LLC',
         'quote': 'Get a Free Quote | Wausau Hauling Services LLC (715-679-0912)'
       };
 
       // Toggle Hamburger Drawer reliably
-      function setMenuOpen(isOpen) {
-        const hamburgerBtn = document.getElementById('hamburger-btn');
-        const mobileDrawer = document.getElementById('mobile-nav-drawer');
-        const iconOpen = document.getElementById('icon-menu-open');
-        const iconClose = document.getElementById('icon-menu-close');
-        if (!hamburgerBtn || !mobileDrawer) return;
-
-        hamburgerBtn.setAttribute('aria-expanded', String(isOpen));
-        if (isOpen) {
-          mobileDrawer.classList.remove('hidden');
-          if (iconOpen) iconOpen.classList.add('hidden');
-          if (iconClose) iconClose.classList.remove('hidden');
-        } else {
-          mobileDrawer.classList.add('hidden');
-          if (iconOpen) iconOpen.classList.remove('hidden');
-          if (iconClose) iconClose.classList.add('hidden');
-        }
-      }
-
-      // Global handler invoked directly by inline onclick & keyboard/touch events
-      window.toggleMobileMenu = function (event) {
-        if (event) {
-          event.preventDefault();
-          event.stopPropagation();
-        }
-        const hamburgerBtn = document.getElementById('hamburger-btn');
-        if (!hamburgerBtn) return;
-        const currentlyOpen = hamburgerBtn.getAttribute('aria-expanded') === 'true';
-        setMenuOpen(!currentlyOpen);
-      };
-
-      // Close mobile drawer when tapping outside header
-      document.addEventListener('click', function (event) {
-        const header = document.querySelector('header');
-        const hamburgerBtn = document.getElementById('hamburger-btn');
-        if (
-          header &&
-          hamburgerBtn &&
-          hamburgerBtn.getAttribute('aria-expanded') === 'true' &&
-          !header.contains(event.target)
-        ) {
-          setMenuOpen(false);
-        }
-      });
-
-      // Navigate between dedicated pages cleanly
-      function navigateTo(route, updateHash) {
-        const targetRoute = VALID_ROUTES.includes(route) ? route : 'home';
-
-        // Switch active section
-        document.querySelectorAll('.page-view').forEach(function (section) {
-          section.classList.remove('active');
-        });
-        const targetSection = document.getElementById('page-' + targetRoute);
-        if (targetSection) {
-          targetSection.classList.add('active');
-        }
-
-        // Update active state on Desktop nav links
-        document.querySelectorAll('.desktop-nav-item').forEach(function (link) {
-          if (link.getAttribute('data-route') === targetRoute) {
-            link.classList.add('bg-slate-800', 'text-amber-400');
-            link.classList.remove('text-slate-200', 'hover:text-white', 'hover:bg-slate-800/60');
-          } else {
-            link.classList.remove('bg-slate-800', 'text-amber-400');
-            link.classList.add('text-slate-200', 'hover:text-white', 'hover:bg-slate-800/60');
-          }
-        });
-
-        // Update active state on Mobile Hamburger nav links
-        document.querySelectorAll('.mobile-nav-item').forEach(function (link) {
-          const isQuoteBtn = link.getAttribute('data-route') === 'quote';
-          if (isQuoteBtn) return;
-          if (link.getAttribute('data-route') === targetRoute) {
-            link.classList.add('bg-slate-800', 'text-amber-400');
-            link.classList.remove('text-slate-200', 'hover:bg-slate-800/70');
-          } else {
-            link.classList.remove('bg-slate-800', 'text-amber-400');
-            link.classList.add('text-slate-200', 'hover:bg-slate-800/70');
-          }
-        });
-
-        // Update document title for SEO & browser tabs
-        document.title = PAGE_TITLES[targetRoute] || PAGE_TITLES['home'];
-
-        // Sync URL hash without jumping
-        if (updateHash) {
-          const newHash = '#' + targetRoute;
-          if (window.location.hash !== newHash) {
-            history.pushState({ route: targetRoute }, '', newHash);
-          }
-        }
-
-        // Close mobile menu and scroll smoothly to top
-        setMenuOpen(false);
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      }
-
-      // Attach click listeners to all route links
-      document.querySelectorAll('.nav-link').forEach(function (link) {
-        link.addEventListener('click', function (e) {
-          const route = link.getAttribute('data-route');
-          if (route) {
-            e.preventDefault();
-            navigateTo(route, true);
-          }
-        });
-      });
-
-      // Handle browser back/forward buttons
-      window.addEventListener('popstate', function () {
-        const hashRoute = window.location.hash.replace('#', '');
-        navigateTo(hashRoute || 'home', false);
-      });
-
+// ... existing code ... -->
       // Initial route load from URL hash
       window.addEventListener('DOMContentLoaded', function () {
+        const yearEl = document.getElementById('current-year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
         const initialRoute = window.location.hash.replace('#', '') || 'home';
         navigateTo(initialRoute, false);
       });
 
       // Quote Form Submission Handler (Builds instant SMS & confirmation summary)
-      const quoteForm = document.getElementById('quote-form');
-      if (quoteForm) {
-        quoteForm.addEventListener('submit', function (e) {
-          e.preventDefault();
-          const name = document.getElementById('customer-name').value.trim();
-          const phone = document.getElementById('customer-phone').value.trim();
-          const service = document.getElementById('service-type').value;
-          const city = document.getElementById('service-city').value;
-          const timeframe = document.getElementById('preferred-date').value.trim() || 'Flexible';
-          const details = document.getElementById('project-details').value.trim();
-
-          const summaryMessage =
-            'Hi Wausau Hauling, my name is ' + name + ' (' + phone + '). ' +
-            'I need a quote for ' + service + ' in ' + city + '. ' +
-            'Timeframe: ' + timeframe + '. Details: ' + details;
-
-          const confirmationBox = document.getElementById('quote-confirmation');
-          const confirmationText = document.getElementById('quote-confirmation-text');
-          const smsLink = document.getElementById('sms-launch-link');
-
-          confirmationText.textContent =
-            'Thank you, ' + name + '! Tap "Send via Text Message Now" below to send your formatted quote details directly to our dispatch line at (715) 679-0912 for the fastest response.';
-          smsLink.setAttribute('href', 'sms:7156790912?&body=' + encodeURIComponent(summaryMessage));
-          confirmationBox.classList.remove('hidden');
-          confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        });
-      }
-    })();
-  </script>
-</body>
-</html>
-```
+// ... existing code ... -->
