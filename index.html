@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -37,6 +38,7 @@
       pointer-events: auto;
     }
 
+    /* Header & Navigation */
     #site-header {
       position: sticky;
       top: 0;
@@ -77,22 +79,8 @@
       flex-shrink: 0;
     }
     .brand-logo svg { width: 23px; height: 23px; }
-    .brand-title {
-      display: block;
-      font-weight: 800;
-      font-size: 13px;
-      line-height: 1.15;
-      color: #fff;
-      white-space: normal;
-    }
-    .brand-sub {
-      display: block;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--amber-bright);
-    }
+    .brand-title { display: block; font-weight: 800; font-size: 13px; line-height: 1.15; color: #fff; }
+    .brand-sub { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--amber-bright); }
 
     .desktop-nav { display: none; align-items: center; gap: 4px; flex-shrink: 0; }
     .desktop-nav a {
@@ -164,17 +152,12 @@
       color: #fff;
       font-weight: 700;
     }
-    #mobile-drawer a.drawer-cta {
-      background: var(--amber);
-      color: var(--navy-deep);
-      border-color: var(--amber);
-      font-weight: 900;
-    }
+    #mobile-drawer a.drawer-cta { background: var(--amber); color: var(--navy-deep); border-color: var(--amber); font-weight: 900; }
     .drawer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
 
+    /* Page Views & Layout */
     .page-view { display: none; }
     .page-view.active { display: block; }
-
     .container { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
     .hero {
       background: radial-gradient(circle at 80% 15%, rgba(245, 158, 11, 0.22), transparent 55%), var(--navy-deep);
@@ -192,13 +175,20 @@
       font-weight: 700;
       margin-bottom: 16px;
     }
-    h1 {
-      margin: 0 0 14px;
-      font-size: clamp(28px, 6vw, 52px);
-      line-height: 1.08;
-      font-weight: 900;
-      letter-spacing: -0.02em;
+    .subnav-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .subnav-bar a {
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid #334155;
+      color: #e2e8f0;
     }
+    .subnav-bar a.active, .subnav-bar a:hover { background: var(--amber); color: var(--navy-deep); border-color: var(--amber); }
+
+    h1 { margin: 0 0 14px; font-size: clamp(28px, 6vw, 52px); line-height: 1.08; font-weight: 900; letter-spacing: -0.02em; }
     .accent { color: var(--amber-bright); }
     .hero p { color: #cbd5e1; font-size: 16px; max-width: 720px; margin: 0 0 22px; }
     .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -218,14 +208,7 @@
     .btn-white { background: #fff; color: var(--navy-deep); }
     .btn-dark { background: var(--navy-2); color: #fff; border: 1px solid #334155; }
 
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-top: 30px;
-      padding-top: 24px;
-      border-top: 1px solid #1e293b;
-    }
+    .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 30px; padding-top: 24px; border-top: 1px solid #1e293b; }
     .stat { background: rgba(15, 23, 42, 0.85); border: 1px solid #1e293b; border-radius: 16px; padding: 16px; }
     .stat-num { font-size: 24px; font-weight: 900; color: var(--amber-bright); }
     .stat-label { font-size: 13px; color: #cbd5e1; margin-top: 4px; }
@@ -241,6 +224,15 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+    }
+    .card.clickable-card {
+      cursor: pointer;
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+    .card.clickable-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--amber);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
     }
     .card.featured { border: 2px solid var(--amber); }
     .tag {
@@ -258,6 +250,14 @@
     }
     .card h2, .card h3 { margin: 0 0 8px; font-size: 19px; font-weight: 800; }
     .card p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+    .card-link-hint {
+      font-size: 13px;
+      font-weight: 800;
+      color: #b45309;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
 
     .dark-box { background: var(--navy); color: #fff; border-radius: 20px; padding: 24px; }
     blockquote { margin: 0 0 16px; padding-left: 14px; border-left: 3px solid var(--amber); color: #e2e8f0; font-size: 14px; }
@@ -273,6 +273,92 @@
       color: var(--text);
       font-size: 15px;
     }
+
+    /* Clean Trailer Fill Meter & Load-Space Guide */
+    .trailer-meter-wrap {
+      margin: 12px 0 14px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+    }
+    .trailer-meter-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .trailer-track {
+      position: relative;
+      height: 28px;
+      background: #e2e8f0;
+      border: 1.5px solid var(--navy-2);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .trailer-fill {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 25%;
+      background: linear-gradient(90deg, var(--amber), var(--amber-bright));
+      transition: width 0.22s ease;
+      z-index: 1;
+    }
+    .trailer-ticks {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      height: 100%;
+    }
+    .trailer-ticks span {
+      border-right: 1px solid rgba(15, 23, 42, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--navy-deep);
+    }
+    .trailer-ticks span:last-child { border-right: none; }
+
+    .guide-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .guide-btn {
+      text-align: left;
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .guide-btn.active {
+      background: #fffbeb;
+      border-color: var(--amber);
+    }
+    .guide-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 900;
+      color: var(--navy);
+    }
+    .guide-range { color: #b45309; }
+    .guide-desc { font-size: 12px; color: var(--muted); font-weight: 500; }
+
     .estimate-box {
       background: #fffbeb;
       border: 1px solid #fde68a;
@@ -282,20 +368,8 @@
       font-weight: 600;
       margin: 12px 0 16px;
     }
-    .estimate-price {
-      display: block;
-      font-size: 20px;
-      font-weight: 900;
-      color: #92400e;
-      margin-bottom: 4px;
-    }
-    .estimate-note {
-      display: block;
-      font-size: 12px;
-      color: #78350f;
-      margin-top: 6px;
-      font-weight: 500;
-    }
+    .estimate-price { display: block; font-size: 20px; font-weight: 900; color: #92400e; margin-bottom: 4px; }
+    .estimate-note { display: block; font-size: 12px; color: #78350f; margin-top: 6px; font-weight: 500; }
 
     .faq-item { border-bottom: 1px solid var(--border); padding: 14px 0; }
     .faq-item:last-child { border-bottom: none; }
@@ -317,33 +391,80 @@
     .faq-item.open .faq-a { display: block; }
 
     .city-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 16px; }
-    .city-pill { background: var(--navy-2); color: #fff; padding: 10px 12px; border-radius: 10px; text-align: center; font-size: 13px; font-weight: 700; }
-
-    #site-footer {
-      background: var(--navy-deep);
-      color: #94a3b8;
-      border-top: 1px solid #1e293b;
-      padding: 28px 0 116px;
-      font-size: 14px;
+    .city-pill {
+      background: var(--navy-2);
+      color: #fff;
+      border: 1px solid #334155;
+      padding: 11px 12px;
+      border-radius: 10px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
     }
-    .footer-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 16px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-    }
+    .city-pill:hover { border-color: var(--amber); color: var(--amber-bright); }
 
-    #bottom-bar {
+    /* Detail Modal */
+    #detail-backdrop {
+      display: none;
       position: fixed;
-      left: 12px;
-      right: 12px;
-      bottom: calc(14px + env(safe-area-inset-bottom, 0px));
-      z-index: 9000;
-      pointer-events: none;
+      inset: 0;
+      z-index: 10000;
+      background: rgba(2, 6, 23, 0.72);
+      padding: 16px;
+      align-items: center;
+      justify-content: center;
+      overflow-y: auto;
     }
+    #detail-backdrop.open { display: flex; }
+    #detail-modal {
+      width: 100%;
+      max-width: 620px;
+      background: #fff;
+      color: var(--text);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 24px 60px rgba(2, 6, 23, 0.45);
+      max-height: 88vh;
+      overflow-y: auto;
+    }
+    .modal-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .modal-close {
+      background: #f1f5f9;
+      color: var(--navy);
+      border: none;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      font-size: 18px;
+      font-weight: 900;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .detail-list {
+      margin: 12px 0 18px;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .detail-list li {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .detail-list li::before { content: "✓ "; color: #b45309; font-weight: 900; }
+
+    /* Footer & Sticky Mobile CTA */
+    #site-footer { background: var(--navy-deep); color: #94a3b8; border-top: 1px solid #1e293b; padding: 28px 0 116px; font-size: 14px; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; padding: 0 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+    #bottom-bar { position: fixed; left: 12px; right: 12px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); z-index: 9000; pointer-events: none; }
     #bottom-bar-inner {
       max-width: 960px;
       margin: 0 auto;
@@ -365,6 +486,8 @@
       .brand-title { font-size: 16px; white-space: nowrap; }
       .stats { grid-template-columns: repeat(4, 1fr); }
       .city-grid { grid-template-columns: repeat(4, 1fr); }
+      .detail-list { grid-template-columns: 1fr 1fr; }
+      .guide-grid { grid-template-columns: 1fr 1fr; }
     }
     @media (min-width: 768px) {
       .cards-2 { grid-template-columns: repeat(2, 1fr); }
@@ -382,7 +505,7 @@
 
   <header id="site-header">
     <div class="header-inner">
-      <a href="#home" class="brand">
+      <a href="/" data-route="home" class="brand">
         <span class="brand-logo" aria-hidden="true">
           <svg fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
@@ -395,31 +518,31 @@
       </a>
 
       <nav class="desktop-nav" aria-label="Primary">
-        <a href="#home" data-route="home" class="active">Home</a>
-        <a href="#junk" data-route="junk">Junk Removal</a>
-        <a href="#commercial" data-route="commercial">Commercial</a>
-        <a href="#moving" data-route="moving">Moving</a>
-        <a href="#snow" data-route="snow">Snow</a>
-        <a href="#areas" data-route="areas">Areas</a>
-        <a href="#faq" data-route="faq">FAQ</a>
-        <a href="#quote" data-route="quote" class="cta-nav">Get a Quote</a>
+        <a href="/" data-route="home" class="active">Home</a>
+        <a href="/junk" data-route="junk">Junk Removal</a>
+        <a href="/commercial" data-route="commercial">Commercial</a>
+        <a href="/moving" data-route="moving">Moving</a>
+        <a href="/snow" data-route="snow">Snow</a>
+        <a href="/areas" data-route="areas">Areas</a>
+        <a href="/faq" data-route="faq">FAQ</a>
+        <a href="/quote" data-route="quote" class="cta-nav">Get a Quote</a>
       </nav>
 
       <div class="mobile-controls">
-        <a href="#quote" class="mobile-quote-btn">Free Quote</a>
+        <a href="/quote" data-route="quote" class="mobile-quote-btn">Free Quote</a>
         <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Toggle Menu">&#9776;</button>
       </div>
     </div>
 
     <nav id="mobile-drawer" aria-label="Mobile Menu">
-      <a href="#home">Home</a>
-      <a href="#junk">Junk Removal &amp; Cleanouts</a>
-      <a href="#commercial">Commercial Cleanouts</a>
-      <a href="#moving">Moving Services</a>
-      <a href="#snow">Snow Removal &amp; Winter Cleanup</a>
-      <a href="#areas">Service Areas (14 Cities)</a>
-      <a href="#faq">FAQ &amp; Pricing</a>
-      <a href="#quote" class="drawer-cta">Get a Free Quote &rarr;</a>
+      <a href="/" data-route="home">Home</a>
+      <a href="/junk" data-route="junk">Junk Removal &amp; Cleanouts</a>
+      <a href="/commercial" data-route="commercial">Commercial Cleanouts</a>
+      <a href="/moving" data-route="moving">Moving Services</a>
+      <a href="/snow" data-route="snow">Snow Removal &amp; Winter Cleanup</a>
+      <a href="/areas" data-route="areas">Service Areas (14 Cities)</a>
+      <a href="/faq" data-route="faq">FAQ &amp; Pricing</a>
+      <a href="/quote" data-route="quote" class="drawer-cta">Get a Free Quote &rarr;</a>
       <div class="drawer-grid">
         <a href="tel:7156790912" style="text-align:center;color:#fbbf24;">Call (715) 679-0912</a>
         <a href="sms:7156790912?body=Hi%20Wausau%20Hauling%2C%20I%27d%20like%20a%20photo%20quote" style="text-align:center;">Text Photo Quote</a>
@@ -428,6 +551,7 @@
   </header>
 
   <main>
+    <!-- Home Page -->
     <section id="page-home" class="page-view active">
       <div class="hero">
         <div class="container">
@@ -435,11 +559,10 @@
           <h1>Heavy Hauling, Cleanouts &amp; Moving <span class="accent">Done Right.</span></h1>
           <p>Same-day and next-day residential &amp; commercial junk removal, estate cleanouts, local &amp; long-distance moving, and zero-scrape two-stage snowblowing across Central Wisconsin.</p>
           <div class="btn-row">
-            <a href="#quote" class="btn btn-amber">Request Free Estimate &rarr;</a>
-            <a href="#junk" class="btn btn-white">Junk Removal &amp; Rates</a>
+            <a href="/quote" data-route="quote" class="btn btn-amber">Request Free Estimate &rarr;</a>
+            <a href="/junk" data-route="junk" class="btn btn-white">Junk Removal &amp; Rates</a>
             <a href="tel:7156790912" class="btn btn-dark">Call (715) 679-0912</a>
           </div>
-
           <div class="stats">
             <div class="stat"><div class="stat-num">5.0 &#9733;</div><div class="stat-label">Google Verified Rating</div></div>
             <div class="stat"><div class="stat-num">COI Ready</div><div class="stat-label">Licensed &amp; Insured LLC</div></div>
@@ -452,37 +575,37 @@
       <div class="section">
         <div class="container">
           <div class="cards-4">
-            <div class="card featured">
+            <div class="card featured clickable-card" data-detail="junk-overview">
               <div>
                 <span class="tag">Most Requested</span>
                 <h2>Junk Removal &amp; Cleanouts</h2>
                 <p>Estate, garage, and basement cleanouts, appliances, furniture, tire recycling, and light demolition.</p>
               </div>
-              <a href="#junk" class="btn btn-amber">Explore Junk Removal &rarr;</a>
+              <span class="card-link-hint">See accepted items &rarr;</span>
             </div>
-            <div class="card">
+            <div class="card clickable-card" data-detail="commercial-overview">
               <div>
                 <span class="tag">B2B &amp; Property Mgmt</span>
                 <h2>Commercial Cleanouts</h2>
                 <p>Eviction turnovers, REO foreclosures, office &amp; retail liquidations, bulk tires, and Net-30 billing.</p>
               </div>
-              <a href="#commercial" class="btn btn-dark">Commercial Details &rarr;</a>
+              <span class="card-link-hint">See B2B scope &rarr;</span>
             </div>
-            <div class="card">
+            <div class="card clickable-card" data-detail="moving-overview">
               <div>
                 <span class="tag">Local &amp; Interstate</span>
                 <h2>Moving Services</h2>
                 <p>Central Wisconsin relocations, long-distance moves, single-item delivery, and truck/PODS labor.</p>
               </div>
-              <a href="#moving" class="btn btn-dark">Moving Services &rarr;</a>
+              <span class="card-link-hint">See moving options &rarr;</span>
             </div>
-            <div class="card">
+            <div class="card clickable-card" data-detail="snow-overview">
               <div>
                 <span class="tag">Winter Care</span>
                 <h2>Snow Removal</h2>
                 <p>Commercial two-stage snowblowers that clear driveways, plow ridges, and walkways without scraping.</p>
               </div>
-              <a href="#snow" class="btn btn-dark">Snow Removal &rarr;</a>
+              <span class="card-link-hint">See winter plans &rarr;</span>
             </div>
           </div>
 
@@ -497,22 +620,58 @@
               <div>
                 <span class="tag">Junk Removal Tiers</span>
                 <h2>Estimate Your Junk Load</h2>
-                <label for="loadTier">Select Trailer Load Tier</label>
+                <label for="loadTier">Select Load Tier</label>
                 <select id="loadTier">
-                  <option value="1/4 Trailer Load (7x14)" selected>1/4 Trailer Load (7x14)</option>
-                  <option value="1/2 Trailer Load (7x14)">1/2 Trailer Load (7x14)</option>
-                  <option value="3/4 Trailer Load (7x14)">3/4 Trailer Load (7x14)</option>
-                  <option value="Full Trailer Load (7x14)">Full Trailer Load (7x14)</option>
+                  <option value="1/4 Load" selected>1/4 Load &mdash; $150-$195</option>
+                  <option value="1/2 Load">1/2 Load &mdash; $275-$325</option>
+                  <option value="3/4 Load">3/4 Load &mdash; $395-$450</option>
+                  <option value="Full Load">Full Load &mdash; $525-$575</option>
                 </select>
+
+                <div class="trailer-meter-wrap" aria-label="Trailer fill guide">
+                  <div class="trailer-meter-head">
+                    <span>Trailer Fill Meter</span>
+                    <span id="meterPctLabel">25% Full</span>
+                  </div>
+                  <div class="trailer-track">
+                    <div id="trailerFillBar" class="trailer-fill" style="width:25%;"></div>
+                    <div class="trailer-ticks">
+                      <span>1/4</span>
+                      <span>1/2</span>
+                      <span>3/4</span>
+                      <span>Full</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="guide-grid" role="group" aria-label="Load space guide examples">
+                  <button type="button" class="guide-btn active" data-tier="1/4 Load">
+                    <span class="guide-top"><span>1/4 Load</span><span class="guide-range">$150-$195</span></span>
+                    <span class="guide-desc">Washer &amp; dryer set, single couch, mattress set, or ~12 bags/boxes</span>
+                  </button>
+                  <button type="button" class="guide-btn" data-tier="1/2 Load">
+                    <span class="guide-top"><span>1/2 Load</span><span class="guide-range">$275-$325</span></span>
+                    <span class="guide-desc">Living room set, bedroom set, or 1-2 rooms of clutter</span>
+                  </button>
+                  <button type="button" class="guide-btn" data-tier="3/4 Load">
+                    <span class="guide-top"><span>3/4 Load</span><span class="guide-range">$395-$450</span></span>
+                    <span class="guide-desc">Multi-room cleanout, sectional + appliances, or light demo</span>
+                  </button>
+                  <button type="button" class="guide-btn" data-tier="Full Load">
+                    <span class="guide-top"><span>Full Load</span><span class="guide-range">$525-$575</span></span>
+                    <span class="guide-desc">Full garage sweep-out, estate overflow, or multi-room turnover</span>
+                  </button>
+                </div>
+
                 <div id="estimateOutput" class="estimate-box">
-                  <span class="estimate-price">$195</span>
-                  <span>1/4 Trailer Load (7x14) - includes lifting, loading, sweep-up &amp; standard disposal</span>
-                  <span class="estimate-note">Guide estimate only; final price confirmed on site (heavy materials, appliances, or tires may add fees).</span>
+                  <span class="estimate-price">$150-$195</span>
+                  <span>1/4 Load - washer &amp; dryer set, single couch, mattress set, or ~12 bags/boxes</span>
+                  <span class="estimate-note">Based on our open 6&times;14 trailer. Final price confirmed on site; heavy materials, refrigerant recovery, or tires may add fees.</span>
                 </div>
               </div>
               <div class="btn-row">
                 <button type="button" id="lockQuoteBtn" class="btn btn-amber" style="flex:1;">Lock In This Quote &rarr;</button>
-                <a href="https://book.heygoldie.com/Wausau-Hauling-Services" target="_blank" rel="noopener" class="btn btn-dark">Goldie</a>
+                <a href="https://book.heygoldie.com/Wausau-Hauling-Services" target="_blank" rel="noopener" class="btn btn-dark">Click to Schedule</a>
               </div>
             </div>
           </div>
@@ -520,61 +679,166 @@
       </div>
     </section>
 
+    <!-- Junk Removal Page -->
     <section id="page-junk" class="page-view">
-      <div class="hero"><div class="container"><div class="pill">Residential &amp; Estate Haul-Away</div><h1>Junk Removal &amp; Cleanouts</h1><p>Volume-based hauling including lifting, loading, sweep-up, and disposal fees.</p></div></div>
+      <div class="hero"><div class="container">
+        <div class="pill">Residential &amp; Estate Haul-Away &bull; Tap any card for full list</div>
+        <h1>Junk Removal &amp; Cleanouts</h1>
+        <p>Volume-based hauling including lifting, loading, sweep-up, and disposal fees across Central Wisconsin.</p>
+        <div class="subnav-bar">
+          <a href="/junk" data-route="junk" class="active">Junk Removal</a>
+          <a href="/commercial" data-route="commercial">Commercial</a>
+          <a href="/moving" data-route="moving">Moving</a>
+          <a href="/snow" data-route="snow">Snow</a>
+          <a href="/faq" data-route="faq">Pricing FAQ</a>
+        </div>
+      </div></div>
       <div class="section"><div class="container"><div class="cards-3">
-        <div class="card"><h3>Estate &amp; Garage Cleanouts</h3><p>Full sweep-outs for homes, basements, attics, sheds, and storage units.</p></div>
-        <div class="card"><h3>Appliances &amp; Furniture</h3><p>Sectionals, mattresses, refrigerators, washers, dryers, and scrap metal.</p></div>
-        <div class="card"><h3>Tires &amp; Light Demo</h3><p>Passenger, truck, and tractor tire recycling plus decks, fences, and remodel debris.</p></div>
-      </div><div class="btn-row" style="margin-top:20px;"><a href="#quote" class="btn btn-amber">Get Junk Removal Quote &rarr;</a></div></div></div>
+        <div class="card clickable-card" data-detail="estate-cleanouts">
+          <div><h3>Estate &amp; Garage Cleanouts</h3><p>Full sweep-outs for homes, basements, attics, sheds, and storage units.</p></div>
+          <span class="card-link-hint">What we clear &rarr;</span>
+        </div>
+        <div class="card clickable-card" data-detail="appliances-furniture">
+          <div><h3>Appliances &amp; Furniture</h3><p>Sectionals, mattresses, refrigerators, washers, dryers, and scrap metal.</p></div>
+          <span class="card-link-hint">See all items we take &rarr;</span>
+        </div>
+        <div class="card clickable-card" data-detail="tires-demo">
+          <div><h3>Tires &amp; Light Demo</h3><p>Passenger, truck, and tractor tire recycling plus decks, fences, and remodel debris.</p></div>
+          <span class="card-link-hint">See demo &amp; tire rules &rarr;</span>
+        </div>
+      </div><div class="btn-row" style="margin-top:20px;"><a href="/quote" data-route="quote" class="btn btn-amber">Get Junk Removal Quote &rarr;</a></div></div></div>
     </section>
 
+    <!-- Commercial Page -->
     <section id="page-commercial" class="page-view">
-      <div class="hero"><div class="container"><div class="pill">B2B &amp; Property Management</div><h1>Commercial Cleanouts</h1><p>COI available, itemized invoicing, and Net-15/Net-30 billing across Central Wisconsin.</p></div></div>
+      <div class="hero"><div class="container">
+        <div class="pill">B2B &amp; Property Management &bull; Tap any card for details</div>
+        <h1>Commercial Cleanouts</h1>
+        <p>COI available, itemized invoicing, and Net-15/Net-30 billing across Central Wisconsin.</p>
+        <div class="subnav-bar">
+          <a href="/junk" data-route="junk">Junk Removal</a>
+          <a href="/commercial" data-route="commercial" class="active">Commercial</a>
+          <a href="/moving" data-route="moving">Moving</a>
+          <a href="/snow" data-route="snow">Snow</a>
+          <a href="/areas" data-route="areas">Service Areas</a>
+        </div>
+      </div></div>
       <div class="section"><div class="container"><div class="cards-3">
-        <div class="card"><h3>Evictions &amp; Turnovers</h3><p>Rapid apartment, duplex, and REO foreclosure trash-outs with completion photos.</p></div>
-        <div class="card"><h3>Office &amp; Retail</h3><p>Desks, cubicles, shelving, and commercial fixtures removed cleanly.</p></div>
-        <div class="card"><h3>Bulk Tire Lots</h3><p>Commercial tire hauling for shops, fleets, and rural properties.</p></div>
-      </div><div class="btn-row" style="margin-top:20px;"><a href="#quote" class="btn btn-amber">Request Commercial Quote &rarr;</a></div></div></div>
+        <div class="card clickable-card" data-detail="evictions-turnovers">
+          <div><h3>Evictions &amp; Turnovers</h3><p>Rapid apartment, duplex, and REO foreclosure trash-outs with completion photos.</p></div>
+          <span class="card-link-hint">See turnover checklist &rarr;</span>
+        </div>
+        <div class="card clickable-card" data-detail="office-retail">
+          <div><h3>Office &amp; Retail</h3><p>Desks, cubicles, shelving, and commercial fixtures removed cleanly.</p></div>
+          <span class="card-link-hint">See commercial items &rarr;</span>
+        </div>
+        <div class="card clickable-card" data-detail="bulk-tires">
+          <div><h3>Bulk Tire Lots</h3><p>Commercial tire hauling for shops, fleets, and rural properties.</p></div>
+          <span class="card-link-hint">See tire hauling details &rarr;</span>
+        </div>
+      </div><div class="btn-row" style="margin-top:20px;"><a href="/quote" data-route="quote" class="btn btn-amber">Request Commercial Quote &rarr;</a></div></div></div>
     </section>
 
+    <!-- Moving Page -->
     <section id="page-moving" class="page-view">
-      <div class="hero"><div class="container"><div class="pill">Local &amp; Interstate</div><h1>Moving Services</h1><p>Direct Central Wisconsin moves, interstate relocations, single-item delivery, and rental truck labor.</p></div></div>
-      <div class="section"><div class="container"><a href="#quote" class="btn btn-amber">Request Moving Quote &rarr;</a></div></div>
+      <div class="hero"><div class="container">
+        <div class="pill">Local &amp; Interstate &bull; Tap any card for details</div>
+        <h1>Moving Services</h1>
+        <p>Direct Central Wisconsin moves, interstate relocations, single-item delivery, and rental truck labor.</p>
+        <div class="subnav-bar">
+          <a href="/junk" data-route="junk">Junk Removal</a>
+          <a href="/commercial" data-route="commercial">Commercial</a>
+          <a href="/moving" data-route="moving" class="active">Moving</a>
+          <a href="/snow" data-route="snow">Snow</a>
+          <a href="/areas" data-route="areas">Service Areas</a>
+        </div>
+      </div></div>
+      <div class="section"><div class="container"><div class="cards-3">
+        <div class="card clickable-card" data-detail="local-moves">
+          <div><h3>Local Residential Moves</h3><p>Careful loading, transport, and room-by-room placement across Wausau, Weston, Schofield &amp; nearby towns.</p></div>
+          <span class="card-link-hint">See what&rsquo;s included &rarr;</span>
+        </div>
+        <div class="card clickable-card" data-detail="long-distance">
+          <div><h3>Long-Distance &amp; Interstate</h3><p>Dedicated direct hauling across Wisconsin and out-of-state routes with transparent flat-rate quotes.</p></div>
+          <span class="card-link-hint">See route details &rarr;</span>
+        </div>
+        <div class="card clickable-card" data-detail="labor-single">
+          <div><h3>Labor-Only &amp; Single Items</h3><p>Loading/unloading U-Haul trucks, PODS containers, gun safes, appliances, and Marketplace pickups.</p></div>
+          <span class="card-link-hint">See labor options &rarr;</span>
+        </div>
+      </div><div class="btn-row" style="margin-top:20px;"><a href="/quote" data-route="quote" class="btn btn-amber">Request Moving Quote &rarr;</a></div></div></div>
     </section>
 
+    <!-- Snow Page -->
     <section id="page-snow" class="page-view">
-      <div class="hero"><div class="container"><div class="pill">Two-Stage Snowblowing</div><h1>Snow Removal &amp; Winter Cleanup</h1><p>Driveways, plow ridges, walkways, and porches cleared without truck-plow gouges.</p></div></div>
-      <div class="section"><div class="container"><a href="#quote" class="btn btn-amber">Request Snow Quote &rarr;</a></div></div>
+      <div class="hero"><div class="container">
+        <div class="pill">Two-Stage Snowblowing &bull; Tap any card for details</div>
+        <h1>Snow Removal &amp; Winter Cleanup</h1>
+        <p>Driveways, plow ridges, walkways, and porches cleared without truck-plow gouges.</p>
+        <div class="subnav-bar">
+          <a href="/junk" data-route="junk">Junk Removal</a>
+          <a href="/commercial" data-route="commercial">Commercial</a>
+          <a href="/moving" data-route="moving">Moving</a>
+          <a href="/snow" data-route="snow" class="active">Snow</a>
+          <a href="/areas" data-route="areas">Service Areas</a>
+        </div>
+      </div></div>
+      <div class="section"><div class="container"><div class="cards-3">
+        <div class="card clickable-card" data-detail="seasonal-snow">
+          <div><h3>Seasonal Winter Contracts</h3><p>Nov 15 – Apr 15 storm coverage for 1-car and 2-car driveways with pet-safe ice melt options.</p></div>
+          <span class="card-link-hint">See trigger depths &rarr;</span>
+        </div>
+        <div class="card clickable-card" data-detail="per-push-snow">
+          <div><h3>Per-Push &amp; End-of-Driveway</h3><p>Heavy city plow berms, drifted driveways, and emergency storm cleanups in Wausau &amp; Schofield.</p></div>
+          <span class="card-link-hint">See storm dispatch &rarr;</span>
+        </div>
+        <div class="card clickable-card" data-detail="walkways-snow">
+          <div><h3>Walkways, Steps &amp; Commercial</h3><p>Hand-shoveled steps, porches, and multi-unit sidewalks kept clear and safe.</p></div>
+          <span class="card-link-hint">See property care &rarr;</span>
+        </div>
+      </div><div class="btn-row" style="margin-top:20px;"><a href="/quote" data-route="quote" class="btn btn-amber">Request Snow Quote &rarr;</a></div></div></div>
     </section>
 
+    <!-- Areas Page -->
     <section id="page-areas" class="page-view">
-      <div class="hero"><div class="container"><div class="pill">14+ Communities</div><h1>Central Wisconsin Service Areas</h1><p>Daily hauling, moving, and winter snow support across Marathon, Portage, Wood, and Lincoln counties.</p>
+      <div class="hero"><div class="container"><div class="pill">14+ Communities &bull; Tap any city for dispatch info</div><h1>Central Wisconsin Service Areas</h1><p>Daily hauling, moving, and winter snow support across Marathon, Portage, Wood, and Lincoln counties.</p>
         <div class="city-grid">
-          <div class="city-pill">Wausau</div><div class="city-pill">Schofield</div><div class="city-pill">Weston</div><div class="city-pill">Rothschild</div>
-          <div class="city-pill">Rib Mountain</div><div class="city-pill">Kronenwetter</div><div class="city-pill">Mosinee</div><div class="city-pill">Stevens Point</div>
-          <div class="city-pill">Marshfield</div><div class="city-pill">Merrill</div><div class="city-pill">Tomahawk</div><div class="city-pill">Antigo</div>
-          <div class="city-pill">Wittenberg</div><div class="city-pill">WI Rapids</div>
+          <button type="button" class="city-pill" data-city="Wausau">Wausau</button>
+          <button type="button" class="city-pill" data-city="Schofield">Schofield</button>
+          <button type="button" class="city-pill" data-city="Weston">Weston</button>
+          <button type="button" class="city-pill" data-city="Rothschild">Rothschild</button>
+          <button type="button" class="city-pill" data-city="Rib Mountain">Rib Mountain</button>
+          <button type="button" class="city-pill" data-city="Kronenwetter">Kronenwetter</button>
+          <button type="button" class="city-pill" data-city="Mosinee">Mosinee</button>
+          <button type="button" class="city-pill" data-city="Stevens Point">Stevens Point</button>
+          <button type="button" class="city-pill" data-city="Marshfield">Marshfield</button>
+          <button type="button" class="city-pill" data-city="Merrill">Merrill</button>
+          <button type="button" class="city-pill" data-city="Tomahawk">Tomahawk</button>
+          <button type="button" class="city-pill" data-city="Antigo">Antigo</button>
+          <button type="button" class="city-pill" data-city="Wittenberg">Wittenberg</button>
+          <button type="button" class="city-pill" data-city="WI Rapids">WI Rapids</button>
         </div>
       </div></div>
     </section>
 
+    <!-- FAQ Page -->
     <section id="page-faq" class="page-view">
       <div class="hero"><div class="container"><div class="pill">Rates &amp; Answers</div><h1>FAQ &amp; Pricing Guide</h1></div></div>
       <div class="section"><div class="container"><div class="card">
         <div class="faq-item open">
           <button type="button" class="faq-q" data-faq><span>How is junk removal priced?</span><span>&#9660;</span></button>
-          <div class="faq-a">By trailer load tier, with lifting, sweep-up, and standard disposal confirmed on site.</div>
+          <div class="faq-a">By open 6&times;14 trailer load range ($150-$195 for 1/4 load, $275-$325 for 1/2 load, $395-$450 for 3/4 load, $525-$575 for full load), including lifting, sweep-up, and standard disposal.</div>
         </div>
         <div class="faq-item open">
           <button type="button" class="faq-q" data-faq><span>Do you issue a COI and Net-30 billing for commercial accounts?</span><span>&#9660;</span></button>
-          <div class="faq-a">Yes - Certificates of Insurance are available on request, and approved property managers can use itemized invoicing.</div>
+          <div class="faq-a">Yes &mdash; Certificates of Insurance are available on request, and approved property managers can use itemized invoicing.</div>
         </div>
       </div></div></div>
     </section>
 
+    <!-- Quote Page -->
     <section id="page-quote" class="page-view">
-      <div class="hero"><div class="container"><h1>Get a Free Quote</h1><p>Call or text <a href="tel:7156790912" class="accent">(715) 679-0912</a>, email <a href="mailto:izaya@wausauhauling.com" class="accent">izaya@wausauhauling.com</a>, or book on <a href="https://book.heygoldie.com/Wausau-Hauling-Services" target="_blank" rel="noopener" class="accent">Goldie</a>.</p></div></div>
+      <div class="hero"><div class="container"><h1>Get a Free Quote</h1><p>Call or text <a href="tel:7156790912" class="accent">(715) 679-0912</a>, email <a href="mailto:izaya@wausauhauling.com" class="accent">izaya@wausauhauling.com</a>, or <a href="https://book.heygoldie.com/Wausau-Hauling-Services" target="_blank" rel="noopener" class="accent">click to schedule online</a>.</p></div></div>
       <div class="section"><div class="container" style="max-width:720px;">
         <form id="quoteForm" class="card">
           <label for="qf-name">Name</label>
@@ -597,6 +861,26 @@
     </section>
   </main>
 
+  <!-- Detail Modal -->
+  <div id="detail-backdrop" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div id="detail-modal">
+      <div class="modal-top">
+        <div>
+          <span class="tag" id="detail-tag">Details</span>
+          <h2 id="detail-title" style="margin:0;font-size:22px;font-weight:900;">Service Details</h2>
+        </div>
+        <button type="button" class="modal-close" id="detail-close" aria-label="Close">&times;</button>
+      </div>
+      <p id="detail-summary" style="color:var(--muted);margin:10px 0 12px;font-size:14px;"></p>
+      <ul class="detail-list" id="detail-items"></ul>
+      <p id="detail-note" style="font-size:12px;color:#78350f;background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:10px 12px;margin:0 0 16px;"></p>
+      <div class="btn-row">
+        <button type="button" id="detail-quote-btn" class="btn btn-amber" style="flex:1;">Quote This Service &rarr;</button>
+        <a href="tel:7156790912" class="btn btn-dark">Call (715) 679-0912</a>
+      </div>
+    </div>
+  </div>
+
   <footer id="site-footer">
     <div class="footer-inner">
       <div><strong style="color:#fff;">Wausau Hauling Services LLC</strong> &bull; Central Wisconsin</div>
@@ -611,7 +895,7 @@
   <div id="bottom-bar">
     <div id="bottom-bar-inner">
       <a href="tel:7156790912" class="bb-call">Call (715) 679-0912</a>
-      <a href="#quote" class="bb-quote">Free Quote</a>
+      <a href="/quote" data-route="quote" class="bb-quote">Free Quote</a>
     </div>
   </div>
 
@@ -625,14 +909,186 @@
       var quoteForm = document.getElementById('quoteForm');
       var quoteDetails = document.getElementById('qf-details');
       var quoteService = document.getElementById('qf-service');
+      var backdrop = document.getElementById('detail-backdrop');
+      var detailClose = document.getElementById('detail-close');
+      var detailQuoteBtn = document.getElementById('detail-quote-btn');
       var routes = ['home', 'junk', 'commercial', 'moving', 'snow', 'areas', 'faq', 'quote'];
+      var activeDetailKey = null;
+
+      var DETAILS = {
+        'junk-overview': {
+          tag: 'Junk Removal',
+          service: 'Junk Removal & Cleanouts',
+          title: 'Residential & Estate Junk Removal',
+          summary: 'Full-service loading, hauling, broom sweep-up, and responsible disposal/recycling.',
+          items: ['Sectionals, sofas & recliners', 'Mattresses & box springs', 'Refrigerators, washers & dryers', 'Garage, attic & basement clutter', 'Scrap metal & grills', 'Yard brush & storm debris'],
+          note: 'Refrigerant appliances, electronics/CRTs, and tires may carry separate recycling/disposal fees.'
+        },
+        'appliances-furniture': {
+          tag: 'Accepted Items',
+          service: 'Junk Removal & Cleanouts',
+          title: 'Appliances & Furniture We Take',
+          summary: 'Standard washer & dryer sets typically fit in a 1/4 Load. We carry out, load, and haul almost all household items.',
+          items: ['Sectionals, couches & loveseats', 'Dining tables, chairs & hutches', 'Dressers, wardrobes & bed frames', 'Mattresses & box springs', 'Refrigerators & chest freezers', 'Washers, dryers & dishwashers', 'Stoves, ranges & microwaves', 'Desks, TVs & scrap metal'],
+          note: 'Freon/refrigerant recovery fees may apply; hazardous chemicals and wet paint are excluded.'
+        },
+        'estate-cleanouts': {
+          tag: 'Full Sweep-Outs',
+          service: 'Junk Removal & Cleanouts',
+          title: 'Estate & Garage Cleanouts',
+          summary: 'Respectful, thorough clearing of full properties so families, heirs, or agents can list or hand over keys.',
+          items: ['Full single-family estates', 'Packed garages & workshops', 'Basements & crawlspaces', 'Attics & rafters', 'Sheds & outbuildings', 'Storage unit buyouts/clearouts'],
+          note: 'Before-and-after photo updates available when you cannot be on site.'
+        },
+        'tires-demo': {
+          tag: 'Recycling & Demo',
+          service: 'Junk Removal & Cleanouts',
+          title: 'Tires & Light Demolition',
+          summary: 'Safe tear-down and hauling for non-structural structures and bulk tire piles.',
+          items: ['Passenger & light-truck tires', 'Semi & ag/tractor tires (quoted)', 'Wooden decks & gazebos', 'Chain-link & wood fences', 'Sheds & playsets', 'Interior drywall & flooring'],
+          note: 'We verify utility/structural safety before starting any teardown.'
+        },
+        'commercial-overview': {
+          tag: 'B2B Services',
+          service: 'Commercial Cleanouts',
+          title: 'Commercial & Property Management',
+          summary: 'Fast turnaround crews for landlords, realtors, banks, and facility managers.',
+          items: ['Eviction & set-out cleanouts', 'Apartment & duplex turnovers', 'REO foreclosure trash-outs', 'Office & retail fixtures', 'Bulk tire lot hauling', 'COI & itemized invoicing'],
+          note: 'Net-15 / Net-30 terms available for approved commercial accounts.'
+        },
+        'evictions-turnovers': {
+          tag: 'Turnovers',
+          service: 'Commercial Cleanouts',
+          title: 'Evictions & Rental Turnovers',
+          summary: 'Get units rent-ready fast with documented completion photos.',
+          items: ['Abandoned furniture & bags', 'Appliance & cabinet haul-out', 'Basement & garage sweep-outs', 'Exterior yard trash pickup', 'Time-stamped completion photos', 'Key-lockbox coordination'],
+          note: 'Statutory hold-period rules are respected; confirm clearance before dispatch.'
+        },
+        'office-retail': {
+          tag: 'Commercial',
+          service: 'Commercial Cleanouts',
+          title: 'Office & Retail Liquidations',
+          summary: 'Clean removal of commercial furnishings and display hardware.',
+          items: ['Cubicles & workstations', 'Conference tables & chairs', 'Retail shelving & gondolas', 'Racks, counters & signage', 'File cabinets & pallets', 'Broom-swept handoff'],
+          note: 'Weekend and after-hours scheduling available to avoid tenant disruption.'
+        },
+        'bulk-tires': {
+          tag: 'Bulk Hauling',
+          service: 'Commercial Cleanouts',
+          title: 'Bulk Tire Hauling',
+          summary: 'Scheduled pickups for shops, fleets, acreage owners, and municipal cleanups.',
+          items: ['Passenger & SUV stacks', 'LT/commercial truck tires', 'Rims on or off (noted in quote)', 'Trailer-load & multi-trip rates', 'Manifested drop-off support', 'Rural & wooded lot access'],
+          note: 'Exact count and rim status lock in accurate disposal pricing.'
+        },
+        'moving-overview': {
+          tag: 'Moving',
+          service: 'Moving Services',
+          title: 'Local & Long-Distance Moving',
+          summary: 'Careful, direct transport without broker handoffs.',
+          items: ['Wausau-area residential moves', 'Cross-state WI relocations', 'Long-distance direct hauls', 'Single-item & FB Marketplace', 'U-Haul / rental truck labor', 'PODS & storage loading'],
+          note: 'Blanket wrapping, straps, and room-by-room placement included.'
+        },
+        'local-moves': {
+          tag: 'Local Moves',
+          service: 'Moving Services',
+          title: 'Local Residential Moves',
+          summary: 'Efficient moving across Marathon, Portage, Wood, and Lincoln counties.',
+          items: ['Apartments, condos & houses', 'Furniture disassembly/reassembly', 'Appliance & heavy-item care', 'Garage-to-garage transfers', 'Stair & tight-hallway planning', 'Clear hourly or flat options'],
+          note: 'Share stairs, elevator access, and truck parking details for an exact quote.'
+        },
+        'long-distance': {
+          tag: 'Interstate',
+          service: 'Moving Services',
+          title: 'Long-Distance & Interstate Moves',
+          summary: 'Dedicated loads heading straight to your new address.',
+          items: ['Direct point-to-point transport', 'No warehouse co-mingling', 'Scheduled pickup & delivery windows', 'Trailer & freight hauling options', 'Inventory checklist support', 'Upfront route quotes'],
+          note: 'Book early for end-of-month and winter interstate windows.'
+        },
+        'labor-single': {
+          tag: 'Labor & Delivery',
+          service: 'Moving Services',
+          title: 'Labor-Only & Single-Item Delivery',
+          summary: 'Need muscle for one heavy piece or a packed rental truck?',
+          items: ['U-Haul / Penske load & unload', 'PODS & portable container packing', 'Safes, pianos & tool chests', 'Store & Marketplace pickups', 'In-home room rearrangements', 'Same-week availability'],
+          note: 'Minimum booking windows apply for crew dispatch.'
+        },
+        'snow-overview': {
+          tag: 'Winter Care',
+          service: 'Snow Removal',
+          title: 'Two-Stage Snowblowing & Winter Care',
+          summary: 'Protects stamped concrete, pavers, and asphalt from plow gouges.',
+          items: ['Driveway snowblowing', 'City plow berm clearing', 'Walkways & front steps', 'Porches & mailboxes', 'Pet-safe de-icer options', 'Seasonal & per-push plans'],
+          note: 'Commercial two-stage machines handle deep drifts and wet snow.'
+        },
+        'seasonal-snow': {
+          tag: 'Seasonal',
+          service: 'Snow Removal',
+          title: 'Seasonal Winter Contracts',
+          summary: 'Set-it-and-forget-it winter coverage from late fall through spring.',
+          items: ['Nov 15 - Apr 15 coverage window', 'Defined snowfall trigger depth', 'Driveway + berm priority', 'Optional walkway add-on', 'Clear route ETA updates', 'Limited spot capacity'],
+          note: 'Driveway length, surface type, and slope determine seasonal tiers.'
+        },
+        'per-push-snow': {
+          tag: 'On-Demand',
+          service: 'Snow Removal',
+          title: 'Per-Push & End-of-Driveway Clearing',
+          summary: 'Fast help after heavy storms or stubborn municipal plow ridges.',
+          items: ['Single-storm snowblowing', 'End-of-driveway ridge rescue', 'Vacation & snowbird checks', 'Post-travel drift clearing', 'Text-to-book dispatch', 'Transparent per-visit rates'],
+          note: 'Storm-day routing prioritizes active contracts first.'
+        },
+        'walkways-snow': {
+          tag: 'Property Safety',
+          service: 'Snow Removal',
+          title: 'Walkways, Steps & Commercial Snow',
+          summary: 'Keep entries, rentals, and storefronts safe for tenants and customers.',
+          items: ['Front stairs & landings', 'Sidewalks & entry paths', 'Multi-unit & duplex entries', 'Ice-melt application', 'Photo proof on request', 'Liability-insured operations'],
+          note: 'Ask about bundling walkway clearing with driveway service.'
+        }
+      };
 
       var JUNK_RATES = {
-        '1/4 Trailer Load (7x14)': { price: '$195', desc: '1/4 Trailer Load (7x14) - includes lifting, loading, sweep-up & standard disposal' },
-        '1/2 Trailer Load (7x14)': { price: '$325', desc: '1/2 Trailer Load (7x14) - includes lifting, loading, sweep-up & standard disposal' },
-        '3/4 Trailer Load (7x14)': { price: '$450', desc: '3/4 Trailer Load (7x14) - includes lifting, loading, sweep-up & standard disposal' },
-        'Full Trailer Load (7x14)': { price: '$575', desc: 'Full Trailer Load (7x14) - includes lifting, loading, sweep-up & standard disposal' }
+        '1/4 Load': {
+          price: '$150-$195',
+          pct: '25%',
+          desc: '1/4 Load - washer & dryer set, single couch, mattress set, or ~12 bags/boxes'
+        },
+        '1/2 Load': {
+          price: '$275-$325',
+          pct: '50%',
+          desc: '1/2 Load - living room set, bedroom set, or 1-2 rooms of clutter'
+        },
+        '3/4 Load': {
+          price: '$395-$450',
+          pct: '75%',
+          desc: '3/4 Load - multi-room cleanout, sectional + appliances, or light demo'
+        },
+        'Full Load': {
+          price: '$525-$575',
+          pct: '100%',
+          desc: 'Full Load - full garage sweep-out, estate overflow, or multi-room turnover'
+        }
       };
+
+      function openDetail(data) {
+        if (!backdrop || !data) return;
+        activeDetailKey = data;
+        document.getElementById('detail-tag').textContent = data.tag || 'Details';
+        document.getElementById('detail-title').textContent = data.title || 'Service Details';
+        document.getElementById('detail-summary').textContent = data.summary || '';
+        document.getElementById('detail-note').textContent = data.note || '';
+        var list = document.getElementById('detail-items');
+        list.innerHTML = '';
+        (data.items || []).forEach(function (txt) {
+          var li = document.createElement('li');
+          li.textContent = txt;
+          list.appendChild(li);
+        });
+        backdrop.classList.add('open');
+      }
+
+      function closeDetail() {
+        if (backdrop) backdrop.classList.remove('open');
+      }
 
       function setDrawer(open) {
         if (!drawer || !menuBtn) return;
@@ -642,30 +1098,33 @@
       }
 
       function getSelectedRate() {
-        var key = loadTier ? loadTier.value : '1/4 Trailer Load (7x14)';
-        return JUNK_RATES[key] || { price: '$195', desc: key };
+        var key = loadTier ? loadTier.value : '1/4 Load';
+        return JUNK_RATES[key] || JUNK_RATES['1/4 Load'];
       }
 
       function updateEstimate() {
         if (!loadTier || !estimateOutput) return;
+        var selectedKey = loadTier.value;
         var item = getSelectedRate();
+        var fillBar = document.getElementById('trailerFillBar');
+        var meterLabel = document.getElementById('meterPctLabel');
+
+        if (fillBar) fillBar.style.width = item.pct;
+        if (meterLabel) meterLabel.textContent = item.pct + ' Full';
+
+        var guideBtns = document.querySelectorAll('.guide-btn[data-tier]');
+        for (var i = 0; i < guideBtns.length; i++) {
+          guideBtns[i].classList.toggle('active', guideBtns[i].getAttribute('data-tier') === selectedKey);
+        }
+
         estimateOutput.innerHTML =
           '<span class="estimate-price">' + item.price + '</span>' +
           '<span>' + item.desc + '</span>' +
-          '<span class="estimate-note">Guide estimate only; final price confirmed on site (heavy materials, appliances, or tires may add fees).</span>';
+          '<span class="estimate-note">Based on our open 6&times;14 trailer. Final price confirmed on site; heavy materials, refrigerant recovery, or tires may add fees.</span>';
       }
 
-      function goToRoute(route) {
+      function renderRoute(route, pushHistory) {
         if (routes.indexOf(route) === -1) route = 'home';
-        if (window.location.hash !== '#' + route) {
-          window.location.hash = route;
-        }
-        syncRouteFromHash();
-      }
-
-      function syncRouteFromHash() {
-        var raw = (window.location.hash || '#home').replace('#', '').toLowerCase();
-        var route = routes.indexOf(raw) !== -1 ? raw : 'home';
         var views = document.querySelectorAll('.page-view');
         for (var i = 0; i < views.length; i++) views[i].classList.remove('active');
         var active = document.getElementById('page-' + route) || document.getElementById('page-home');
@@ -675,8 +1134,24 @@
         for (var j = 0; j < navLinks.length; j++) {
           navLinks[j].classList.toggle('active', navLinks[j].getAttribute('data-route') === route);
         }
+
+        if (pushHistory && window.history && window.history.pushState) {
+          try {
+            var targetPath = route === 'home' ? '/' : '/' + route;
+            if (window.location.pathname !== targetPath || window.location.hash) {
+              window.history.pushState({ route: route }, '', targetPath);
+            }
+          } catch (err) {}
+        }
         setDrawer(false);
         window.scrollTo(0, 0);
+      }
+
+      function syncRouteFromLocation() {
+        var hashRoute = (window.location.hash || '').replace('#', '').toLowerCase();
+        var pathRoute = (window.location.pathname || '/').replace(/^\/+|\/+$/g, '').toLowerCase();
+        var route = routes.indexOf(hashRoute) !== -1 ? hashRoute : (routes.indexOf(pathRoute) !== -1 ? pathRoute : 'home');
+        renderRoute(route, false);
       }
 
       if (menuBtn) {
@@ -690,11 +1165,74 @@
           var item = getSelectedRate();
           if (quoteService) quoteService.value = 'Junk Removal & Cleanouts';
           if (quoteDetails) quoteDetails.value = item.desc + ' (' + item.price + ')';
-          goToRoute('quote');
+          renderRoute('quote', true);
+        });
+      }
+
+      if (detailClose) detailClose.addEventListener('click', closeDetail);
+      if (backdrop) {
+        backdrop.addEventListener('click', function (e) {
+          if (e.target === backdrop) closeDetail();
+        });
+      }
+      if (detailQuoteBtn) {
+        detailQuoteBtn.addEventListener('click', function () {
+          if (activeDetailKey) {
+            if (quoteService && activeDetailKey.service) quoteService.value = activeDetailKey.service;
+            if (quoteDetails) {
+              var prefix = quoteDetails.value ? quoteDetails.value + ' | ' : '';
+              quoteDetails.value = prefix + activeDetailKey.title;
+            }
+          }
+          closeDetail();
+          renderRoute('quote', true);
         });
       }
 
       document.addEventListener('click', function (e) {
+        var guideBtn = e.target && e.target.closest ? e.target.closest('.guide-btn[data-tier]') : null;
+        if (guideBtn) {
+          var tier = guideBtn.getAttribute('data-tier');
+          if (loadTier && JUNK_RATES[tier]) {
+            loadTier.value = tier;
+            updateEstimate();
+          }
+          return;
+        }
+
+        var cityBtn = e.target && e.target.closest ? e.target.closest('[data-city]') : null;
+        if (cityBtn) {
+          var city = cityBtn.getAttribute('data-city');
+          openDetail({
+            tag: 'Service Area',
+            service: 'Junk Removal & Cleanouts',
+            title: city + ', WI Dispatch',
+            summary: 'Active hauling, cleanouts, moving, and winter snow coverage in ' + city + ' and surrounding neighborhoods.',
+            items: ['Junk removal & trailer tiers', 'Estate & turnover cleanouts', 'Local & long-distance moving', 'Two-stage snowblowing (seasonal/per-push)'],
+            note: 'Tap "Quote This Service" to pre-fill ' + city + ' in your quote form.'
+          });
+          return;
+        }
+
+        var card = e.target && e.target.closest ? e.target.closest('[data-detail]') : null;
+        if (card) {
+          var key = card.getAttribute('data-detail');
+          if (DETAILS[key]) {
+            openDetail(DETAILS[key]);
+            return;
+          }
+        }
+
+        var routeLink = e.target && e.target.closest ? e.target.closest('a[data-route]') : null;
+        if (routeLink) {
+          var targetRoute = routeLink.getAttribute('data-route');
+          if (routes.indexOf(targetRoute) !== -1) {
+            e.preventDefault();
+            renderRoute(targetRoute, true);
+            return;
+          }
+        }
+
         var faqBtn = e.target && e.target.closest ? e.target.closest('[data-faq]') : null;
         if (faqBtn) {
           var item = faqBtn.closest('.faq-item');
@@ -713,27 +1251,23 @@
           var name = (document.getElementById('qf-name').value || '').trim();
           var service = quoteService ? quoteService.value : 'Junk Removal & Cleanouts';
           var details = (quoteDetails ? quoteDetails.value : '').trim();
-          var plainText =
-            'Quote for Wausau Hauling Services LLC\n' +
-            'Name: ' + name + '\n' +
-            'Service: ' + service + '\n' +
-            'Details: ' + details;
+          var plainText = 'Quote for Wausau Hauling Services LLC\nName: ' + name + '\nService: ' + service + '\nDetails: ' + details;
           var status = document.getElementById('qf-status');
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(plainText).catch(function () {});
           }
           if (status) {
-            status.innerHTML =
-              'Opening SMS to (715) 679-0912. ' +
-              '<a href="sms:7156790912?body=' + encodeURIComponent(plainText) + '" style="text-decoration:underline;color:#0f172a;">Tap here if it did not open</a>.';
+            status.innerHTML = 'Opening SMS to (715) 679-0912. <a href="sms:7156790912?body=' + encodeURIComponent(plainText) + '" style="text-decoration:underline;color:#0f172a;">Tap here if it did not open</a>.';
           }
           window.location.href = 'sms:7156790912?body=' + encodeURIComponent(plainText);
         });
       }
 
-      window.addEventListener('hashchange', syncRouteFromHash);
-      syncRouteFromHash();
+      window.addEventListener('popstate', syncRouteFromLocation);
+      window.addEventListener('hashchange', syncRouteFromLocation);
+      syncRouteFromLocation();
     })();
   </script>
 </body>
 </html>
+```
