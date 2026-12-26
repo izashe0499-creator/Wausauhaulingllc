@@ -1,258 +1,162 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wausau Hauling Services LLC | Junk Removal &amp; Cleanouts</title>
+  <title>Wausau Hauling Services LLC | Junk Removal, Moving &amp; Snow Removal in Central WI</title>
+  <meta name="description" content="5.0-Star Google Rated junk removal, cleanouts, local &amp; long-distance moving, and commercial two-stage snowblowing in Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, Mosinee &amp; Central WI. Call or text 715-679-0912." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://wausauhauling.com/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
   <style>
     * { box-sizing: border-box; }
-    body {
+    html, body {
       margin: 0;
       padding: 0;
-      background: #0f172a;
-      color: #f8fafc;
-      font-family: system-ui, -apple-system, sans-serif;
-      line-height: 1.5;
-    }
-    header {
-      background: #0f172a;
-      border-bottom: 1px solid #334155;
-      padding: 14px 18px;
-    }
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-    .brand {
-      color: #f8fafc;
-      font-weight: 700;
-      text-decoration: none;
-      font-size: 1rem;
-    }
-    #menuBtn {
-      background: #1e293b;
-      color: #f8fafc;
-      border: 1px solid #475569;
-      border-radius: 8px;
-      padding: 8px 14px;
-      font-size: 0.95rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    #navMenu {
-      display: none;
-      flex-direction: column;
-      gap: 10px;
-      max-width: 900px;
-      margin: 12px auto 0;
-      padding-top: 12px;
-      border-top: 1px solid #334155;
-    }
-    #navMenu.open {
-      display: flex;
-    }
-    #navMenu a,
-    #navMenu button {
-      color: #f8fafc;
-      text-decoration: none;
-      text-align: left;
-      background: #1e293b;
-      border: 1px solid #334155;
-      border-radius: 8px;
-      padding: 10px 14px;
-      font-size: 0.95rem;
-      cursor: pointer;
-    }
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 32px 18px 56px;
-    }
-    h1 {
-      margin: 0 0 12px;
-      font-size: 2.1rem;
-      line-height: 1.15;
-    }
-    p {
-      color: #cbd5e1;
-      margin: 0 0 16px;
-    }
-    .row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin: 20px 0 28px;
-    }
-    .btn {
-      display: inline-block;
-      background: #f59e0b;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
       color: #0f172a;
-      font-weight: 700;
-      text-decoration: none;
-      border: none;
-      border-radius: 8px;
-      padding: 12px 18px;
-      font-size: 1rem;
-      cursor: pointer;
+      overflow-x: hidden;
     }
-    .btn-alt {
-      background: #1e293b;
-      color: #f8fafc;
-      border: 1px solid #475569;
+
+    #site-header {
+      position: sticky;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 9999;
+      background-color: #0f172a;
+      color: #ffffff;
+      border-bottom: 1px solid #1e293b;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
     }
-    .box {
-      background: #1e293b;
-      border: 1px solid #334155;
+
+    #mobile-menu-btn {
+      width: 52px;
+      height: 52px;
+      min-width: 52px;
+      min-height: 52px;
+      position: relative;
+      z-index: 10000;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #1e293b;
+      color: #ffffff;
+      border: 1.5px solid #475569;
       border-radius: 12px;
-      padding: 20px;
-      margin-bottom: 18px;
+      cursor: pointer;
+      touch-action: manipulation;
+      pointer-events: auto;
+      padding: 0;
     }
-    #quoteBox {
+    #mobile-menu-btn svg {
+      pointer-events: none;
+      width: 26px;
+      height: 26px;
+    }
+
+    #mobile-menu-drawer {
+      position: fixed;
+      top: 72px;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 9998;
+      background-color: #0f172a;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
       display: none;
-      border-color: #f59e0b;
+      padding: 16px 16px 140px 16px;
+      border-top: 1px solid #1e293b;
     }
-    #quoteBox.open {
+    #mobile-menu-drawer.open {
       display: block;
     }
-    label {
-      display: block;
-      margin: 12px 0 6px;
-      color: #e2e8f0;
-      font-size: 0.95rem;
+
+    @media (min-width: 1024px) {
+      #mobile-controls,
+      #mobile-menu-drawer {
+        display: none !important;
+      }
     }
-    input, select, textarea {
-      width: 100%;
+
+    .page-view { display: none; }
+    .page-view.active { display: block; }
+
+    #bottom-contact-bar {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+      z-index: 9000;
+      pointer-events: none;
+    }
+    #bottom-contact-bar-inner {
+      max-width: 1024px;
+      margin: 0 auto;
+      pointer-events: auto;
+      background-color: rgba(15, 23, 42, 0.97);
+      border: 2px solid #f59e0b;
+      border-radius: 16px;
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.65);
       padding: 10px 12px;
-      border-radius: 8px;
-      border: 1px solid #475569;
-      background: #0f172a;
-      color: #f8fafc;
-      font-size: 1rem;
-      font-family: inherit;
     }
-    #quoteMsg {
-      margin-top: 12px;
-      color: #fbbf24;
-      font-weight: 600;
-    }
-    @media (min-width: 760px) {
-      #menuBtn { display: none; }
-      #navMenu {
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        margin: 0;
-        padding: 0;
-        border: 0;
-      }
-      #navMenu a {
-        background: transparent;
-        border: 0;
-        padding: 6px 10px;
-      }
-    }
+
+    #site-footer { padding-bottom: 130px; }
+
+    .faq-answer { display: none; }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
   </style>
 </head>
-<body>
-  <header>
-    <div class="topbar">
-      <a class="brand" href="#top">Wausau Hauling Services LLC</a>
-      <button type="button" id="menuBtn" onclick="toggleMenu()">Menu</button>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <div class="hidden md:block bg-slate-950 text-slate-300 text-xs border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 py-2 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <span class="text-amber-400 font-bold">&#9733;&#9733;&#9733;&#9733;&#9733; 5.0-Star Google Rated &bull; Licensed &amp; Insured</span>
+        <span class="text-slate-600">|</span>
+        <span>Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, Mosinee &amp; Central WI</span>
+      </div>
+      <div class="flex items-center gap-4 font-semibold">
+        <a href="tel:7156790912" class="text-white hover:text-amber-400">Call or Text: (715) 679-0912</a>
+        <span class="text-slate-600">|</span>
+        <span class="text-slate-400">Open 7 Days: 6:00 AM – 9:00 PM</span>
+      </div>
     </div>
-    <nav id="navMenu">
-      <a href="#junk" onclick="closeMenu()">Junk Removal</a>
-      <a href="#cleanouts" onclick="closeMenu()">Cleanouts</a>
-      <a href="#area" onclick="closeMenu()">Service Area</a>
-      <button type="button" class="btn" onclick="openQuote()">Get a Quote</button>
-    </nav>
-  </header>
+  </div>
 
-  <main id="top">
-    <h1>Junk Removal &amp; Cleanouts in Central Wisconsin</h1>
-    <p>Fast, dependable hauling and property cleanouts from Wausau Hauling Services LLC.</p>
-
-    <div class="row">
-      <button type="button" class="btn" onclick="openQuote()">Request Free Estimate</button>
-      <a class="btn btn-alt" href="tel:7156790912">Call 715-679-0912</a>
-    </div>
-
-    <section id="quoteBox" class="box">
-      <h2>Request a Quote</h2>
-      <form onsubmit="sendQuote(event)">
-        <label for="qName">Name</label>
-        <input id="qName" name="name" type="text" required placeholder="Your name" />
-
-        <label for="qService">Service</label>
-        <select id="qService" name="service">
-          <option value="Junk Removal">Junk Removal</option>
-          <option value="Cleanouts">Cleanouts</option>
-          <option value="Estate / Garage Cleanout">Estate / Garage Cleanout</option>
-        </select>
-
-        <label for="qNotes">Items &amp; Town</label>
-        <textarea id="qNotes" name="notes" rows="3" placeholder="Wausau, Schofield, Weston, etc."></textarea>
-
-        <div class="row" style="margin-bottom:0;">
-          <button type="submit" class="btn">Text Quote</button>
-          <button type="button" class="btn btn-alt" onclick="closeQuote()">Close</button>
+  <header id="site-header">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between">
+      <a href="#home" data-route="home" onclick="navigateTo('home', event)" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center font-black shrink-0">WH</div>
+        <div>
+          <span class="block text-base sm:text-lg font-extrabold tracking-tight leading-tight text-white">Wausau Hauling Services LLC</span>
+          <span class="block text-[11px] font-semibold uppercase tracking-wider text-yellow-400">Hauling &amp; Cleanouts</span>
         </div>
-      </form>
-      <div id="quoteMsg"></div>
-    </section>
+      </a>
 
-    <section id="junk" class="box">
-      <h2>Junk Removal</h2>
-      <p>Furniture, appliances, yard debris, construction scraps, and single-item or full-load pickups.</p>
-    </section>
-
-    <section id="cleanouts" class="box">
-      <h2>Cleanouts</h2>
-      <p>Garages, basements, storage units, rental turnovers, and commercial spaces cleared out.</p>
-    </section>
-
-    <section id="area" class="box">
-      <h2>Service Area</h2>
-      <p>Wausau, Schofield, Weston, Rothschild, Rib Mountain, Mosinee, Merrill, and nearby Central Wisconsin towns.</p>
-    </section>
-  </main>
-
-  <script>
-    function toggleMenu() {
-      var nav = document.getElementById("navMenu");
-      if (nav) nav.classList.toggle("open");
-    }
-    function closeMenu() {
-      var nav = document.getElementById("navMenu");
-      if (nav) nav.classList.remove("open");
-    }
-    function openQuote() {
-      closeMenu();
-      var box = document.getElementById("quoteBox");
-      if (box) {
-        box.classList.add("open");
-        box.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      }
-    }
-    function closeQuote() {
-      var box = document.getElementById("quoteBox");
-      if (box) box.classList.remove("open");
-    }
-    function sendQuote(e) {
-      e.preventDefault();
-      var name = document.getElementById("qName").value.trim();
-      var service = document.getElementById("qService").value;
-      var notes = document.getElementById("qNotes").value.trim();
-      var text = encodeURIComponent(
-        "Quote for Wausau Hauling Services LLC\nName: " + name + "\nService: " + service + "\nDetails: " + notes
-      );
-      var msg = document.getElementById("quoteMsg");
-      if (msg) msg.textContent = "Opening text message to 715-679-0912...";
-      window.location.href = "sms:7156790912?body=" + text;
-    }
-  </script>
-</body>
-</html>
+      <nav class="hidden lg:flex items-center gap-1" aria-label="Main Desktop Navigation">
+        <a href="#home" data-route="home" onclick="navigateTo('home', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold text-amber-400">Home</a>
+        <a href="#junk" data-route="junk" onclick="navigateTo('junk', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold text-slate-200 hover:text-amber-400">Junk Removal</a>
+        <a href="#commercial" data-route="commercial" onclick="navigateTo('commercial', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold text-slate-200 hover:text-amber-400">Commercial Cleanouts</a>
+        <a href="#moving" data-route="moving" onclick="navigateTo('moving', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold text-slate-200 hover:text-amber-400">Moving</a>
+        <a href="#
