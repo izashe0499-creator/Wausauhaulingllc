@@ -410,7 +410,7 @@
       <a href="#quote" class="drawer-cta">Get a Free Quote &rarr;</a>
       <div class="drawer-grid">
         <a href="tel:7156790912" style="text-align:center;color:#fbbf24;">Call (715) 679-0912</a>
-        <a href="sms:7156790912?&body=Hi%20Wausau%20Hauling%2C%20I%27d%20like%20a%20photo%20quote" style="text-align:center;">Text Photo Quote</a>
+        <a href="sms:7156790912?body=Hi%20Wausau%20Hauling%2C%20I%27d%20like%20a%20photo%20quote" style="text-align:center;">Text Photo Quote</a>
       </div>
     </nav>
   </header>
@@ -492,7 +492,7 @@
                   <option value="1/2 trailer load (~3 pickup beds — 1-car garage or 1BR cleanout)">1/2 Load</option>
                   <option value="3/4 to full dump trailer load (estate cleanout, remodel debris, or multi-room)">3/4 – Full Load</option>
                 </select>
-                <div id="estimateOutput" class="estimate-box">Single-item / minimum pickup (couch, fridge, mattress, or small tire batch)</div>
+                <div id="estimateOutput" class="estimate-box">Typical estimate: Single-item / minimum load (includes lifting, sweep-up &amp; disposal).</div>
               </div>
               <a href="#quote" class="btn btn-amber">Lock In This Quote &rarr;</a>
             </div>
@@ -599,13 +599,32 @@
       var loadTier = document.getElementById('loadTier');
       var estimateOutput = document.getElementById('estimateOutput');
       var quoteForm = document.getElementById('quoteForm');
+      var quoteDetails = document.getElementById('qf-details');
+      var quoteService = document.getElementById('qf-service');
       var routes = ['home', 'junk', 'commercial', 'moving', 'snow', 'areas', 'faq', 'quote'];
+
+      var loadNotes = {
+        'Single-item / minimum pickup (couch, fridge, mattress, or small tire batch)':
+          'Typical estimate: Single-item / minimum load (includes lifting, sweep-up & disposal).',
+        '1/4 trailer load (~1.5 pickup beds — small basement corner or 2–3 items)':
+          'Typical estimate: 1/4 trailer load (~1.5 pickup beds).',
+        '1/2 trailer load (~3 pickup beds — 1-car garage or 1BR cleanout)':
+          'Typical estimate: 1/2 trailer load (~3 pickup beds).',
+        '3/4 to full dump trailer load (estate cleanout, remodel debris, or multi-room)':
+          'Typical estimate: 3/4 to full dump trailer load — photo or walk-through recommended.'
+      };
 
       function setDrawer(open) {
         if (!drawer || !menuBtn) return;
         drawer.classList.toggle('open', open);
         menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
         menuBtn.innerHTML = open ? '&#10005;' : '&#9776;';
+      }
+
+      function updateEstimate() {
+        if (!loadTier || !estimateOutput) return;
+        var val = loadTier.value;
+        estimateOutput.textContent = loadNotes[val] || val;
       }
 
       function syncRouteFromHash() {
@@ -638,6 +657,14 @@
       }
 
       document.addEventListener('click', function (e) {
+        var lockBtn = e.target && e.target.closest ? e.target.closest('a[href="#quote"]') : null;
+        if (lockBtn && loadTier && lockBtn.closest('#page-home')) {
+          if (quoteService) quoteService.value = 'Junk Removal & Cleanouts';
+          if (quoteDetails && !quoteDetails.value.trim()) {
+            quoteDetails.value = 'Estimated size: ' + loadTier.value;
+          }
+        }
+
         var faqBtn = e.target && e.target.closest ? e.target.closest('[data-faq]') : null;
         if (faqBtn) {
           var item = faqBtn.closest('.faq-item');
@@ -645,22 +672,33 @@
         }
       });
 
-      if (loadTier && estimateOutput) {
-        loadTier.addEventListener('change', function () {
-          estimateOutput.textContent = loadTier.value;
-        });
+      if (loadTier) {
+        loadTier.addEventListener('change', updateEstimate);
+        updateEstimate();
       }
 
       if (quoteForm) {
         quoteForm.addEventListener('submit', function (e) {
           e.preventDefault();
           var name = (document.getElementById('qf-name').value || '').trim();
-          var service = document.getElementById('qf-service').value;
-          var details = (document.getElementById('qf-details').value || '').trim();
-          var msg = encodeURIComponent('Quote for Wausau Hauling Services LLC\nName: ' + name + '\nService: ' + service + '\nDetails: ' + details);
+          var service = quoteService ? quoteService.value : 'Junk Removal & Cleanouts';
+          var details = (quoteDetails ? quoteDetails.value : '').trim();
+          var plainText =
+            'Quote for Wausau Hauling Services LLC\n' +
+            'Name: ' + name + '\n' +
+            'Service: ' + service + '\n' +
+            'Details: ' + details;
           var status = document.getElementById('qf-status');
-          if (status) status.textContent = 'Opening SMS to (715) 679-0912...';
-          window.location.href = 'sms:7156790912?&body=' + msg;
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(plainText).catch(function () {});
+          }
+          if (status) {
+            status.innerHTML =
+              'Opening SMS to (715) 679-0912 (quote text also copied). ' +
+              '<a href="sms:7156790912?body=' + encodeURIComponent(plainText) + '" style="text-decoration:underline;color:#0f172a;">Tap here if it did not open</a>.';
+          }
+          window.location.href = 'sms:7156790912?body=' + encodeURIComponent(plainText);
         });
       }
 
