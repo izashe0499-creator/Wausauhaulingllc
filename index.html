@@ -3,427 +3,256 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <title>Wausau Hauling Services LLC | Junk Removal &amp; Cleanouts</title>
   <style>
-    :root {
-      --bg: #0f172a;
-      --panel: #1e293b;
-      --panel-2: #162032;
-      --text: #f8fafc;
-      --muted: #cbd5e1;
-      --accent: #f59e0b;
-      --accent-dark: #d97706;
-      --border: #334155;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    html,
+    * { box-sizing: border-box; }
     body {
       margin: 0;
       padding: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      font-family: system-ui, -apple-system, sans-serif;
       line-height: 1.5;
     }
-
-    a,
-    button {
-      cursor: pointer;
-      pointer-events: auto;
-      touch-action: manipulation;
-    }
-
     header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
+      background: #0f172a;
+      border-bottom: 1px solid #334155;
+      padding: 14px 18px;
+    }
+    .topbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      padding: 14px 20px;
-      background: rgba(15, 23, 42, 0.96);
-      border-bottom: 1px solid var(--border);
+      gap: 12px;
+      max-width: 900px;
+      margin: 0 auto;
     }
-
     .brand {
+      color: #f8fafc;
       font-weight: 700;
-      font-size: 1.05rem;
-      color: var(--text);
       text-decoration: none;
+      font-size: 1rem;
     }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 0.95rem;
-    }
-
-    nav a:hover {
-      color: var(--text);
-    }
-
-    .menu-btn {
-      display: none;
-      align-items: center;
-      justify-content: center;
-      background: var(--panel);
-      color: var(--text);
-      border: 1px solid var(--border);
+    #menuBtn {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid #475569;
       border-radius: 8px;
       padding: 8px 14px;
       font-size: 0.95rem;
       font-weight: 600;
+      cursor: pointer;
     }
-
-    .container {
-      max-width: 880px;
+    #navMenu {
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 900px;
+      margin: 12px auto 0;
+      padding-top: 12px;
+      border-top: 1px solid #334155;
+    }
+    #navMenu.open {
+      display: flex;
+    }
+    #navMenu a,
+    #navMenu button {
+      color: #f8fafc;
+      text-decoration: none;
+      text-align: left;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    main {
+      max-width: 900px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 32px 18px 56px;
     }
-
-    .hero {
-      padding: 52px 0 28px;
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2.1rem;
+      line-height: 1.15;
     }
-
-    .eyebrow {
-      display: inline-block;
-      margin-bottom: 12px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      color: var(--accent);
-      font-size: 0.85rem;
-      font-weight: 600;
+    p {
+      color: #cbd5e1;
+      margin: 0 0 16px;
     }
-
-    .hero h1 {
-      margin: 0 0 14px;
-      font-size: clamp(2rem, 5vw, 3.1rem);
-      line-height: 1.1;
-    }
-
-    .hero p {
-      margin: 0 0 24px;
-      color: var(--muted);
-      font-size: 1.1rem;
-      max-width: 660px;
-    }
-
-    .actions {
+    .row {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
-      align-items: center;
+      margin: 20px 0 28px;
     }
-
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 12px 20px;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 0.98rem;
+      display: inline-block;
+      background: #f59e0b;
+      color: #0f172a;
+      font-weight: 700;
       text-decoration: none;
       border: none;
+      border-radius: 8px;
+      padding: 12px 18px;
+      font-size: 1rem;
+      cursor: pointer;
     }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #0f172a;
+    .btn-alt {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid #475569;
     }
-
-    .btn-primary:hover {
-      background: var(--accent-dark);
-    }
-
-    .btn-secondary {
-      background: var(--panel);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-
-    .btn-secondary:hover {
-      background: var(--panel-2);
-    }
-
-    .card {
-      margin: 20px 0;
-      padding: 22px;
-      background: var(--panel);
-      border: 1px solid var(--border);
+    .box {
+      background: #1e293b;
+      border: 1px solid #334155;
       border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 18px;
     }
-
-    .card h2 {
-      margin: 0 0 10px;
-      font-size: 1.35rem;
+    #quoteBox {
+      display: none;
+      border-color: #f59e0b;
     }
-
-    .card p {
-      margin: 0;
-      color: var(--muted);
+    #quoteBox.open {
+      display: block;
     }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 16px;
-      margin: 20px 0;
-    }
-
-    .hidden {
-      display: none !important;
-    }
-
     label {
       display: block;
-      margin-top: 14px;
-      font-size: 0.92rem;
-      color: var(--muted);
+      margin: 12px 0 6px;
+      color: #e2e8f0;
+      font-size: 0.95rem;
     }
-
-    input,
-    select,
-    textarea {
+    input, select, textarea {
       width: 100%;
-      margin-top: 6px;
-      padding: 11px 12px;
+      padding: 10px 12px;
       border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
+      border: 1px solid #475569;
+      background: #0f172a;
+      color: #f8fafc;
       font-size: 1rem;
       font-family: inherit;
     }
-
-    .status {
-      margin-top: 14px;
-      color: var(--accent);
+    #quoteMsg {
+      margin-top: 12px;
+      color: #fbbf24;
       font-weight: 600;
-      min-height: 1.2em;
     }
-
-    footer {
-      margin-top: 40px;
-      padding: 24px 0 40px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    @media (max-width: 760px) {
-      nav {
-        display: none;
-        position: fixed;
-        top: 61px;
-        left: 0;
-        right: 0;
-        z-index: 30;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 12px;
-        padding: 16px 20px;
-        background: var(--panel);
-        border-bottom: 1px solid var(--border);
-      }
-
-      nav.open {
+    @media (min-width: 760px) {
+      #menuBtn { display: none; }
+      #navMenu {
         display: flex;
+        flex-direction: row;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+        border: 0;
       }
-
-      .menu-btn {
-        display: inline-flex;
+      #navMenu a {
+        background: transparent;
+        border: 0;
+        padding: 6px 10px;
       }
     }
   </style>
 </head>
 <body>
   <header>
-    <a class="brand" href="#top">Wausau Hauling Services LLC</a>
-    <button type="button" class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="siteNav">
-      Menu
-    </button>
-    <nav id="siteNav">
-      <a href="#junk-removal">Junk Removal</a>
-      <a href="#cleanouts">Cleanouts</a>
-      <a href="#service-area">Service Area</a>
-      <button type="button" class="btn btn-primary" id="navQuoteBtn">Get a Quote</button>
+    <div class="topbar">
+      <a class="brand" href="#top">Wausau Hauling Services LLC</a>
+      <button type="button" id="menuBtn" onclick="toggleMenu()">Menu</button>
+    </div>
+    <nav id="navMenu">
+      <a href="#junk" onclick="closeMenu()">Junk Removal</a>
+      <a href="#cleanouts" onclick="closeMenu()">Cleanouts</a>
+      <a href="#area" onclick="closeMenu()">Service Area</a>
+      <button type="button" class="btn" onclick="openQuote()">Get a Quote</button>
     </nav>
   </header>
 
-  <main id="top" class="container">
-    <section class="hero">
-      <span class="eyebrow">Central Wisconsin Hauling</span>
-      <h1>Reliable Junk Removal &amp; Cleanouts</h1>
-      <p>
-        Residential hauling, garage and estate cleanouts, and commercial clear-outs operated by
-        Wausau Hauling Services LLC.
-      </p>
-      <div class="actions">
-        <button type="button" class="btn btn-primary" id="heroQuoteBtn">Request Free Estimate</button>
-        <a class="btn btn-secondary" href="tel:7156790912">Call 715-679-0912</a>
-        <a class="btn btn-secondary" href="mailto:info@wausauhauling.com">Email Us</a>
-      </div>
-    </section>
+  <main id="top">
+    <h1>Junk Removal &amp; Cleanouts in Central Wisconsin</h1>
+    <p>Fast, dependable hauling and property cleanouts from Wausau Hauling Services LLC.</p>
 
-    <section class="card hidden" id="quotePanel" aria-label="Quote request form">
+    <div class="row">
+      <button type="button" class="btn" onclick="openQuote()">Request Free Estimate</button>
+      <a class="btn btn-alt" href="tel:7156790912">Call 715-679-0912</a>
+    </div>
+
+    <section id="quoteBox" class="box">
       <h2>Request a Quote</h2>
-      <p>Fill out your details to open a pre-filled text message, or call 715-679-0912 directly.</p>
-      <form id="quoteForm">
-        <label for="name">Name</label>
-        <input id="name" name="name" type="text" required placeholder="Your name" />
+      <form onsubmit="sendQuote(event)">
+        <label for="qName">Name</label>
+        <input id="qName" name="name" type="text" required placeholder="Your name" />
 
-        <label for="service">Service Type</label>
-        <select id="service" name="service">
-          <option value="Residential Junk Removal">Residential Junk Removal</option>
-          <option value="Commercial Cleanouts">Commercial Cleanouts</option>
+        <label for="qService">Service</label>
+        <select id="qService" name="service">
+          <option value="Junk Removal">Junk Removal</option>
+          <option value="Cleanouts">Cleanouts</option>
           <option value="Estate / Garage Cleanout">Estate / Garage Cleanout</option>
-          <option value="Appliance & Furniture Hauling">Appliance &amp; Furniture Hauling</option>
         </select>
 
-        <label for="details">Items &amp; Location</label>
-        <textarea
-          id="details"
-          name="details"
-          rows="3"
-          placeholder="Wausau, Schofield, Weston, Rib Mountain, or nearby"
-        ></textarea>
+        <label for="qNotes">Items &amp; Town</label>
+        <textarea id="qNotes" name="notes" rows="3" placeholder="Wausau, Schofield, Weston, etc."></textarea>
 
-        <div class="actions" style="margin-top: 16px;">
-          <button type="submit" class="btn btn-primary">Text Quote Request</button>
-          <button type="button" class="btn btn-secondary" id="closeQuoteBtn">Close</button>
+        <div class="row" style="margin-bottom:0;">
+          <button type="submit" class="btn">Text Quote</button>
+          <button type="button" class="btn btn-alt" onclick="closeQuote()">Close</button>
         </div>
       </form>
-      <p class="status" id="quoteStatus" role="status" aria-live="polite"></p>
+      <div id="quoteMsg"></div>
     </section>
 
-    <div class="grid">
-      <section class="card" id="junk-removal">
-        <h2>Junk Removal</h2>
-        <p>
-          Single-item pickups and full-load hauling for couches, mattresses, appliances, yard debris,
-          and renovation scraps.
-        </p>
-      </section>
+    <section id="junk" class="box">
+      <h2>Junk Removal</h2>
+      <p>Furniture, appliances, yard debris, construction scraps, and single-item or full-load pickups.</p>
+    </section>
 
-      <section class="card" id="cleanouts">
-        <h2>Cleanouts</h2>
-        <p>
-          Fast, respectful clearing for estates, basements, storage units, rental turnovers, and
-          commercial backrooms.
-        </p>
-      </section>
+    <section id="cleanouts" class="box">
+      <h2>Cleanouts</h2>
+      <p>Garages, basements, storage units, rental turnovers, and commercial spaces cleared out.</p>
+    </section>
 
-      <section class="card" id="service-area">
-        <h2>Service Area</h2>
-        <p>
-          Serving Wausau, Schofield, Weston, Rothschild, Rib Mountain, Mosinee, Merrill, and
-          surrounding Central Wisconsin communities.
-        </p>
-      </section>
-    </div>
+    <section id="area" class="box">
+      <h2>Service Area</h2>
+      <p>Wausau, Schofield, Weston, Rothschild, Rib Mountain, Mosinee, Merrill, and nearby Central Wisconsin towns.</p>
+    </section>
   </main>
 
-  <footer>
-    <div class="container">
-      <strong>Wausau Hauling Services LLC</strong> &middot;
-      <a href="tel:7156790912" style="color: var(--muted);">715-679-0912</a> &middot;
-      <a href="https://wausauhauling.com" style="color: var(--muted);">wausauhauling.com</a>
-    </div>
-  </footer>
-
   <script>
-    (function () {
-      const menuBtn = document.getElementById("menuToggle");
-      const nav = document.getElementById("siteNav");
-      const quotePanel = document.getElementById("quotePanel");
-      const quoteForm = document.getElementById("quoteForm");
-      const quoteStatus = document.getElementById("quoteStatus");
-      const navQuoteBtn = document.getElementById("navQuoteBtn");
-      const heroQuoteBtn = document.getElementById("heroQuoteBtn");
-      const closeQuoteBtn = document.getElementById("closeQuoteBtn");
-
-      function setMenuState(isOpen) {
-        nav.classList.toggle("open", isOpen);
-        menuBtn.setAttribute("aria-expanded", String(isOpen));
+    function toggleMenu() {
+      var nav = document.getElementById("navMenu");
+      if (nav) nav.classList.toggle("open");
+    }
+    function closeMenu() {
+      var nav = document.getElementById("navMenu");
+      if (nav) nav.classList.remove("open");
+    }
+    function openQuote() {
+      closeMenu();
+      var box = document.getElementById("quoteBox");
+      if (box) {
+        box.classList.add("open");
+        box.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
-
-      function openQuotePanel() {
-        quotePanel.classList.remove("hidden");
-        setMenuState(false);
-        quotePanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        const nameInput = document.getElementById("name");
-        if (nameInput) {
-          nameInput.focus({ preventScroll: true });
-        }
-      }
-
-      if (menuBtn && nav) {
-        menuBtn.addEventListener("click", function () {
-          setMenuState(!nav.classList.contains("open"));
-        });
-
-        nav.querySelectorAll("a").forEach(function (link) {
-          link.addEventListener("click", function () {
-            setMenuState(false);
-          });
-        });
-      }
-
-      if (navQuoteBtn) {
-        navQuoteBtn.addEventListener("click", openQuotePanel);
-      }
-
-      if (heroQuoteBtn) {
-        heroQuoteBtn.addEventListener("click", openQuotePanel);
-      }
-
-      if (closeQuoteBtn && quotePanel) {
-        closeQuoteBtn.addEventListener("click", function () {
-          quotePanel.classList.add("hidden");
-          quoteStatus.textContent = "";
-        });
-      }
-
-      if (quoteForm) {
-        quoteForm.addEventListener("submit", function (event) {
-          event.preventDefault();
-          const data = new FormData(quoteForm);
-          const name = String(data.get("name") || "").trim();
-          const service = String(data.get("service") || "").trim();
-          const details = String(data.get("details") || "").trim();
-          const message = encodeURIComponent(
-            "Quote request for Wausau Hauling Services LLC\nName: " +
-              name +
-              "\nService: " +
-              service +
-              "\nDetails: " +
-              details
-          );
-          quoteStatus.textContent =
-            "Opening SMS to 715-679-0912. If nothing opens, call or text 715-679-0912.";
-          window.location.href = "sms:7156790912?body=" + message;
-        });
-      }
-    })();
+    }
+    function closeQuote() {
+      var box = document.getElementById("quoteBox");
+      if (box) box.classList.remove("open");
+    }
+    function sendQuote(e) {
+      e.preventDefault();
+      var name = document.getElementById("qName").value.trim();
+      var service = document.getElementById("qService").value;
+      var notes = document.getElementById("qNotes").value.trim();
+      var text = encodeURIComponent(
+        "Quote for Wausau Hauling Services LLC\nName: " + name + "\nService: " + service + "\nDetails: " + notes
+      );
+      var msg = document.getElementById("quoteMsg");
+      if (msg) msg.textContent = "Opening text message to 715-679-0912...";
+      window.location.href = "sms:7156790912?body=" + text;
+    }
   </script>
 </body>
 </html>
