@@ -487,14 +487,14 @@
                 <h2>Estimate Your Junk Load</h2>
                 <label for="loadTier">Select Load Size</label>
                 <select id="loadTier">
-                  <option value="Single-item / minimum pickup (couch, fridge, mattress, or small tire batch)">Single-Item / Minimum</option>
-                  <option value="1/4 trailer load (~1.5 pickup beds — small basement corner or 2–3 items)">1/4 Load</option>
-                  <option value="1/2 trailer load (~3 pickup beds — 1-car garage or 1BR cleanout)">1/2 Load</option>
-                  <option value="3/4 to full dump trailer load (estate cleanout, remodel debris, or multi-room)">3/4 – Full Load</option>
+                  <option value="Single-Item / Minimum">Single-Item / Minimum</option>
+                  <option value="1/4 Load">1/4 Load</option>
+                  <option value="1/2 Load" selected>1/2 Load</option>
+                  <option value="3/4 – Full Load">3/4 – Full Load</option>
                 </select>
-                <div id="estimateOutput" class="estimate-box">Typical estimate: Single-item / minimum load (includes lifting, sweep-up &amp; disposal).</div>
+                <div id="estimateOutput" class="estimate-box">1/2 trailer load (~3 pickup beds — 1-car garage or 1BR cleanout)</div>
               </div>
-              <a href="#quote" class="btn btn-amber">Lock In This Quote &rarr;</a>
+              <button type="button" id="lockQuoteBtn" class="btn btn-amber">Lock In This Quote &rarr;</button>
             </div>
           </div>
         </div>
@@ -555,7 +555,7 @@
     </section>
 
     <section id="page-quote" class="page-view">
-      <div class="hero"><div class="container"><h1>Get a Free Quote</h1><p>Call or text <a href="tel:7156790912" class="accent">(715) 679-0912</a> or open a pre-filled text quote below.</p></div></div>
+      <div class="hero"><div class="container"><h1>Get a Free Quote</h1><p>Call or text <a href="tel:7156790912" class="accent">(715) 679-0912</a> or email <a href="mailto:izaya@wausauhauling.com" class="accent">izaya@wausauhauling.com</a>.</p></div></div>
       <div class="section"><div class="container" style="max-width:720px;">
         <form id="quoteForm" class="card">
           <label for="qf-name">Name</label>
@@ -581,7 +581,11 @@
   <footer id="site-footer">
     <div class="footer-inner">
       <div><strong style="color:#fff;">Wausau Hauling Services LLC</strong> &bull; Central Wisconsin</div>
-      <div><a href="tel:7156790912" style="color:#fbbf24;font-weight:700;text-decoration:none;">(715) 679-0912</a> &bull; <a href="https://wausauhauling.com" style="color:#cbd5e1;text-decoration:none;">wausauhauling.com</a></div>
+      <div>
+        <a href="tel:7156790912" style="color:#fbbf24;font-weight:700;text-decoration:none;">(715) 679-0912</a> &bull;
+        <a href="mailto:izaya@wausauhauling.com" style="color:#fbbf24;font-weight:700;text-decoration:none;">izaya@wausauhauling.com</a> &bull;
+        <a href="https://wausauhauling.com" style="color:#cbd5e1;text-decoration:none;">wausauhauling.com</a>
+      </div>
     </div>
   </footer>
 
@@ -598,20 +602,17 @@
       var menuBtn = document.getElementById('mobile-menu-btn');
       var loadTier = document.getElementById('loadTier');
       var estimateOutput = document.getElementById('estimateOutput');
+      var lockQuoteBtn = document.getElementById('lockQuoteBtn');
       var quoteForm = document.getElementById('quoteForm');
       var quoteDetails = document.getElementById('qf-details');
       var quoteService = document.getElementById('qf-service');
       var routes = ['home', 'junk', 'commercial', 'moving', 'snow', 'areas', 'faq', 'quote'];
 
       var loadNotes = {
-        'Single-item / minimum pickup (couch, fridge, mattress, or small tire batch)':
-          'Typical estimate: Single-item / minimum load (includes lifting, sweep-up & disposal).',
-        '1/4 trailer load (~1.5 pickup beds — small basement corner or 2–3 items)':
-          'Typical estimate: 1/4 trailer load (~1.5 pickup beds).',
-        '1/2 trailer load (~3 pickup beds — 1-car garage or 1BR cleanout)':
-          'Typical estimate: 1/2 trailer load (~3 pickup beds).',
-        '3/4 to full dump trailer load (estate cleanout, remodel debris, or multi-room)':
-          'Typical estimate: 3/4 to full dump trailer load — photo or walk-through recommended.'
+        'Single-Item / Minimum': 'Single-item / minimum pickup (couch, fridge, mattress, or small tire batch)',
+        '1/4 Load': '1/4 trailer load (~1.5 pickup beds — small basement corner or 2–3 items)',
+        '1/2 Load': '1/2 trailer load (~3 pickup beds — 1-car garage or 1BR cleanout)',
+        '3/4 – Full Load': '3/4 to full dump trailer load (estate cleanout, remodel debris, or multi-room)'
       };
 
       function setDrawer(open) {
@@ -623,8 +624,15 @@
 
       function updateEstimate() {
         if (!loadTier || !estimateOutput) return;
-        var val = loadTier.value;
-        estimateOutput.textContent = loadNotes[val] || val;
+        estimateOutput.textContent = loadNotes[loadTier.value] || loadTier.value;
+      }
+
+      function goToRoute(route) {
+        if (routes.indexOf(route) === -1) route = 'home';
+        if (window.location.hash !== '#' + route) {
+          window.location.hash = route;
+        }
+        syncRouteFromHash();
       }
 
       function syncRouteFromHash() {
@@ -649,22 +657,16 @@
         });
       }
 
-      if (drawer) {
-        drawer.addEventListener('click', function (e) {
-          var link = e.target && e.target.closest ? e.target.closest('a[href^="#"]') : null;
-          if (link) setDrawer(false);
+      if (lockQuoteBtn) {
+        lockQuoteBtn.addEventListener('click', function () {
+          var selected = loadTier ? (loadNotes[loadTier.value] || loadTier.value) : '';
+          if (quoteService) quoteService.value = 'Junk Removal & Cleanouts';
+          if (quoteDetails) quoteDetails.value = 'Estimated size: ' + selected;
+          goToRoute('quote');
         });
       }
 
       document.addEventListener('click', function (e) {
-        var lockBtn = e.target && e.target.closest ? e.target.closest('a[href="#quote"]') : null;
-        if (lockBtn && loadTier && lockBtn.closest('#page-home')) {
-          if (quoteService) quoteService.value = 'Junk Removal & Cleanouts';
-          if (quoteDetails && !quoteDetails.value.trim()) {
-            quoteDetails.value = 'Estimated size: ' + loadTier.value;
-          }
-        }
-
         var faqBtn = e.target && e.target.closest ? e.target.closest('[data-faq]') : null;
         if (faqBtn) {
           var item = faqBtn.closest('.faq-item');
