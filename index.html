@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Wausau Hauling Services LLC | Junk Removal, Moving &amp; Snow Removal in Central WI</title>
-  <meta name="description" content="5.0-Star Google Rated junk removal, cleanouts, local &amp; long-distance moving, and commercial two-stage snowblowing in Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, Mosinee &amp; Central WI. Call or text 715-679-0912." />
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="description" content="5.0-Star Google Rated junk removal, cleanouts, local &amp; long-distance moving, and two-stage snowblowing in Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, Mosinee &amp; Central WI. Call or text 715-679-0912." />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://wausauhauling.com/" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -17,9 +17,7 @@
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-          }
+          fontFamily: { sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'] }
         }
       }
     };
@@ -31,7 +29,7 @@
       margin: 0;
       padding: 0;
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      background-color: #f8fafc;
+      background: #f8fafc;
       color: #0f172a;
       overflow-x: hidden;
     }
@@ -39,39 +37,27 @@
     #site-header {
       position: sticky;
       top: 0;
-      left: 0;
-      right: 0;
       z-index: 9999;
-      background-color: #0f172a;
-      color: #ffffff;
-      border-bottom: 1px solid #1e293b;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(51, 65, 85, 0.8);
+      box-shadow: 0 10px 30px rgba(2, 6, 23, 0.35);
     }
 
     #mobile-menu-btn {
-      width: 52px;
-      height: 52px;
-      min-width: 52px;
-      min-height: 52px;
-      position: relative;
-      z-index: 10000;
+      width: 50px;
+      height: 50px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      background-color: #1e293b;
-      color: #ffffff;
+      background: #1e293b;
+      color: #fff;
       border: 1.5px solid #475569;
       border-radius: 12px;
       cursor: pointer;
       touch-action: manipulation;
-      pointer-events: auto;
-      padding: 0;
     }
-    #mobile-menu-btn svg {
-      pointer-events: none;
-      width: 26px;
-      height: 26px;
-    }
+    #mobile-menu-btn svg { pointer-events: none; width: 24px; height: 24px; }
 
     #mobile-menu-drawer {
       position: fixed;
@@ -80,83 +66,147 @@
       right: 0;
       bottom: 0;
       z-index: 9998;
-      background-color: #0f172a;
+      background: #0f172a;
       overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
       display: none;
-      padding: 16px 16px 140px 16px;
+      padding: 16px 16px 140px;
       border-top: 1px solid #1e293b;
     }
-    #mobile-menu-drawer.open {
-      display: block;
-    }
+    #mobile-menu-drawer.open { display: block; }
 
     @media (min-width: 1024px) {
-      #mobile-controls,
-      #mobile-menu-drawer {
-        display: none !important;
-      }
+      #mobile-controls, #mobile-menu-drawer { display: none !important; }
     }
 
-    .page-view { display: none; }
+    .page-view { display: none; animation: fadeUp 0.2s ease-out; }
     .page-view.active { display: block; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .faq-answer { display: none; }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
 
     #bottom-contact-bar {
       position: fixed;
       left: 12px;
       right: 12px;
-      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+      bottom: calc(16px + env(safe-area-inset-bottom, 0px));
       z-index: 9000;
       pointer-events: none;
     }
     #bottom-contact-bar-inner {
-      max-width: 1024px;
+      max-width: 960px;
       margin: 0 auto;
       pointer-events: auto;
-      background-color: rgba(15, 23, 42, 0.97);
-      border: 2px solid #f59e0b;
+      background: rgba(15, 23, 42, 0.97);
+      border: 1.5px solid #f59e0b;
       border-radius: 16px;
-      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.65);
+      box-shadow: 0 16px 36px rgba(2, 6, 23, 0.65);
       padding: 10px 12px;
     }
-
-    #site-footer { padding-bottom: 130px; }
-
-    .faq-answer { display: none; }
-    .faq-item.open .faq-answer { display: block; }
-    .faq-item.open .faq-chevron { transform: rotate(180deg); }
+    #site-footer { padding-bottom: 120px; }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-900 antialiased">
 
+  <!-- Top Bar -->
   <div class="hidden md:block bg-slate-950 text-slate-300 text-xs border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-6 py-2 flex items-center justify-between">
-      <div class="flex items-center gap-4">
-        <span class="text-amber-400 font-bold">&#9733;&#9733;&#9733;&#9733;&#9733; 5.0-Star Google Rated &bull; Licensed &amp; Insured</span>
-        <span class="text-slate-600">|</span>
-        <span>Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, Mosinee &amp; Central WI</span>
+      <div class="flex items-center gap-3">
+        <span class="text-amber-400 font-bold">&#9733;&#9733;&#9733;&#9733;&#9733; 5.0-Star Google Rated</span>
+        <span class="text-slate-600">&bull;</span>
+        <span>Licensed &amp; Insured Central WI Crew</span>
       </div>
       <div class="flex items-center gap-4 font-semibold">
-        <a href="tel:7156790912" class="text-white hover:text-amber-400">Call or Text: (715) 679-0912</a>
-        <span class="text-slate-600">|</span>
-        <span class="text-slate-400">Open 7 Days: 6:00 AM – 9:00 PM</span>
+        <a href="tel:7156790912" class="text-white hover:text-amber-400">(715) 679-0912</a>
+        <span class="text-slate-600">&bull;</span>
+        <span class="text-slate-400">Open 7 Days: 6 AM – 9 PM</span>
       </div>
     </div>
   </div>
 
+  <!-- Header -->
   <header id="site-header">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between">
       <a href="#home" data-route="home" onclick="navigateTo('home', event)" class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center font-black shrink-0">WH</div>
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 text-slate-950 flex items-center justify-center font-black shadow-lg shadow-amber-500/20">
+          WH
+        </div>
         <div>
-          <span class="block text-base sm:text-lg font-extrabold tracking-tight leading-tight text-white">Wausau Hauling Services LLC</span>
-          <span class="block text-[11px] font-semibold uppercase tracking-wider text-yellow-400">Hauling &amp; Cleanouts</span>
+          <span class="block text-base sm:text-lg font-extrabold tracking-tight text-white leading-tight">Wausau Hauling Services LLC</span>
+          <span class="block text-[11px] font-semibold uppercase tracking-wider text-amber-400">Hauling &bull; Cleanouts &bull; Moving</span>
         </div>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-1" aria-label="Main Desktop Navigation">
+      <nav class="hidden lg:flex items-center gap-1" aria-label="Primary Navigation">
         <a href="#home" data-route="home" onclick="navigateTo('home', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold text-amber-400">Home</a>
         <a href="#junk" data-route="junk" onclick="navigateTo('junk', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold text-slate-200 hover:text-amber-400">Junk Removal</a>
-        <a href="#commercial" data-route="commercial" onclick="navigateTo('commercial', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold text-slate-200 hover:text-amber-400">Commercial Cleanouts</a>
+        <a href="#commercial" data-route="commercial" onclick="navigateTo('commercial', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold text-slate-200 hover:text-amber-400">Commercial</a>
         <a href="#moving" data-route="moving" onclick="navigateTo('moving', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold text-slate-200 hover:text-amber-400">Moving</a>
-        <a href="#
+        <a href="#snow" data-route="snow" onclick="navigateTo('snow', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold text-slate-200 hover:text-amber-400">Snow</a>
+        <a href="#areas" data-route="areas" onclick="navigateTo('areas', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold text-slate-200 hover:text-amber-400">Areas</a>
+        <a href="#faq" data-route="faq" onclick="navigateTo('faq', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold text-slate-200 hover:text-amber-400">FAQ</a>
+        <a href="#quote" data-route="quote" onclick="navigateTo('quote', event)" class="ml-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm shadow-md shadow-amber-500/20">Get a Quote</a>
+      </nav>
+
+      <div id="mobile-controls" class="flex items-center gap-2 lg:hidden">
+        <a href="#quote" data-route="quote" onclick="navigateTo('quote', event)" class="px-3.5 py-2.5 rounded-xl bg-amber-500 text-slate-950 font-extrabold text-xs sm:text-sm">Free Quote</a>
+        <button id="mobile-menu-btn" type="button" onclick="toggleMobileMenu(event)" aria-expanded="false" aria-controls="mobile-menu-drawer" aria-label="Open Navigation Menu">
+          <svg id="icon-hamburger" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+          <svg id="icon-close" style="display:none;" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu-drawer" aria-label="Mobile Navigation">
+      <div class="max-w-lg mx-auto space-y-2">
+        <a href="#home" onclick="navigateTo('home', event)" class="block px-4 py-4 rounded-xl bg-slate-800/90 border border-slate-700 text-white font-bold">Home</a>
+        <a href="#junk" onclick="navigateTo('junk', event)" class="block px-4 py-4 rounded-xl bg-slate-800/90 border border-slate-700 text-white font-bold">Junk Removal &amp; Cleanouts</a>
+        <a href="#commercial" onclick="navigateTo('commercial', event)" class="block px-4 py-4 rounded-xl bg-slate-800/90 border border-slate-700 text-white font-bold">Commercial Cleanouts</a>
+        <a href="#moving" onclick="navigateTo('moving', event)" class="block px-4 py-4 rounded-xl bg-slate-800/90 border border-slate-700 text-white font-bold">Moving Services</a>
+        <a href="#snow" onclick="navigateTo('snow', event)" class="block px-4 py-4 rounded-xl bg-slate-800/90 border border-slate-700 text-white font-bold">Snow Removal &amp; Winter Cleanup</a>
+        <a href="#areas" onclick="navigateTo('areas', event)" class="block px-4 py-4 rounded-xl bg-slate-800/90 border border-slate-700 text-white font-bold">Service Areas (14 Cities)</a>
+        <a href="#faq" onclick="navigateTo('faq', event)" class="block px-4 py-4 rounded-xl bg-slate-800/90 border border-slate-700 text-white font-bold">FAQ &amp; Pricing</a>
+        <a href="#quote" onclick="navigateTo('quote', event)" class="block px-4 py-4 rounded-xl bg-amber-500 text-slate-950 font-extrabold">Get a Free Quote &rarr;</a>
+        <div class="pt-3 grid grid-cols-2 gap-3">
+          <a href="tel:7156790912" class="text-center py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-amber-400 font-extrabold text-sm">Call (715) 679-0912</a>
+          <a href="sms:7156790912?&body=Hi%20Wausau%20Hauling%2C%20I%27d%20like%20a%20photo%20quote" class="text-center py-3.5 rounded-xl bg-slate-800 border border-slate-700 text-white font-extrabold text-sm">Text Photo Quote</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="page-home" class="page-view active">
+      <div class="relative bg-slate-950 text-white overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_75%_20%,_rgba(245,158,11,0.22),_transparent_55%)]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 relative z-10">
+          <div class="max-w-3xl">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/90 border border-amber-500/40 text-amber-400 text-xs sm:text-sm font-bold mb-6">
+              <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+              5.0 &#9733; Google Rated &bull; Central Wisconsin Hauling &amp; Cleanouts
+            </div>
+            <h1 class="text-4xl sm:text-6xl font-black tracking-tight leading-[1.06] mb-6">
+              Heavy Hauling, Cleanouts &amp; Moving <span class="text-amber-400">Done Right.</span>
+            </h1>
+            <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-8">
+              Same-day and next-day residential &amp; commercial junk removal, estate cleanouts, local &amp; long-distance moving, and zero-scrape two-stage snowblowing across Wausau and Central Wisconsin.
+            </p>
+            <div class="flex flex-wrap gap-3.5">
+              <a href="#quote" onclick="navigateTo('quote', event)" class="px-6 py-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-base shadow-lg shadow-amber-500/25">Request Free Estimate &rarr;</a>
+              <a href="#junk" onclick="navigateTo('junk', event)" class="px-6 py-4 rounded-xl bg-white hover:bg-slate-100 text-slate-950 font-extrabold text-base">Junk Removal &amp; Rates</a>
+              <a href="tel:7156790912" class="px-6 py-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white border border-slate-700 font-bold text-base">Call (715) 679-0912</a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-14 pt-10 border-t border-slate-800/90">
+            <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-5">
+              <div class="text-3xl font-black text-amber-400">5
