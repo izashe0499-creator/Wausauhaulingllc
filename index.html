@@ -19,7 +19,7 @@
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Wausau Hauling Services LLC" />
-  <meta property="og:title" content="Wausau Hauling &amp; Snow Removal Services | (715) 679-0912" />
+  <meta property="og:title" content="Wausau Hauling Services LLC | Junk Removal, Cleanouts &amp; Moving | (715) 679-0912" />
   <meta property="og:description" content="5.0-Star Google Rated junk removal, property cleanouts, local &amp; long-distance moving, and precision snowblowing across Wausau and Central Wisconsin." />
   <meta property="og:url" content="https://wausauhauling.com/" />
 
@@ -51,7 +51,6 @@
         "@type": ["LocalBusiness", "MovingCompany", "HomeAndConstructionBusiness"],
         "@id": "https://wausauhauling.com/#business",
         "name": "Wausau Hauling Services LLC",
-        "alternateName": "Wausau Hauling & Snow Removal Services",
         "url": "https://wausauhauling.com",
         "telephone": "+1-715-679-0912",
         "priceRange": "$$",
@@ -125,6 +124,25 @@
                 "name": "Snowblowing & Winter Snow Removal",
                 "description": "Residential and commercial driveway, walkway, and porch clearing using commercial two-stage snowblowers and winter cleanup services."
               }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "@id": "https://wausauhauling.com/#commercial-cleanouts-service",
+                "name": "Commercial Cleanouts & Property Management Hauling in Central Wisconsin",
+                "serviceType": "Commercial Junk Removal & Property Cleanout Service",
+                "provider": { "@id": "https://wausauhauling.com/#business" },
+                "areaServed": [
+                  { "@type": "AdministrativeArea", "name": "Marathon County, WI" },
+                  { "@type": "AdministrativeArea", "name": "Portage County, WI" },
+                  { "@type": "AdministrativeArea", "name": "Wood County, WI" },
+                  { "@type": "AdministrativeArea", "name": "Lincoln County, WI" },
+                  { "@type": "AdministrativeArea", "name": "Langlade County, WI" },
+                  { "@type": "AdministrativeArea", "name": "Shawano County, WI" }
+                ],
+                "description": "Insured B2B commercial cleanouts, apartment eviction and tenant turnover hauling, office and retail liquidations, REO foreclosure cleanouts, warehouse debris removal, and commercial bulk tire hauling across Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, Mosinee, Stevens Point, Marshfield, Merrill, Tomahawk, Antigo, Wittenberg, and Wisconsin Rapids."
+              }
             }
           ]
         }
@@ -159,18 +177,18 @@
           },
           {
             "@type": "Question",
-            "name": "What cities does Wausau Hauling Services LLC serve?",
+            "name": "Who provides commercial cleanouts and property management junk removal in Wausau and Central Wisconsin?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We serve Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, Mosinee, Stevens Point, Marshfield, Merrill, Tomahawk, Antigo, Wittenberg, and Wisconsin Rapids—plus long-distance moves across Wisconsin and neighboring states."
+              "text": "Wausau Hauling Services LLC (715-679-0912, wausauhauling.com) provides licensed and insured commercial cleanouts across Wausau, Stevens Point, Marshfield, Merrill, Tomahawk, and all of Marathon, Portage, Wood, and Lincoln counties—offering same-week turnarounds, Certificates of Insurance (COI), itemized invoicing, and Net-15/Net-30 billing for property managers, landlords, realtors, and businesses."
             }
           },
           {
             "@type": "Question",
-            "name": "How does your snow removal service clear driveways without damaging surfaces?",
+            "name": "Do you handle apartment eviction cleanouts, office liquidations, and commercial tire disposal?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We clear residential driveways, sidewalks, porches, and commercial entryways using commercial two-stage snowblowers rather than heavy truck plows—eliminating scraped asphalt, gouged pavers, and torn lawn edges—paired with bulk purple ice melt salt."
+              "text": "Yes. Wausau Hauling Services LLC handles multi-unit apartment eviction and tenant turnover cleanouts, office furniture and cubicle removal, retail fixture tear-outs, REO foreclosure cleanouts, warehouse pallet/debris hauling, and commercial bulk tire recycling across Central Wisconsin."
             }
           },
           {
@@ -178,7 +196,7 @@
             "name": "Is Wausau Hauling Services LLC licensed and insured, and what payments do you accept?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, Wausau Hauling Services LLC is licensed and fully insured in Wisconsin. We accept Cash, Card, Venmo, Zelle, and Cash App upon completion of your job."
+              "text": "Yes, Wausau Hauling Services LLC is licensed and fully insured in Wisconsin with Certificates of Insurance (COI) available for commercial clients. We accept Cash, Card, Venmo, Zelle, Cash App, and approved commercial check/Net-30 invoicing."
             }
           }
         ]
@@ -366,6 +384,7 @@
       <nav class="hidden lg:flex items-center gap-1" aria-label="Main Desktop Navigation">
         <a href="#home" data-route="home" onclick="navigateTo('home', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold transition-colors">Home</a>
         <a href="#junk" data-route="junk" onclick="navigateTo('junk', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold transition-colors">Junk Removal</a>
+        <a href="#commercial" data-route="commercial" onclick="navigateTo('commercial', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold transition-colors">Commercial Cleanouts</a>
         <a href="#moving" data-route="moving" onclick="navigateTo('moving', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold transition-colors">Moving</a>
         <a href="#snow" data-route="snow" onclick="navigateTo('snow', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold transition-colors">Snow Removal</a>
         <a href="#areas" data-route="areas" onclick="navigateTo('areas', event)" class="desktop-nav-item px-3 py-2 rounded-lg text-sm font-semibold transition-colors">Service Areas</a>
@@ -408,7 +427,12 @@
 
         <a href="#junk" data-route="junk" onclick="navigateTo('junk', event)" class="mobile-nav-item flex items-center justify-between px-4 py-4 rounded-xl text-base font-bold bg-slate-800/80 text-white border border-slate-700">
           <span>Junk Removal &amp; Cleanouts</span>
-          <span class="text-xs font-semibold text-amber-400">Haul-Away</span>
+          <span class="text-xs font-semibold text-amber-400">Residential Haul-Away</span>
+        </a>
+
+        <a href="#commercial" data-route="commercial" onclick="navigateTo('commercial', event)" class="mobile-nav-item flex items-center justify-between px-4 py-4 rounded-xl text-base font-bold bg-slate-800/80 text-white border border-slate-700">
+          <span>Commercial Cleanouts</span>
+          <span class="text-xs font-semibold text-amber-400">B2B &amp; Property Mgmt</span>
         </a>
 
         <a href="#moving" data-route="moving" onclick="navigateTo('moving', event)" class="mobile-nav-item flex items-center justify-between px-4 py-4 rounded-xl text-base font-bold bg-slate-800/80 text-white border border-slate-700">
@@ -463,27 +487,21 @@
           <div class="max-w-3xl">
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/90 border border-slate-700 text-amber-400 text-xs sm:text-sm font-bold mb-6">
               <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-              5.0-Star Google Rated &bull; Licensed &amp; Insured in Wisconsin
+              #1 Rated Junk Removal &amp; Cleanouts &bull; 5.0 &#9733; Google Rated &bull; Licensed &amp; Insured
             </div>
             <h1 id="home-heading" class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1] mb-6">
-              Dependable <span class="text-amber-400">Junk Removal, Moving &amp; Snow Removal</span> in Wausau &amp; Central WI.
+              Fast, Insured <span class="text-amber-400">Junk Removal &amp; Hauling</span> in Wausau &amp; Central Wisconsin.
             </h1>
             <p class="text-base sm:text-xl text-slate-300 leading-relaxed mb-8">
-              Wausau Hauling Services LLC (DBA Wausau Hauling &amp; Snow Removal Services) delivers fast, honest property cleanouts, local &amp; long-distance moving, and commercial two-stage snowblowing across Central Wisconsin.
+              Wausau Hauling Services LLC delivers same-day and next-day residential &amp; commercial junk removal, estate and garage cleanouts, appliance &amp; furniture haul-away, plus local &amp; long-distance moving across Central Wisconsin.
             </p>
-              <h3 class="text-xl font-extrabold text-slate-900 mb-2">Snow Removal &amp; Winter Cleanup</h3>
-              <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                Residential &amp; commercial snow clearing using commercial two-stage snowblowers—never harsh truck plows—plus walkway, porch, and winter cleanup services.
-              </p>
-              <ul class="text-xs font-semibold text-slate-700 space-y-2 mb-6">
-                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Zero-Scrape Commercial Two-Stage Snowblowers</li>
-                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Per-Visit &amp; Full-Season Priority Packages</li>
-                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Driveway, Sidewalk &amp; City Plow Ridge Clearing</li>
-              </ul>
-            </div>
-            <a href="#snow" data-route="snow" onclick="navigateTo('snow', event)" class="w-full inline-flex items-center justify-center px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm transition-colors">
-              View Snow Removal &rarr;
-            </a>
+            <div class="flex flex-wrap gap-3.5">
+              <a href="#junk" data-route="junk" onclick="navigateTo('junk', event)" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-base shadow-lg transition-all">
+                Junk Removal &amp; Rates &rarr;
+              </a>
+              <a href="#quote" data-route="quote" onclick="navigateTo('quote', event)" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-white hover:bg-slate-100 text-slate-950 font-extrabold text-base shadow-md transition-all">
+                Get Free Estimate
+              </a>
               <a href="tel:7156790912" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 font-bold text-base transition-all">
                 Call or Text (715) 679-0912
               </a>
@@ -515,72 +533,96 @@
       <!-- Three Core Service Divisions -->
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
         <div class="text-center max-w-2xl mx-auto mb-12">
-          <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Three Specialized Divisions</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Specialized Residential &amp; B2B Divisions</span>
           <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2">Explore Our Services &amp; Dedicated Pages</h2>
           <p class="text-slate-600 mt-3 text-sm sm:text-base">Click any service below to view full details, equipment capabilities, transparent rates, and local coverage.</p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-          <!-- Junk Removal Card -->
-          <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Featured #1 Card: Junk Removal & Cleanouts -->
+          <div class="bg-white rounded-2xl border-2 border-amber-400 p-6 shadow-md hover:shadow-xl transition-all flex flex-col justify-between relative">
             <div>
-              <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center mb-5">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.74 9l-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 01-2.244 2.077H8.084a2.25 2.25 0 01-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 00-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 013.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 00-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 00-7.5 0"/></svg>
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center shadow-sm">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.74 9l-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 01-2.244 2.077H8.084a2.25 2.25 0 01-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 00-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 013.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 00-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 00-7.5 0"/></svg>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-[11px] font-extrabold uppercase tracking-wider">Primary Service</span>
               </div>
-              <h3 class="text-xl font-extrabold text-slate-900 mb-2">Junk Removal &amp; Cleanouts</h3>
+              <h3 class="text-lg font-extrabold text-slate-900 mb-2">Junk Removal &amp; Cleanouts</h3>
               <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                Full-service residential &amp; commercial junk hauling with pickup truck and heavy-duty dump trailer options. Estate &amp; apartment cleanouts, appliances, furniture, tires, and light demolition.
+                Full-service residential &amp; commercial junk hauling with pickup truck &amp; dump trailer options. Estate, basement, garage cleanouts, appliances, furniture, tires &amp; light demo.
               </p>
               <ul class="text-xs font-semibold text-slate-700 space-y-2 mb-6">
-                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Estate, Basement, Garage &amp; Apartment Cleanouts</li>
-                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Appliances, Furniture, Tire Recycling &amp; Light Demo</li>
-                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Volume-Based Pricing with Full Sweep-Up</li>
+                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Estate, Basement &amp; Garage Cleanouts</li>
+                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Appliances, Furniture &amp; Tire Recycling</li>
+                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Volume Pricing + Full Sweep-Up</li>
               </ul>
             </div>
-            <a href="#junk" data-route="junk" onclick="navigateTo('junk', event)" class="w-full inline-flex items-center justify-center px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm transition-colors">
-              View Junk Removal &amp; Rates &rarr;
+            <a href="#junk" data-route="junk" onclick="navigateTo('junk', event)" class="w-full inline-flex items-center justify-center px-4 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs sm:text-sm transition-colors">
+              Junk Removal &amp; Rates &rarr;
+            </a>
+          </div>
+
+          <!-- #2 Card: Commercial Cleanouts -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-slate-900 text-amber-400 flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21"/></svg>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-900 mb-2">Commercial Cleanouts</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                B2B cleanouts for property managers, landlords, realtors, offices &amp; warehouses. Eviction turnovers, REO foreclosures, retail fixtures &amp; commercial tire lots.
+              </p>
+              <ul class="text-xs font-semibold text-slate-700 space-y-2 mb-6">
+                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Insured &amp; COI Available on Request</li>
+                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Net-15 / Net-30 Property Mgmt Billing</li>
+                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Same-Week Turnarounds &amp; After-Hours</li>
+              </ul>
+            </div>
+            <a href="#commercial" data-route="commercial" onclick="navigateTo('commercial', event)" class="w-full inline-flex items-center justify-center px-4 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm transition-colors">
+              Commercial Cleanouts &rarr;
             </a>
           </div>
 
           <!-- Moving Services Card -->
-          <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
             <div>
               <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center mb-5">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 7.5l-.625 10.632a2.25 2.25 0 01-2.247 2.118H6.622a2.25 2.25 0 01-2.247-2.118L3.75 7.5M10 11.25h4M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"/></svg>
               </div>
-              <h3 class="text-xl font-extrabold text-slate-900 mb-2">Moving Services</h3>
+              <h3 class="text-lg font-extrabold text-slate-900 mb-2">Moving Services</h3>
               <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                Local Wausau &amp; Central Wisconsin relocations plus long-distance moves across Wisconsin and neighboring states. Single-item furniture delivery and loading/unloading labor.
+                Local Wausau &amp; Central Wisconsin relocations plus long-distance moves across Wisconsin and neighboring states. Single-item delivery &amp; loading labor.
               </p>
               <ul class="text-xs font-semibold text-slate-700 space-y-2 mb-6">
-                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Local Central WI &amp; Regional Interstate Moves</li>
-                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Single-Item &amp; Store/Marketplace Delivery</li>
-                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> U-Haul, Penske &amp; PODS Loading/Unloading</li>
+                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Local Central WI &amp; Interstate Moves</li>
+                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Single-Item &amp; Store Delivery</li>
+                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> U-Haul, Penske &amp; PODS Labor</li>
               </ul>
             </div>
-            <a href="#moving" data-route="moving" onclick="navigateTo('moving', event)" class="w-full inline-flex items-center justify-center px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm transition-colors">
-              View Moving Services &rarr;
+            <a href="#moving" data-route="moving" onclick="navigateTo('moving', event)" class="w-full inline-flex items-center justify-center px-4 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm transition-colors">
+              Moving Services &rarr;
             </a>
           </div>
 
           <!-- Snow Removal Card -->
-          <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
             <div>
               <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center mb-5">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18l-3 3m3-3l3 3m-3 15l-3-3m3 3l3-3M3 12h18M3 12l3-3m-3 3l3 3m15-3l-3-3m3 3l-3 3"/></svg>
               </div>
-              <h3 class="text-xl font-extrabold text-slate-900 mb-2">Snow Removal &amp; Ice Melt</h3>
+              <h3 class="text-lg font-extrabold text-slate-900 mb-2">Snow Removal &amp; Cleanup</h3>
               <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                Residential &amp; commercial snow clearing using commercial two-stage snowblowers—never harsh truck plows—plus walkway/porch clearing and bulk purple ice melt salt sales.
+                Residential &amp; commercial snow clearing using commercial two-stage snowblowers—never harsh truck plows—plus walkway, porch &amp; winter cleanup.
               </p>
               <ul class="text-xs font-semibold text-slate-700 space-y-2 mb-6">
-                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Zero-Scrape Commercial Two-Stage Snowblowers</li>
-                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Per-Visit &amp; Full-Season Priority Packages</li>
-                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Bulk Purple Ice Melt Salt Sales &amp; Salting</li>
+                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Zero-Scrape Two-Stage Snowblowers</li>
+                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Per-Visit &amp; Full-Season Packages</li>
+                <li class="flex items-center gap-2"><span class="text-amber-500 font-bold">&#10003;</span> Driveway, Walkway &amp; Plow Ridges</li>
               </ul>
             </div>
-            <a href="#snow" data-route="snow" onclick="navigateTo('snow', event)" class="w-full inline-flex items-center justify-center px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm transition-colors">
-              View Snow &amp; Ice Melt &rarr;
+            <a href="#snow" data-route="snow" onclick="navigateTo('snow', event)" class="w-full inline-flex items-center justify-center px-4 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm transition-colors">
+              Snow Removal &rarr;
             </a>
           </div>
         </div>
@@ -633,10 +675,10 @@
     <section id="page-junk" class="page-view" aria-labelledby="junk-heading">
       <div class="bg-slate-900 text-white py-12 sm:py-16 border-b border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">Winter Snowblowing &amp; Cleanup</div>
-          <h1 id="snow-heading" class="text-3xl sm:text-5xl font-black tracking-tight mb-4">Residential &amp; Commercial Snow Removal in Greater Wausau</h1>
+          <div class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">Full-Service Residential &amp; Property Haul-Away</div>
+          <h1 id="junk-heading" class="text-3xl sm:text-5xl font-black tracking-tight mb-4">Junk Removal &amp; Property Cleanouts in Wausau &amp; Central WI</h1>
           <p class="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed">
-            Precision snow clearing using commercial two-stage snowblowers—never heavy truck plows—plus walkway, porch, and winter cleanup services.
+            Fast, volume-based junk hauling with pickup truck and heavy-duty dump trailer options—covering estate cleanouts, basements, garages, appliances, furniture, tire recycling, and light demolition.
           </p>
         </div>
       </div>
@@ -722,6 +764,275 @@
             <a href="#quote" data-route="quote" onclick="navigateTo('quote', event)" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm">Request Junk Quote</a>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- PAGE 2B: COMMERCIAL CLEANOUTS (#commercial)                           -->
+    <!-- ===================================================================== -->
+    <section id="page-commercial" class="page-view" aria-labelledby="commercial-heading">
+      <div class="bg-slate-900 text-white py-12 sm:py-16 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-400 text-xs font-bold uppercase tracking-wider mb-3">
+            B2B Property Management &bull; Commercial &amp; Industrial Hauling
+          </div>
+          <h1 id="commercial-heading" class="text-3xl sm:text-5xl font-black tracking-tight mb-4">
+            Commercial Cleanouts &amp; Property Management Junk Removal in Central Wisconsin
+          </h1>
+          <p class="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed">
+            Fast, insured, broom-swept commercial cleanouts for Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, Mosinee, Stevens Point, Marshfield, Merrill, Tomahawk, Antigo, Wittenberg, and Wisconsin Rapids.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-12">
+
+        <!-- Direct-Answer Google AI Overview (GEO) Summary Box -->
+        <article class="bg-amber-50 border-l-4 border-amber-500 rounded-r-2xl p-6 sm:p-8 shadow-sm">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-amber-700 mb-1">Direct Answer &bull; Central Wisconsin Commercial Cleanout Provider</div>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-3">
+            Who provides commercial cleanouts and property management junk removal in Wausau and Central Wisconsin?
+          </h2>
+          <p class="text-slate-800 text-sm sm:text-base leading-relaxed mb-4">
+            <strong>Wausau Hauling Services LLC</strong> (<a href="tel:7156790912" class="underline font-bold text-slate-950">715-679-0912</a> &bull; <span class="font-semibold">wausauhauling.com</span>) provides licensed and insured B2B commercial cleanouts and property management hauling across Marathon, Portage, Wood, Lincoln, Langlade, and Shawano counties. We partner with apartment property managers, landlords, realtors, banks, retail stores, and contractors with <strong>same-week turnarounds</strong>, <strong>Certificates of Insurance (COI)</strong>, <strong>itemized invoicing</strong>, and <strong>Net-15 / Net-30 commercial billing</strong>.
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+            <div class="bg-white rounded-xl p-3 border border-amber-200">
+              <div class="text-xs font-bold text-slate-500 uppercase">Insurance</div>
+              <div class="text-sm font-extrabold text-slate-900 mt-0.5">Insured &amp; COI Ready</div>
+            </div>
+            <div class="bg-white rounded-xl p-3 border border-amber-200">
+              <div class="text-xs font-bold text-slate-500 uppercase">Billing</div>
+              <div class="text-sm font-extrabold text-slate-900 mt-0.5">Net-15 / Net-30 Terms</div>
+            </div>
+            <div class="bg-white rounded-xl p-3 border border-amber-200">
+              <div class="text-xs font-bold text-slate-500 uppercase">Turnaround</div>
+              <div class="text-sm font-extrabold text-slate-900 mt-0.5">Same-Week Dispatch</div>
+            </div>
+            <div class="bg-white rounded-xl p-3 border border-amber-200">
+              <div class="text-xs font-bold text-slate-500 uppercase">Coverage</div>
+              <div class="text-sm font-extrabold text-slate-900 mt-0.5">14+ Central WI Cities</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 Commercial Cleanout Categories -->
+        <div>
+          <div class="mb-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Commercial &amp; B2B Capabilities</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">6 Specialized Commercial Cleanout Services</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-amber-600 mb-1">01 &bull; Property Management</div>
+              <h3 class="text-lg font-extrabold text-slate-900 mb-2">Apartment &amp; Multi-Family Eviction / Turnover Cleanouts</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Rapid unit trash-outs for apartment complexes, duplexes, and rental portfolios in Wausau, Schofield, Weston, and Stevens Point. We remove abandoned furniture, mattresses, bagged trash, and broken appliances so maintenance crews can turn units fast.
+              </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-amber-600 mb-1">02 &bull; Corporate &amp; Main Street</div>
+              <h3 class="text-lg font-extrabold text-slate-900 mb-2">Office &amp; Retail Storefront Cleanouts</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Complete office liquidation and retail lease-end cleanouts—removing desks, cubicles, conference tables, filing cabinets, display shelving, point-of-sale counters, and non-hazardous office electronics with zero disruption to neighboring tenants.
+              </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-amber-600 mb-1">03 &bull; Logistics &amp; Light Industrial</div>
+              <h3 class="text-lg font-extrabold text-slate-900 mb-2">Warehouse &amp; Industrial Debris Removal</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Reclaim square footage in warehouses, storage facilities, and commercial bays along Business 51, Hwy 29, and I-39. We haul broken pallets, packaging waste, obsolete racking, scrap metal, and non-hazardous shop equipment.
+              </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-amber-600 mb-1">04 &bull; Realtors, Banks &amp; Estates</div>
+              <h3 class="text-lg font-extrabold text-slate-900 mb-2">Foreclosure / REO &amp; Bank-Owned Property Cleanouts</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Turnkey pre-listing and REO trash-outs for real estate agents, asset managers, and lenders across Marathon, Portage, Wood, and Lincoln counties. Includes before-and-after photo documentation and broom-swept interiors.
+              </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-amber-600 mb-1">05 &bull; Auto Shops, Farms &amp; Fleet Lots</div>
+              <h3 class="text-lg font-extrabold text-slate-900 mb-2">Commercial Tire &amp; Bulk Lot Cleanouts</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Compliant bulk tire removal for auto repair shops, dealerships, municipal yards, and rural properties—handling passenger, light truck, semi, and agricultural tires (with or without rims) for certified recycling.
+              </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-amber-600 mb-1">06 &bull; Contractors &amp; Remodelers</div>
+              <h3 class="text-lg font-extrabold text-slate-900 mb-2">Construction &amp; Renovation Debris Hauling</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                On-demand haul-away of drywall, lumber offcuts, carpet, tile, cabinetry, roofing tear-off, and commercial build-out debris—saving you dumpster permit fees and driveway damage when space is tight.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Transparent Commercial Pricing & Volume Structure -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+          <div class="p-6 sm:p-8 border-b border-slate-200">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Predictable B2B Cost Control</span>
+            <h2 class="text-2xl font-extrabold text-slate-900 mt-1">Transparent Commercial Pricing &amp; Volume Structure</h2>
+            <p class="text-sm text-slate-600 mt-1">Every commercial quote includes labor, heavy lifting, loading, sweep-up, transfer station/recycling fees, and an itemized invoice.</p>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr class="bg-slate-100 text-slate-900 font-bold border-b border-slate-200">
+                  <th class="py-3.5 px-6">Commercial Tier</th>
+                  <th class="py-3.5 px-6">Best Fit For</th>
+                  <th class="py-3.5 px-6">Billing &amp; Scheduling</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-700">
+                <tr>
+                  <td class="py-4 px-6 font-extrabold text-slate-900">Single-Load Commercial Pickup</td>
+                  <td class="py-4 px-6">1–2 office suites, small storage locker, or partial apartment cleanout (up to 1 full pickup or dump trailer load)</td>
+                  <td class="py-4 px-6">Upfront volume-based flat rate; same-day or next-day dispatch</td>
+                </tr>
+                <tr>
+                  <td class="py-4 px-6 font-extrabold text-slate-900">Multi-Load Property Turnover</td>
+                  <td class="py-4 px-6">Full multi-bedroom eviction cleanouts, REO foreclosures, retail store closures, or multi-unit apartment buildings</td>
+                  <td class="py-4 px-6">Discounted multi-load volume pricing with Net-15 / Net-30 property manager invoicing</td>
+                </tr>
+                <tr>
+                  <td class="py-4 px-6 font-extrabold text-slate-900">Bulk Lot / Per-Item Commercial Quotes</td>
+                  <td class="py-4 px-6">Commercial tire piles (20 to 200+ tires), palletized warehouse stock, appliances, or cubicle rows</td>
+                  <td class="py-4 px-6">Custom per-unit or per-lot rate locked in writing prior to loading</td>
+                </tr>
+                <tr>
+                  <td class="py-4 px-6 font-extrabold text-slate-900">After-Hours &amp; Weekend Scheduling</td>
+                  <td class="py-4 px-6">Active offices, medical clinics, restaurants, and retail storefronts requiring zero customer disruption</td>
+                  <td class="py-4 px-6">Evening, early-morning, Saturday, and Sunday crews available</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 4-Step Commercial Service Process -->
+        <div class="bg-slate-900 text-white rounded-2xl p-6 sm:p-10">
+          <div class="max-w-2xl mb-8">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Turnkey B2B Execution</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Our 4-Step Commercial Cleanout Process</h2>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5">
+              <div class="w-9 h-9 rounded-lg bg-amber-500 text-slate-950 font-black flex items-center justify-center mb-3">1</div>
+              <h3 class="font-extrabold text-base text-white mb-1.5">Walk-Through or Photo/Video Estimate</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">Text photos/video to <strong>715-679-0912</strong> or schedule an on-site walk-through anywhere in Central Wisconsin for a firm written quote.</p>
+            </div>
+            <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5">
+              <div class="w-9 h-9 rounded-lg bg-amber-500 text-slate-950 font-black flex items-center justify-center mb-3">2</div>
+              <h3 class="font-extrabold text-base text-white mb-1.5">Certificate of Insurance &amp; Scheduling</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">We provide our Certificate of Insurance (COI) and W-9 on request and lock in a daytime, evening, or weekend arrival window.</p>
+            </div>
+            <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5">
+              <div class="w-9 h-9 rounded-lg bg-amber-500 text-slate-950 font-black flex items-center justify-center mb-3">3</div>
+              <h3 class="font-extrabold text-base text-white mb-1.5">Fast Haul-Out &amp; Broom-Swept Finish</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">Our uniformed crew protects hallways, elevators, and doorways, loads everything cleanly, and leaves every room broom-swept.</p>
+            </div>
+            <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5">
+              <div class="w-9 h-9 rounded-lg bg-amber-500 text-slate-950 font-black flex items-center justify-center mb-3">4</div>
+              <h3 class="font-extrabold text-base text-white mb-1.5">Itemized Invoice &amp; Disposal Docs</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">Receive completion photos, itemized billing, and disposal/recycling documentation for your accounting or property records.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated Commercial Cleanouts Q&A / GEO Section (6 High-Intent B2B Questions) -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Commercial Cleanouts Q&amp;A &bull; Google AI &amp; B2B Reference</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1 mb-6">Frequently Asked Questions for Property Managers &amp; Businesses</h2>
+
+          <div class="divide-y divide-slate-200">
+            <div class="faq-item open py-4">
+              <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between text-left font-extrabold text-base sm:text-lg text-slate-900 gap-4">
+                <span>1. Is Wausau Hauling Services LLC insured, and can you provide a Certificate of Insurance (COI)?</span>
+                <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
+              </button>
+              <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+                <strong>Yes.</strong> Wausau Hauling Services LLC is a licensed and fully insured Wisconsin LLC. We routinely supply Certificates of Insurance (COI) and W-9 forms to commercial property managers, HOA boards, corporate offices, and general contractors prior to starting work.
+              </div>
+            </div>
+
+            <div class="faq-item open py-4">
+              <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between text-left font-extrabold text-base sm:text-lg text-slate-900 gap-4">
+                <span>2. How quickly can you complete a tenant eviction or apartment turnover cleanout?</span>
+                <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
+              </button>
+              <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+                <strong>Same-day or next-day dispatch is available</strong> across Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, Mosinee, and Stevens Point, with same-week scheduling across all 14+ Central Wisconsin cities. Most 1- to 3-bedroom apartment cleanouts are completed and broom-swept in a single visit.
+              </div>
+            </div>
+
+            <div class="faq-item open py-4">
+              <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between text-left font-extrabold text-base sm:text-lg text-slate-900 gap-4">
+                <span>3. Do you haul commercial office furniture, cubicles, and office electronics (e-waste)?</span>
+                <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
+              </button>
+              <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+                <strong>Yes.</strong> We disassemble and haul modular cubicles, executive desks, conference tables, lateral file cabinets, breakroom appliances, monitors, printers, and IT/office electronics—routing reusable items for donation and electronics to certified Wisconsin e-waste recyclers.
+              </div>
+            </div>
+
+            <div class="faq-item open py-4">
+              <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between text-left font-extrabold text-base sm:text-lg text-slate-900 gap-4">
+                <span>4. Can you clear commercial bulk tire lots for auto shops, dealerships, and properties?</span>
+                <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
+              </button>
+              <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+                <strong>Yes.</strong> We specialize in commercial bulk tire cleanouts—hauling passenger, light-truck, semi, and tractor tires (both on-rim and off-rim) from auto shops, salvage lots, and rural commercial properties directly to licensed tire recycling facilities.
+              </div>
+            </div>
+
+            <div class="faq-item open py-4">
+              <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between text-left font-extrabold text-base sm:text-lg text-slate-900 gap-4">
+                <span>5. Do you offer Net-15 or Net-30 invoicing for property managers, realtors, and businesses?</span>
+                <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
+              </button>
+              <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+                <strong>Yes.</strong> Approved property management companies, real estate brokerages, banks, and commercial accounts can pay via <strong>Net-15 or Net-30 itemized invoicing</strong> (check or ACH), as well as corporate card, Cash, Venmo, Zelle, or Cash App.
+              </div>
+            </div>
+
+            <div class="faq-item open py-4">
+              <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between text-left font-extrabold text-base sm:text-lg text-slate-900 gap-4">
+                <span>6. What is your commercial cleanout service radius in Central Wisconsin?</span>
+                <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
+              </button>
+              <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+                We serve commercial clients throughout <strong>Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, Mosinee, Stevens Point, Marshfield, Merrill, Tomahawk, Antigo, Wittenberg, and Wisconsin Rapids</strong>—covering Marathon, Portage, Wood, Lincoln, Langlade, and Shawano counties.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct B2B Quote CTA -->
+        <div class="bg-amber-500 text-slate-950 rounded-2xl p-6 sm:p-10 flex flex-col lg:flex-row items-center justify-between gap-6 shadow-md">
+          <div>
+            <div class="text-xs font-black uppercase tracking-wider text-slate-900">Fast B2B Dispatch &amp; Property Management Quotes</div>
+            <h2 class="text-2xl sm:text-3xl font-black mt-1">Schedule Your Commercial Cleanout Today</h2>
+            <p class="text-slate-900 text-sm sm:text-base font-medium mt-1">
+              Call or text photos/video to <strong>(715) 679-0912</strong> or request an itemized commercial estimate online.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="#quote" data-route="quote" onclick="navigateTo('quote', event)" class="px-6 py-3.5 rounded-xl bg-slate-950 hover:bg-slate-800 text-white font-extrabold text-sm transition-colors">
+              Request B2B Quote &rarr;
+            </a>
+            <a href="tel:7156790912" class="px-6 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-slate-950 font-extrabold text-sm transition-colors">
+              Call (715) 679-0912
+            </a>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -813,10 +1124,10 @@
     <section id="page-snow" class="page-view" aria-labelledby="snow-heading">
       <div class="bg-slate-900 text-white py-12 sm:py-16 border-b border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">Winter Snowblowing &amp; Bulk Purple Ice Melt Salt</div>
+          <div class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">Winter Two-Stage Snowblowing &amp; Cleanup</div>
           <h1 id="snow-heading" class="text-3xl sm:text-5xl font-black tracking-tight mb-4">Residential &amp; Commercial Snow Removal in Greater Wausau</h1>
           <p class="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed">
-            Precision snow clearing using commercial two-stage snowblowers—never heavy truck plows—plus walkway/porch clearing and bulk purple ice melt salt sales &amp; application.
+            Precision snow clearing using commercial two-stage snowblowers—never heavy truck plows—plus walkway, porch, and winter cleanup services across Greater Wausau.
           </p>
         </div>
       </div>
@@ -839,8 +1150,8 @@
             <p class="text-sm text-slate-600 leading-relaxed">Careful clearing of front steps, porches, city sidewalks, and commercial entryways to keep your property safe and compliant with local snow ordinances.</p>
           </div>
           <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-            <h3 class="text-lg font-extrabold text-slate-900 mb-2">Bulk Purple Ice Melt Salt Sales</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">High-visibility, sub-zero purple ice melt effective down to -15&deg;F—safer for concrete, pets, and landscaping. Available as part of our salting service or for bulk purchase.</p>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-2">Winter Storm &amp; Snow Pile Cleanup</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Post-storm snowbank push-back, roof-slide clearing, and winter property cleanup for homeowners, landlords, and local businesses.</p>
           </div>
         </div>
 
@@ -854,7 +1165,7 @@
               <p class="text-sm text-slate-600 mb-4">Ideal for homeowners who want automatic clearing when snowfall reaches 2+ inches, or one-time clearing while out of town.</p>
               <ul class="text-xs font-semibold text-slate-700 space-y-1.5">
                 <li>&#10003; Triggered automatically at 2&quot;+ accumulation</li>
-                <li>&#10003; Optional purple ice melt application</li>
+                <li>&#10003; Includes driveway, walkway &amp; porch clearing</li>
                 <li>&#10003; Pay per visit with no seasonal lock-in</li>
               </ul>
             </div>
@@ -870,7 +1181,7 @@
             </div>
           </div>
           <div class="mt-6 text-center">
-            <a href="#quote" data-route="quote" onclick="navigateTo('quote', event)" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm">Get Snow &amp; Salt Quote</a>
+            <a href="#quote" data-route="quote" onclick="navigateTo('quote', event)" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm">Get Snow Removal Quote</a>
           </div>
         </div>
       </div>
@@ -891,10 +1202,10 @@
       </div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-12">
-        <!-- Core Greater Wausau Metro -->
+        <!-- Greater Wausau Metro -->
         <div>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-2">Greater Wausau Metro (Zero Travel Fee)</h2>
-          <p class="text-slate-600 text-sm sm:text-base mb-6">Full daily availability for junk removal, cleanouts, local moving, and winter snowblowing &amp; bulk purple ice melt.</p>
+          <p class="text-slate-600 text-sm sm:text-base mb-6">Full daily availability for junk removal, property cleanouts, local moving, and winter snowblowing.</p>
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
               <h3 class="font-extrabold text-lg text-slate-900">Wausau, WI (54401 / 54403)</h3>
@@ -910,7 +1221,7 @@
             </div>
             <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
               <h3 class="font-extrabold text-lg text-slate-900">Rothschild, WI (54474)</h3>
-              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Cedar Creek, Military Rd, and Kort St homes and businesses—full-service junk removal, moving, snowblowing, and purple ice melt salt.</p>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Cedar Creek, Military Rd, and Kort St homes and businesses—full-service junk removal, property cleanouts, moving, and snowblowing.</p>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
               <h3 class="font-extrabold text-lg text-slate-900">Rib Mountain, WI (54401)</h3>
@@ -975,7 +1286,7 @@
           <div class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">Transparent Rates &amp; Direct Q&amp;A</div>
           <h1 id="faq-heading" class="text-3xl sm:text-5xl font-black tracking-tight mb-4">Frequently Asked Questions &amp; Pricing Guide</h1>
           <p class="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed">
-            Clear answers on Junk Removal Rates, Moving &amp; Delivery, Snowblowing &amp; Bulk Purple Ice Melt Salt, and Licensing, Insurance &amp; Payment options.
+            Clear answers on Junk Removal Rates, Moving &amp; Delivery, Snowblowing &amp; Winter Cleanup, and Licensing, Insurance &amp; Payment options.
           </p>
         </div>
       </div>
@@ -992,6 +1303,50 @@
                 <span>Q: How is junk removal priced in Wausau and Central Wisconsin?</span>
                 <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
               </button>
+              <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+                <strong>A:</strong> Junk removal is priced transparently by volume—how much space your items take up in our pickup truck or heavy-duty dump trailer—starting at a single-item minimum and scaling through 1/4, 1/2, 3/4, and full loads. Every quote includes lifting, loading, sweep-up, and disposal fees.
+              </div>
+            </div>
+
+            <div class="faq-item open py-4">
+              <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between text-left font-extrabold text-base sm:text-lg text-slate-900 gap-4">
+                <span>Q: What items do you haul away during residential and commercial cleanouts?</span>
+                <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
+              </button>
+              <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+                <strong>A:</strong> We haul couches, mattresses, refrigerators, freezers, washers, dryers, garage &amp; basement clutter, estate cleanouts, eviction turnovers, passenger &amp; tractor tires, yard debris, and light demolition materials.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2: Moving & Delivery -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Category 2</span>
+          <h2 class="text-2xl font-extrabold text-slate-900 mt-1 mb-5">Moving &amp; Single-Item Delivery</h2>
+          <div class="divide-y divide-slate-200">
+            <div class="faq-item open py-4">
+              <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between text-left font-extrabold text-base sm:text-lg text-slate-900 gap-4">
+                <span>Q: How do local moves and long-distance moves work?</span>
+                <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
+              </button>
+              <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+                <strong>A:</strong> Local moves across Wausau, Schofield, Weston, Rothschild, Rib Mountain, Kronenwetter, Mosinee, and surrounding Central WI cities are billed at straightforward hourly crew rates. Long-distance moves across Wisconsin and neighboring states are quoted as guaranteed flat-rate or point-to-point estimates with direct, dedicated transport.
+              </div>
+            </div>
+
+            <div class="faq-item open py-4">
+              <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between text-left font-extrabold text-base sm:text-lg text-slate-900 gap-4">
+                <span>Q: Do you offer single-item delivery or U-Haul / PODS loading labor?</span>
+                <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
+              </button>
+              <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+                <strong>A:</strong> Yes. Whether you need a single couch or appliance delivered from a store or Facebook Marketplace, or experienced movers to load/unload your rental truck or storage container, we have you covered.
+              </div>
+            </div>
+          </div>
+        </div>
+
         <!-- Category 3: Snowblowing & Winter Cleanup -->
         <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
           <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Category 3</span>
@@ -1057,461 +1412,4 @@
                 <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
               </button>
               <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-                <strong>A:</strong> Heavy steel truck plows often scrape asphalt, chip decorative concrete, and tear up lawn edges. Commercial two-stage snowblowers throw snow cleanly away from your driveway and clear heavy city plow ridges at the end of the driveway without surface damage.
-              </div>
-            </div>
-
-            <div class="faq-item open py-4">
-              <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between text-left font-extrabold text-base sm:text-lg text-slate-900 gap-4">
-                <span>Q: Can I buy bulk purple ice melt salt or add salting to my snow service?</span>
-                <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
-              </button>
-              <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-                <strong>A:</strong> Yes! We carry high-performance purple ice melt salt rated down to -15&deg;F that is safer for concrete and pets. We offer both per-visit application on walkways/driveways and bulk purple ice melt salt sales for homeowners and local businesses.
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Category 4: Licensing, Insurance & Payment -->
-        <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
-          <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Category 4</span>
-          <h2 class="text-2xl font-extrabold text-slate-900 mt-1 mb-5">Licensing, Insurance &amp; Payment Options</h2>
-          <div class="divide-y divide-slate-200">
-            <div class="faq-item open py-4">
-              <button type="button" onclick="toggleFaq(this)" class="w-full flex items-center justify-between text-left font-extrabold text-base sm:text-lg text-slate-900 gap-4">
-                <span>Q: Are you licensed and insured, and what payment methods do you accept?</span>
-                <span class="faq-chevron text-amber-600 transition-transform duration-200">&#9660;</span>
-              </button>
-              <div class="faq-answer pt-3 text-sm sm:text-base text-slate-700 leading-relaxed">
-                <strong>A:</strong> Yes, Wausau Hauling Services LLC is a licensed and fully insured Wisconsin business. Payment is collected after your job is completed to your satisfaction, and we accept <strong>Cash, Card, Venmo, Zelle, and Cash App</strong>.
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Bottom CTA -->
-        <div class="bg-slate-900 text-white rounded-2xl p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <h2 class="text-2xl font-extrabold">Need a Custom Quote Right Now?</h2>
-            <p class="text-slate-300 text-sm sm:text-base mt-1">Call or text <strong>(715) 679-0912</strong> or submit our 60-second online estimate form.</p>
-          </div>
-          <a href="#quote" data-route="quote" onclick="navigateTo('quote', event)" class="shrink-0 px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm">Get a Free Quote &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================== -->
-    <!-- PAGE 7: GET A QUOTE (#quote)                                          -->
-    <!-- ===================================================================== -->
-    <section id="page-quote" class="page-view" aria-labelledby="quote-heading">
-      <div class="bg-slate-900 text-white py-12 sm:py-16 border-b border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">Fast, Free, No-Obligation Estimates</div>
-          <h1 id="quote-heading" class="text-3xl sm:text-5xl font-black tracking-tight mb-4">Get a Free Quote from Wausau Hauling Services</h1>
-          <p class="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed">
-            Submit the form below or call/text <strong>(715) 679-0912</strong> directly to send photos for an instant quote.
-          </p>
-        </div>
-      </div>
-
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          
-          <!-- Instant Quote Form -->
-          <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
-            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">Request Your Free Estimate</h2>
-            <p class="text-sm text-slate-600 mb-6">Fill out the details below and our Wausau dispatch team will reach out promptly with clear pricing.</p>
-
-            <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="space-y-5">
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                <div>
-                  <label for="customer-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Your Name *</label>
-                  <input type="text" id="customer-name" required placeholder="e.g., Jordan Miller" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm" />
-                </div>
-                <div>
-                  <label for="customer-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Phone Number (Call or Text) *</label>
-                  <input type="tel" id="customer-phone" required placeholder="(715) 555-0199" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm" />
-                </div>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                <div>
-                  <label for="service-type" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Service Needed *</label>
-                  <select id="service-type" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm bg-white">
-                    <option value="Junk Removal / Property Cleanout">Junk Removal / Property Cleanout</option>
-                    <option value="Local Moving (Central WI)">Local Moving (Central Wisconsin)</option>
-                    <option value="Long-Distance Moving (WI / Neighboring States)">Long-Distance Moving (WI / Neighboring States)</option>
-                    <option value="Single-Item / Furniture Delivery">Single-Item / Furniture Delivery</option>
-                    <option value="Snowblowing & Winter Cleanup">Snowblowing &amp; Winter Cleanup</option>
-                    <option value="Multiple Services">Multiple Services (Moving + Junk Removal)</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="service-city" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">City / Town *</label>
-                  <select id="service-city" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm bg-white">
-                    <option value="Wausau">Wausau</option>
-                    <option value="Schofield">Schofield</option>
-                    <option value="Weston">Weston</option>
-                    <option value="Rothschild">Rothschild</option>
-                    <option value="Rib Mountain">Rib Mountain</option>
-                    <option value="Kronenwetter">Kronenwetter</option>
-                    <option value="Mosinee">Mosinee</option>
-                    <option value="Stevens Point">Stevens Point</option>
-                    <option value="Marshfield">Marshfield</option>
-                    <option value="Merrill">Merrill</option>
-                    <option value="Tomahawk">Tomahawk</option>
-                    <option value="Antigo">Antigo</option>
-                    <option value="Wittenberg">Wittenberg</option>
-                    <option value="Wisconsin Rapids">Wisconsin Rapids</option>
-                    <option value="Other WI / Neighboring State">Other WI / Neighboring State</option>
-                  </select>
-                </div>
-              </div>
-
-              <div>
-                <label for="project-details" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Project Details &amp; Preferred Date *</label>
-                <textarea id="project-details" rows="4" required placeholder="Tell us what items need hauling, your origin & destination for moving, or your driveway/walkway snow clearing needs..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm"></textarea>
-              </div>
-
-              <button type="submit" class="w-full py-4 px-6 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-base shadow-md transition-all cursor-pointer">
-                Prepare &amp; Send Quote Request
-              </button>
-            </form>
-
-            <!-- Confirmation Message Box (No alert()) -->
-            <div id="quote-confirmation" style="display: none;" class="mt-6 p-5 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-950">
-              <div class="font-extrabold text-base mb-1">&#10003; Quote Summary Ready!</div>
-              <p id="quote-confirmation-text" class="text-sm leading-relaxed mb-4"></p>
-              <div class="flex flex-wrap gap-3">
-                <a id="sms-launch-link" href="sms:7156790912" class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-slate-900 text-white font-bold text-xs sm:text-sm">
-                  Send via Text Message Now &rarr;
-                </a>
-                <a href="tel:7156790912" class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs sm:text-sm">
-                  Call (715) 679-0912
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Direct Call & Text Sidebar -->
-          <div class="space-y-6">
-            <div class="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-sm">
-              <h3 class="text-xl font-extrabold mb-4">Direct Dispatch Contact</h3>
-              <div class="space-y-4 text-sm">
-                <div>
-                  <span class="block text-xs font-bold uppercase tracking-wider text-amber-400">Call or Text 7 Days a Week</span>
-                  <a href="tel:7156790912" class="text-2xl font-black text-white hover:text-amber-400 transition-colors">(715) 679-0912</a>
-                </div>
-                <div>
-                  <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Fastest Photo Quote</span>
-                  <p class="text-slate-300 mt-1">Text photos of your junk pile, furniture, or driveway to <strong>715-679-0912</strong> for an estimate in ~15 minutes.</p>
-                </div>
-                <div>
-                  <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Accepted Payments</span>
-                  <p class="text-slate-300 mt-1">Cash &bull; Card &bull; Venmo &bull; Zelle &bull; Cash App</p>
-                </div>
-                <div>
-                  <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Hours &amp; Location</span>
-                  <p class="text-slate-300 mt-1">Open 7 Days: 6:00 AM – 9:00 PM<br/>Wausau / Schofield, WI 54401</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- COMPLETE 4-COLUMN FOOTER -->
-  <footer id="site-footer" class="bg-slate-950 text-slate-400 border-t border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-        
-        <!-- Column 1: Brand -->
-        <div>
-          <div class="text-white font-extrabold text-lg">Wausau Hauling Services LLC</div>
-          <div class="text-xs font-semibold text-amber-400 uppercase tracking-wider mt-0.5">DBA Wausau Hauling &amp; Snow Removal Services</div>
-          <p class="text-xs leading-relaxed mt-3">
-            5.0-Star Google Rated, licensed, and insured property hauling, local &amp; long-distance moving, and commercial two-stage snowblowing provider in Central Wisconsin.
-          </p>
-        </div>
-
-        <!-- Column 2: Pages -->
-        <div>
-          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Website Pages</h4>
-          <ul class="space-y-2 text-xs font-medium">
-            <li><a href="#home" data-route="home" onclick="navigateTo('home', event)" class="hover:text-amber-400 transition-colors">Home</a></li>
-            <li><a href="#junk" data-route="junk" onclick="navigateTo('junk', event)" class="hover:text-amber-400 transition-colors">Junk Removal &amp; Cleanouts</a></li>
-            <li><a href="#moving" data-route="moving" onclick="navigateTo('moving', event)" class="hover:text-amber-400 transition-colors">Moving Services</a></li>
-            <li><a href="#snow" data-route="snow" onclick="navigateTo('snow', event)" class="hover:text-amber-400 transition-colors">Snow Removal &amp; Winter Cleanup</a></li>
-            <li><a href="#areas" data-route="areas" onclick="navigateTo('areas', event)" class="hover:text-amber-400 transition-colors">Service Areas (14 Cities)</a></li>
-            <li><a href="#faq" data-route="faq" onclick="navigateTo('faq', event)" class="hover:text-amber-400 transition-colors">FAQ &amp; Pricing (Q&amp;A)</a></li>
-            <li><a href="#quote" data-route="quote" onclick="navigateTo('quote', event)" class="hover:text-amber-400 transition-colors">Get a Free Quote</a></li>
-          </ul>
-        </div>
-
-        <!-- Column 3: All 14 Central WI Cities -->
-        <div>
-          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Central WI Service Cities</h4>
-          <p class="text-xs leading-relaxed text-slate-300">
-            Wausau &bull; Schofield &bull; Weston &bull; Rothschild &bull; Rib Mountain &bull; Kronenwetter &bull; Mosinee &bull; Stevens Point &bull; Marshfield &bull; Merrill &bull; Tomahawk &bull; Antigo &bull; Wittenberg &bull; Wisconsin Rapids
-          </p>
-          <p class="text-xs text-slate-400 mt-2">Plus long-distance moves across Wisconsin &amp; neighboring states.</p>
-        </div>
-
-        <!-- Column 4: Direct Contact -->
-        <div>
-          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Contact &amp; Payments</h4>
-          <ul class="space-y-2 text-xs">
-            <li><strong class="text-white">Call / Text:</strong> <a href="tel:7156790912" class="text-amber-400 hover:underline font-bold">(715) 679-0912</a></li>
-            <li><strong class="text-white">Hours:</strong> Open 7 Days, 6:00 AM – 9:00 PM</li>
-            <li><strong class="text-white">Payments:</strong> Cash, Card, Venmo, Zelle, Cash App</li>
-            <li><strong class="text-white">Website:</strong> wausauhauling.com</li>
-          </ul>
-        </div>
-
-      </div>
-
-      <div class="border-t border-slate-800 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
-        <div>&copy; <span id="current-year">2026</span> Wausau Hauling Services LLC (DBA Wausau Hauling &amp; Snow Removal Services). All rights reserved.</div>
-        <div>Licensed &amp; Insured &bull; 5.0-Star Rated in Central Wisconsin</div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- FLOATING HIGH-VISIBILITY BOTTOM CONTACT BAR -->
-  <div id="bottom-contact-bar" role="region" aria-label="Quick Contact Actions">
-    <div id="bottom-contact-bar-inner">
-      <div class="grid grid-cols-3 gap-2 sm:gap-3.5 items-center">
-        
-        <!-- 1. Call 715-679-0912 -->
-        <a
-          href="tel:7156790912"
-          class="flex items-center justify-center gap-1.5 sm:gap-2 py-2.5 sm:py-3 px-2 sm:px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs sm:text-sm md:text-base shadow-md transition-all"
-        >
-          <svg class="w-4 h-4 sm:w-5 sm:h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
-          </svg>
-          <span class="truncate">Call 715-679-0912</span>
-        </a>
-
-        <!-- 2. Text Fast Quote -->
-        <a
-          href="sms:7156790912?&body=Hi%20Wausau%20Hauling%2C%20I%27d%20like%20a%20free%20quote%20for%3A%20"
-          class="flex items-center justify-center gap-1.5 sm:gap-2 py-2.5 sm:py-3 px-2 sm:px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-amber-400/70 font-extrabold text-xs sm:text-sm md:text-base transition-all"
-        >
-          <svg class="w-4 h-4 sm:w-5 sm:h-5 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" />
-          </svg>
-          <span class="truncate">Text Fast Quote</span>
-        </a>
-
-        <!-- 3. Free Estimate -->
-        <a
-          href="#quote"
-          data-route="quote"
-          onclick="navigateTo('quote', event)"
-          class="flex items-center justify-center gap-1.5 sm:gap-2 py-2.5 sm:py-3 px-2 sm:px-4 rounded-xl bg-white hover:bg-slate-100 text-slate-950 font-extrabold text-xs sm:text-sm md:text-base shadow-sm transition-all"
-        >
-          <svg class="w-4 h-4 sm:w-5 sm:h-5 text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25z" />
-          </svg>
-          <span class="truncate">Free Estimate</span>
-        </a>
-
-      </div>
-    </div>
-  </div>
-
-  <!-- SELF-CONTAINED VANILLA JAVASCRIPT (ZERO EXTERNAL DEPENDENCIES) -->
-  <script>
-    var VALID_ROUTES = ['home', 'junk', 'moving', 'snow', 'areas', 'faq', 'quote'];
-
-    var PAGE_TITLES = {
-      'home': 'Wausau Hauling Services LLC | Junk Removal, Moving & Snow Removal in Central WI',
-      'junk': 'Junk Removal & Cleanouts in Wausau & Central WI | Wausau Hauling Services LLC',
-      'moving': 'Moving Services in Wausau & Central WI | Wausau Hauling Services LLC',
-      'snow': 'Snow Removal & Bulk Purple Ice Melt in Greater Wausau | Wausau Hauling Services LLC',
-      'areas': 'Service Areas in Central Wisconsin | Wausau Hauling Services LLC',
-      'faq': 'FAQ & Pricing Guide (Q&A) | Wausau Hauling Services LLC',
-      'quote': 'Get a Free Quote | Wausau Hauling Services LLC (715-679-0912)'
-    };
-
-    var isMobileMenuOpen = false;
-
-    function openMobileMenu() {
-      var drawer = document.getElementById('mobile-menu-drawer');
-      var btn = document.getElementById('mobile-menu-btn');
-      var iconHam = document.getElementById('icon-hamburger');
-      var iconClose = document.getElementById('icon-close');
-      if (!drawer) return;
-
-      isMobileMenuOpen = true;
-      drawer.style.display = 'block';
-      document.body.style.overflow = 'hidden';
-      if (btn) btn.setAttribute('aria-expanded', 'true');
-      if (iconHam) iconHam.style.display = 'none';
-      if (iconClose) iconClose.style.display = 'block';
-    }
-
-    function closeMobileMenu() {
-      var drawer = document.getElementById('mobile-menu-drawer');
-      var btn = document.getElementById('mobile-menu-btn');
-      var iconHam = document.getElementById('icon-hamburger');
-      var iconClose = document.getElementById('icon-close');
-      if (!drawer) return;
-
-      isMobileMenuOpen = false;
-      drawer.style.display = 'none';
-      document.body.style.overflow = '';
-      if (btn) btn.setAttribute('aria-expanded', 'false');
-      if (iconHam) iconHam.style.display = 'block';
-      if (iconClose) iconClose.style.display = 'none';
-    }
-
-    function toggleMobileMenu(event) {
-      if (event) {
-        event.preventDefault();
-        event.stopPropagation();
-      }
-      if (isMobileMenuOpen) {
-        closeMobileMenu();
-      } else {
-        openMobileMenu();
-      }
-    }
-
-    function updateActiveNavStyles(route) {
-      var desktopItems = document.querySelectorAll('.desktop-nav-item');
-      for (var i = 0; i < desktopItems.length; i++) {
-        var item = desktopItems[i];
-        if (item.getAttribute('data-route') === route) {
-          item.classList.add('bg-slate-800', 'text-amber-400');
-          item.classList.remove('text-slate-200');
-        } else {
-          item.classList.remove('bg-slate-800', 'text-amber-400');
-          item.classList.add('text-slate-200');
-        }
-      }
-
-      var mobileItems = document.querySelectorAll('.mobile-nav-item');
-      for (var j = 0; j < mobileItems.length; j++) {
-        var mItem = mobileItems[j];
-        var mRoute = mItem.getAttribute('data-route');
-        if (mRoute !== 'quote') {
-          if (mRoute === route) {
-            mItem.style.borderColor = '#f59e0b';
-            mItem.style.backgroundColor = '#1e293b';
-          } else {
-            mItem.style.borderColor = '#334155';
-            mItem.style.backgroundColor = 'rgba(30, 41, 59, 0.8)';
-          }
-        }
-      }
-    }
-
-    function navigateTo(route, event) {
-      if (event) {
-        event.preventDefault();
-        event.stopPropagation();
-      }
-
-      var targetRoute = VALID_ROUTES.indexOf(route) !== -1 ? route : 'home';
-
-      // Close mobile drawer cleanly first
-      closeMobileMenu();
-
-      // Switch visible page section
-      var pages = document.querySelectorAll('.page-view');
-      for (var i = 0; i < pages.length; i++) {
-        pages[i].classList.remove('active');
-      }
-      var activePage = document.getElementById('page-' + targetRoute);
-      if (activePage) {
-        activePage.classList.add('active');
-      }
-
-      // Update active link styles & document title
-      updateActiveNavStyles(targetRoute);
-      if (PAGE_TITLES[targetRoute]) {
-        document.title = PAGE_TITLES[targetRoute];
-      }
-
-      // Update URL hash without jump
-      if (window.history && window.history.replaceState) {
-        window.history.replaceState(null, '', '#' + targetRoute);
-      }
-
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    function toggleFaq(buttonEl) {
-      var item = buttonEl.closest('.faq-item');
-      if (item) {
-        item.classList.toggle('open');
-      }
-    }
-
-    function handleQuoteSubmit(event) {
-      event.preventDefault();
-      var name = document.getElementById('customer-name').value.trim();
-      var phone = document.getElementById('customer-phone').value.trim();
-      var service = document.getElementById('service-type').value;
-      var city = document.getElementById('service-city').value;
-      var details = document.getElementById('project-details').value.trim();
-
-      var smsBody =
-        'Hi Wausau Hauling Services! Free Quote Request:\n' +
-        'Name: ' + name + '\n' +
-        'Phone: ' + phone + '\n' +
-        'Service: ' + service + '\n' +
-        'City: ' + city + '\n' +
-        'Details: ' + details;
-
-      var confirmationBox = document.getElementById('quote-confirmation');
-      var confirmationText = document.getElementById('quote-confirmation-text');
-      var smsLink = document.getElementById('sms-launch-link');
-
-      if (confirmationText) {
-        confirmationText.textContent =
-          'Thank you, ' + name + '! Your ' + service + ' estimate request for ' + city +
-          ' is ready. Tap below to send it directly via text message to (715) 679-0912 or call our dispatch line.';
-      }
-      if (smsLink) {
-        smsLink.href = 'sms:7156790912?&body=' + encodeURIComponent(smsBody);
-      }
-      if (confirmationBox) {
-        confirmationBox.style.display = 'block';
-        confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      }
-    }
-
-    // Fallback listener & hash synchronization (no document click listener to cause tap race conditions)
-    document.addEventListener('DOMContentLoaded', function () {
-      var yearEl = document.getElementById('current-year');
-      if (yearEl) {
-        yearEl.textContent = new Date().getFullYear();
-      }
-
-      var initialHash = window.location.hash.replace('#', '');
-      navigateTo(initialHash || 'home');
-    });
-
-    window.addEventListener('hashchange', function () {
-      var hashRoute = window.location.hash.replace('#', '');
-      if (VALID_ROUTES.indexOf(hashRoute) !== -1) {
-        navigateTo(hashRoute);
-      }
-    });
-
-    window.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && isMobileMenuOpen) {
-        closeMobileMenu();
-      }
-    });
-  </script>
-</body>
-</html>
+                <strong>A:</strong> Heavy steel truck plows often scrape asphalt, chip decorative concrete, and tear up lawn edges. Commercial two-stage snowblowers thro
