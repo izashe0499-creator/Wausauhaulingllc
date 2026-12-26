@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -294,4 +295,67 @@
     .estimate-note {
       display: block;
       font-size: 12px;
-      
+      color: #78350f;
+      margin-top: 6px;
+      font-weight: 500;
+    }
+
+    .faq-item { border-bottom: 1px solid var(--border); padding: 14px 0; }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 0;
+      text-align: left;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+    }
+    .faq-a { display: none; padding-top: 10px; color: var(--muted); font-size: 14px; }
+    .faq-item.open .faq-a { display: block; }
+
+    .city-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 16px; }
+    .city-pill { background: var(--navy-2); color: #fff; padding: 10px 12px; border-radius: 10px; text-align: center; font-size: 13px; font-weight: 700; }
+
+    #site-footer {
+      background: var(--navy-deep);
+      color: #94a3b8;
+      border-top: 1px solid #1e293b;
+      padding: 28px 0 116px;
+      font-size: 14px;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    #bottom-bar {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+      z-index: 9000;
+      pointer-events: none;
+    }
+    #bottom-bar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      pointer-events: auto;
+      background: rgba(15, 23, 42, 0.98);
+      border: 2px solid var(--amber);
+      border-radius: 16px;
+      padding: 10px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      box-shadow: 0 14px 32px rgba(2, 6, 23, 0.65);
